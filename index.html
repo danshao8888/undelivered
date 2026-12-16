@@ -48,7 +48,11 @@ input,textarea,select{background:#0a1516;color:#ebeee9;border:1px solid #475e5d;
 .logo{font:bold 22px var(--serif);letter-spacing:3px}.logo .ico{color:var(--g);width:25px;height:25px}.unit{letter-spacing:2px;font-size:14px}
 .snapshot{width:100%;position:relative;cursor:zoom-in;container-type:inline-size;user-select:none;touch-action:manipulation}
 .snapshot img{width:100%;display:block;pointer-events:none}
-.plate{position:absolute;left:32%;top:14%;font:bold 1.86cqw/1.25 var(--mono);border:1px solid #a4b0a9;background:#295466;color:#eae4d4;padding:.18cqw 1.1cqw;box-shadow:1px 2px 4px #12191699;transform:rotate(2deg);letter-spacing:.1cqw;filter:brightness(.9)}
+.plate{position:absolute;left:40%;top:13%;white-space:nowrap;padding:.42cqw 2.25cqw .42cqw 2.55cqw;letter-spacing:.3cqw;font:700 max(12px,2.85cqw)/1.2 var(--serif);color:#fff9e4;background:linear-gradient(170deg,#39718a,#174967 82%);border:.15cqw solid #b0b6ab;border-radius:.45cqw;box-shadow:inset 0 0 0 .19cqw #123b50,0 .25cqw .52cqw #10150ecc;transform:rotate(2deg);text-shadow:0 .08cqw .13cqw #101e24}
+.plate::before,.plate::after{content:"";position:absolute;top:50%;transform:translateY(-50%);width:.68cqw;aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,#e2ddd2,#867562 66%);box-shadow:.08cqw .09cqw .15cqw #121a22}
+.plate::before{left:.84cqw}.plate::after{right:.84cqw}
+.plateLookup{margin-top:8px;border:1px solid #688b8b;background:#1b363a;color:#d5efe9;border-radius:5px;padding:7px 11px;font-size:14px}
+.plateLookup:hover{background:#2a494c}
 .enlarge{color:#81462c;font-size:13px;padding:8px 0}.enlarge:hover{color:#46230b}.lens{max-height:66dvh;overflow:auto;touch-action:none}.lens .snapshot{touch-action:none}.lens.magnified .snapshot{width:230%;cursor:grab}.lens.magnified .snapshot:active{cursor:grabbing}
 dialog{position:fixed}dialog p{margin:14px 0}dialog .primary{margin-top:0}dialog .letter{padding:24px;transform:none}dialog .letter p{color:#23312f}
 dialog.brief{padding:46px 20px 20px}.brief>.primary{margin-top:18px}
@@ -167,7 +171,7 @@ dialog{font-size:15px}.pair select{border:1px solid #486466;padding:8px;color:#d
 .records .copy,.film .copy{font:16px/1.9 var(--mono)}.records h2{border-bottom:1px solid #898f81;padding-bottom:15px}
 .formLine{display:grid;grid-template-columns:repeat(var(--count),minmax(0,1fr));gap:5px;border-bottom:1px solid #a8b3ae;padding:11px 4px;font:15px/1.5 var(--mono)}.formLine:first-child{background:#dae2df}
 .stampFoot{border:2px solid #983629bd;transform:rotate(-5deg);color:#963122b5;display:table;padding:3px 10px;margin:22px 0 0 auto;letter-spacing:.1em;font:bold 16px var(--serif)}
-.film.doc{background:#172225;color:#ebede9}.film .dochead,.film .copy{color:#b6c7c6}.film h2{font-family:var(--mono)}.film .enlarge{color:var(--g)}.thumb{display:block;position:relative;overflow:hidden;flex:none;container-type:inline-size}.thumb>img{display:block;position:absolute;top:50%;left:0;width:100%;transform:translateY(-50%)}.thumb .plate{top:calc(50% - 24cqw);border-width:.18cqw;font-size:1.85cqw}
+.film.doc{background:#172225;color:#ebede9}.film .dochead,.film .copy{color:#b6c7c6}.film h2{font-family:var(--mono)}.film .enlarge{color:var(--g)}.thumb{display:block;position:relative;overflow:hidden;flex:none;container-type:inline-size}.thumb>img{display:block;position:absolute;top:50%;left:0;width:100%;transform:translateY(-50%)}.thumb .plate{top:calc(50% - 24.67cqw);font-size:2.85cqw}
 
 /* evidence */
 .vault.window{background:#111e21;color:#dae6e8}
@@ -228,7 +232,6 @@ dialog{font-size:15px}.pair select{border:1px solid #486466;padding:8px;color:#d
 @container (max-width:345px){.formLine{font-size:clamp(11px,4.6cqw,14px);padding:9px 1px;gap:3px}}
 .doc .refcode{user-select:all;font-weight:500}
 .ferrytag{font-family:var(--serif);font-size:2.1cqw}
-.plate{font-size:2.35cqw;padding-inline:1.65cqw}
 @container (max-width:530px){.matches .row{flex-wrap:wrap}}
 
 .chaptertabs{display:flex;gap:20px;margin:0 0 24px}.chaptertabs button{font-size:15px;padding:8px 0;border-radius:0;color:#c9d6d7;border-bottom:2px solid #ffffff35}.chaptertabs .pickchapter{color:var(--g);border-color:var(--g)}
@@ -754,7 +757,7 @@ add("order",D,"10.15 / 12:11","运单 3065 · 快递单副本","3065 39.90 绿�
 add("door",P,"10.15 / 12:09","运单 3065 · 绿门投递照片","3065 绿门 粉伞 雨伞 双井里 伞 门牌 妥投 原片 绿铁门 PDA POD 送达照片 投递照片 绿门照片 拍照证明 投递证明 左侧手带扣 手持机 照片证明 运单3065·POD原图 运单3065POD原图 现场影像 原图 腕带扣 手带扣 手持设备 终端",
 `运单 3065　／　手持机从靠窗充电位取走，机身号码末三位是 627
 设备交接记录　手持机左侧的腕带扣用黑胶带固定。
-快递员用手持机上的派送软件拍下这张照片，作为送达凭证。点开照片可以放大查看门上的蓝牌。
+来电人补充　「那块写着『四十七』的蓝牌，我想拿螺丝刀撬下来，我妈不让。她说搬家那会儿，木工师傅全靠它认门。」
 补记　老街坊还认得这把粉伞。她说双井里有家小卖部，到现在账上还少收了一把。`,0)
 add("tear",N,"2026.08.08","双井里最后一天","双井里4栋 双井里四栋 拆迁 老楼 旧址 双井巷 旧料牌 回迁 旧门",
 `记者手记／梁禾
@@ -769,19 +772,19 @@ add("tear",N,"2026.08.08","双井里最后一天","双井里4栋 双井里四栋
 add("post",F,"2026.08.10","那些跟着人搬家的门","砂糖橘 带门上楼 旧料牌 蓝牌 旧门 铝牌 门牌办 绿门 粉伞 双井里",
 `砂糖橘｜那篇拆迁报道下面有人说我们恋旧。我也说不清是不是恋旧。我妈出门总摸两下门锁，换了新门，她反而会走到楼下又回来。工人愿意把旧门带上楼，她高兴了好几天。
 
-砂糖橘｜照片里那小牌是旧门铭牌。上面的数字跟着门走，别拿它当房号！喷漆前钉上，原门回原户，牌也跟着门走。
-石榴籽｜我家是 07，新钥匙倒是发了两回。
+砂糖橘｜照片里那小牌是旧门铭牌。上面的字跟着门走，别拿它当房号！喷漆前钉上，原门回原户，牌也跟着门走。
+石榴籽｜我家钉的是个「七」字，新钥匙倒是发了两回。
 砂糖橘｜更新　《临港日报》写了替六十户人家看门的姚素琴。记者在操场翻过登记簿，连哪扇门装在哪一户都能查着。
 陈伯｜给闺女撑伞的小铁钩也给我留着吧。
 
 一纸船｜我把论坛里的话抄给楼下阿姨了。她不会查那些表，但记得谁家装门时请工人吃过西瓜。
 砂糖橘｜有人拿着旧宣传页找错楼。后来出的“新旧楼号对照表”要一起看。停车棚和粉伞还在，楼上的数字换过。`)
-add("allocation",G,"2026.09.01","榆木计划 · 旧门安装记录","带门上楼 旧料牌 47 旧料牌47 47号 47号门 蓝牌 旧门 榆木计划 门牌办 安置表 海桐里 交付联 迁移 旧门去向 门的去向 搬家门 47号旧门 47号旧门装在哪 47号门搬到哪里了 绿门装在哪 旧门搬去哪了 四十七号门 绿门搬到哪里 47号门装在哪儿 47号旧门搬到哪了 旧门安装位置 蓝牌47 蓝牌上的47 47号门现在在哪 旧门安装 旧门登记 旧门登记表 安装记录 旧门安装表 旧门安装记录 旧门铭牌 榆木计划·交付联 榆木计划交付联",
+add("allocation",G,"2026.09.01","榆木计划 · 旧门安装记录","带门上楼 旧料牌 门上的蓝牌 绿门上的蓝牌 四十七 四十七号 四十七号旧门 旧门四十七 绿门四十七 旧门铭牌四十七 蓝牌四十七 蓝牌上的四十七 四十七号门装在哪儿 四十七号旧门装在哪 四十七号门现在在哪 47 旧料牌47 47号 47号门 蓝牌 旧门 榆木计划 门牌办 安置表 海桐里 交付联 迁移 旧门去向 门的去向 搬家门 47号旧门 47号旧门装在哪 47号门搬到哪里了 绿门装在哪 旧门搬去哪了 四十七号门 绿门搬到哪里 47号门装在哪儿 47号旧门搬到哪了 旧门安装位置 蓝牌47 蓝牌上的47 47号门现在在哪 旧门安装 旧门登记 旧门登记表 安装记录 旧门安装表 旧门安装记录 旧门铭牌 榆木计划·交付联 榆木计划交付联",
 `海桐里　／　旧门回装记录
 旧门铭牌　　　安装位置
-46 号　　　C 座 302 室
-47 号　　　C 座 303 室
-48 号　　　C 座 304 室
+四十六　　　C 座 302 室
+四十七　　　C 座 303 室
+四十八　　　C 座 304 室
 验收手记　住户试了两回锁，又叫住师傅。门背后挂伞的小铁钩忘了装。师傅从围裙兜里摸出来，照着原来的两个螺丝眼拧了回去。
 这里写的是施工时的楼号。寄快递前请查《海桐里 · 新旧楼号对照表》。`)
 add("rename",G,"2027.02.03","海桐里 · 新旧楼号对照表","关于门牌启用的勘误 地名勘误 门牌更正 榆木计划 C座 门牌办 通信地址 楼号 施工名 海桐新村 现行门牌 C座是几栋 C座现在是几栋 C座对应几栋 地址变更 新楼号 C座是几号楼 C座对应哪一栋 C座现在叫什么 海桐里楼号 海桐里C座 海桐里C座是几栋 新旧楼号 楼号对照 楼号对照表 新旧楼号对照表 门牌对照 新门牌 门牌勘误 C座现行门牌 海桐里门牌勘误 海桐里·门牌勘误",
@@ -948,12 +951,12 @@ add("stair",F,"2028.04.23","楼上漏水 · 第二天","停车棚 挂伞 粉伞 
 砂糖橘｜把伞放走廊另一头嘛。
 星期天｜钩子原来是她爸装的。他连拧螺丝都是左手，孔打歪了。拆了就装不回去了。
 砂糖橘｜那你搜一下「邻里换管」，物业给自己动手的人退材料费。你家门上那块旧牌可别摘了，报账用。`)
-add("rebate",G,"2028.04.30","邻里换管 · 报销公示","邻里换管 自修 报销 漏水 材料费 海桐里 旧料牌 换水管 名单",
+add("rebate",G,"2028.04.30","邻里换管 · 报销公示","邻里换管 自修 报销 漏水 材料费 海桐里 旧料牌 换水管 名单 17 47 57",
 `申请表由住户本人签字。每户限一份，本页以旧门铭牌代替住宅地址。
 牌号　　　户主姓名　　　核退金额
-17　　 林佳　　　　　32.00 元
-47　　 许春梅　　　　28.00 元
-57　　 叶岚　　　　　申请退回，非住宅门
+十七　　 林佳　　　　　32.00 元
+四十七　　 许春梅　　　　28.00 元
+五十七　　 叶岚　　　　　申请退回，非住宅门
 公示期结束后，存根移交物业。`)
 add("thread",F,"2028.10.16","守灯人收到的剪报","星期天 守灯人 寻物栏 工作服 阅报 右兜 蓝纸条 口袋 守灯人收到的旧报剪影 PDA 手持设备 终端 交接联",
 `星期天｜今天翻到报纸上那件工作服，照片的颜色已经淡了。我女儿说袖子看起来像灰的，我记得是深蓝，洗过很多回也没变。她说那就再去问一次。
@@ -1416,6 +1419,7 @@ reading('watchdoors',0,0,'特写','临港日报','2026.09.04','梁禾　城市�
 # 一把钥匙认错了两回
 双井里四栋拆除前，街道答应，愿意把旧门装回新家的住户，可以把门交给木工车间。起初人人觉得自家的门一眼就能认出来。头一场大雨过后，车间把翘起来的漆皮铲了，来认门的两兄弟拿着同一把钥匙，一人守住一扇，吵得要请母亲来。
 水管工陈伯蹲下去，拿指甲刮出门底下的两道白杠。小儿子小时候学骑车，连人带车撞上去，车把上缠着白胶布。兄弟俩这才笑出来。陈伯回头叫人买了蓝底铝牌，每扇门钉一块，进车间时登记，出车间时再抄一遍。
+姚素琴拿出一支细毛笔，给绿门上的「四十七」补了最后一钩。我问她，四十七号那户人家住哪儿？她把笔往搪瓷盘上一搁，笑了。「你问的是门呀，还是人呀？找门，往篮球架那边去。找人，得等我翻本子。」
 我在现场见到的登记簿上有两栏。一栏抄蓝牌，一栏抄送往哪一户。街道把这摊活并进了榆木计划，几户人在海风论坛上互相传的那张旧门安装记录，就是从这本簿子誊出来的。
 # 夜里来过一个女孩
 值夜的第三天，一个女孩骑车赶来，问能不能进操场找一件东西。她找到了那扇绿门，摸了摸门背，拧着眉毛问，谁把钩子拔了？
@@ -2324,7 +2328,7 @@ function answerKey(v){
 }
 
 const eq=[
- ['47','47号门','旧门47'],
+ ['四十七','四十七号','四十七号门','旧门四十七','四十七号旧门','47','47号','47号门','旧门47'],
  ['双井里4栋','双井里四栋','双井里4号楼','双井里四号楼','双井里4栋302','双井里四栋302'],['楼道','楼梯间'],['绿门','绿铁门','绿色的门','绿色防盗门','墨绿色','绿漆门','绿色铁门','绿大门'],['粉伞','粉色的伞','粉色雨伞','粉红伞','粉色童伞','粉红色雨伞','粉色伞'],
  ['海桐里','海桐里社区','海桐'],['旧料牌','蓝牌','小牌','小蓝牌','蓝色小牌','蓝色牌子','蓝色铝牌','船牌','门钉','舟'],
  ['图纸','户型图','竣工图','平面图'],['搬迁','拆迁','拆了','拆除'],['门牌','门牌号','号牌'],['原图','照片','原片','原始照片','影像','相片','pod','妥投照'],
@@ -2373,6 +2377,8 @@ function shortQueries(q){
  return found
 }
 const leadWords=new Map(Object.values(paperTrails).flat().map(([,word,id])=>[canon(word),id]))
+// 旧笔记里仍有阿拉伯数字。蓝牌检索优先显示回装记录，保留同词的报道和公示。
+for(const word of ['四十七','四十七号','四十七号门','47','47号','47号门'])leadWords.set(word,'allocation')
 function search(q){
  const results=searchIndex(q),key=canon(q)
  // 明确的人名、引文和篇名排在提到它们的材料之前，保留章节开放范围。
@@ -2460,7 +2466,7 @@ function refreshQuotes(){
 }
 
 let sections=[
- {name:'绿门',ask:'投诉里提到的那扇绿门，现在装在哪一户？',fields:['小区名','楼栋','室号'],accept:[['海桐里','海桐里社区','海桐里小区','海桐新村'],['9','09','九'],['303','三零三','三〇三','三百零三']],proof:['door','allocation','rename'],fact:'这扇旧门随住户搬到了海桐里 9 栋 303 室。照片拍的是新家，客服查到的却是旧地址。',hints:["女孩认得绿门，运单上的房子却已经拆了。那张剪报里的女人为什么在操场上看门？", "找替六十户人家看门的姚素琴。梁禾见过的登记簿，把照片左上角那块蓝牌和新家连在了一起。", "从报道里的「榆木计划」或蓝牌「47」查旧门安装记录，再查「新旧楼号对照表」。室号照旧。"]},
+ {name:'绿门',ask:'投诉里提到的那扇绿门，现在装在哪一户？',fields:['小区名','楼栋','室号'],accept:[['海桐里','海桐里社区','海桐里小区','海桐新村'],['9','09','九'],['303','三零三','三〇三','三百零三']],proof:['door','allocation','rename'],fact:'这扇旧门随住户搬到了海桐里 9 栋 303 室。照片拍的是新家，客服查到的却是旧地址。',hints:["放大绿门那张投递照片。门旁有伞，门板上还钉着什么？", "蓝牌上的字是给木工认门用的。搜搜那几个字，或者去读姚素琴替六十户人家看门的报道。", "查「四十七」或「旧门安装记录」。找到对应的安装位置后，再查「新旧楼号对照表」，室号照旧。"]},
  {name:'投递照片',ask:'拍过绿门的那台手持机，10 月 17 日最后一张投递照片属于哪一单？请填「保存投递照片」那一行的时间。',fields:['运单号','保存时间（只填到分钟）'],accept:[['wb8542','8542'],['1642']],proof:["door","repair","card",["photo","test","empty"]],fact:'蒲师傅只给丢了插销的机器缠黑胶带。收条上的 1627 正缺这根插销。运单 8542 的投递照片保存于 16:42:09，按分钟记作 16:42。之后拍的是空筐。照片里看不见拍照人的脸。',hints:["照片底下有一处临时修补的痕迹。两台机器的尾号相同，充电位置也相同。", "蒲记的维修收条记了哪里坏了。翻翻他那本礼金簿的故事，想想哪种毛病才用得上黑胶带。", "搜「礼金簿」读蒲师傅从线轴上解下蓝线的那段，和「维修收条」对照。按机号查断网记录，找最后一条「保存投递照片」，排除空筐清点。照抄时间即可，系统只核对小时和分钟。"]},
  {name:'夜车',ask:'夜班客服提到的手持机装在几号回收袋里？哪条线的班车从哪一站把它带回了西站？',fields:['回收袋号','线路名称','装车地点'],accept:[['bg0208','0208','208'],['港线','港线班车','港线短驳','港线短驳车','tr0009','0009','09','9','9号班车','晚9'],['盐灯房','旧盐务所','原盐务所','盐务所','盐灯房站','盐灯房交接岗']],proof:["bag","route","road","weight"],fact:'208 号回收袋随港线班车从盐灯房回站。21:37 是西站收到记录的时间。只知道手持机回到了西站，还不能确认她也回来了。',hints:["先沿着手持机找到回收袋。称重单有一行印花了，磅房里的人给谁打过电话？", "封条从小到大贴。读叶岚记下的那通电话，和班车出发时的重量比一比。注意南堤通行公告改过一次。", "搜「港线」「称重记录」「叶岚」。盐灯房进场时已经比空车重，排除第一站。用下午生效的南堤通行公告排除最后一站。"]}
 ]
@@ -2966,7 +2972,7 @@ function title(){hideSelect();stopTour();clearInterval(clock);
  <p>${chapter===3?'「那一张我看过了。<br>　能把前后两张也留给我吗？」':chapter===2?'「陈平的全勤奖，又没人来领。<br>　能帮我在合影里圈出他吗？」':chapter?'「他们说，爸爸那天坐上了末班车。<br>　我想知道，他在哪一站下的车。」':'「照片是我家。<br>　可那栋楼，前年就拆了。」'}</p>
  <div class="chaptertabs">${chapterTabs()}</div><div class="start">${btn('play',(s?s.done?'查看结案记录':'继续调查':(chapter===3?'进入第三章':chapter===2?'进入第二章':chapter?'进入第一章':'开始调查'))+ico('go'),'primary')}${s?btn('reset','重新开始','quiet'):btn('guide','操作说明','quiet')}</div>
  ${s?`<small>已查阅 ${s.seen.length} 份　·　${s.done?(chapter===3?'第三章结束':chapter===2?'第二章结束':chapter?'第一章结束':'序章结束'):'调查中　·　已核实 '+s.ok.filter(Boolean).length+' / '+sections.length}　${btn('guide','操作说明','logLink')} ${btn('stats','试玩记录','logLink')}</small>`:''}</div>
- <footer><span>${chapter===3?"盐灯房":chapter===2?"西站人事部":chapter?"来电尾号 2036":"工单 2839"}　 /　 2028.10.18</span>${walkthroughLink()}<span>${developerBuild?'开发版':'西站值班室'}　 v0.16.2</span></footer></main>`;makeRain()
+ <footer><span>${chapter===3?"盐灯房":chapter===2?"西站人事部":chapter?"来电尾号 2036":"工单 2839"}　 /　 2028.10.18</span>${walkthroughLink()}<span>${developerBuild?'开发版':'西站值班室'}　 v0.16.3</span></footer></main>`;makeRain()
 }
 function pop(html,cl=''){
  modal.className=cl;modal.innerHTML=`${btn('close',ico('close'),'x square','关闭')}${html}`;if(!modal.open)modal.showModal();modal.scrollTop=0
@@ -2988,11 +2994,11 @@ function isAuto(d){return !d.reading&&sortKey(d)!=='manual'}
 function inFile(d){return !!d&&!d.reading&&used(d.id)&&(isAuto(d)||s.marks.includes(d.id))}
 function collection(){return s.seen.map(si).filter(inFile)}
 function clue(d){
- const decals={pod1:'<span class="ferrytag">轮渡</span>',pod2:'<span class="advert">飞鱼修表　·　17 路</span>',pod3:'<span class="led">063</span>',pod5:'<span class="advert">飞鱼修表</span><span class="led">028</span>'};
+ const decals={door:'<span class="plate" aria-label="蓝牌，四十七">四十七</span>',pod1:'<span class="ferrytag">轮渡</span>',pod2:'<span class="advert">飞鱼修表　·　17 路</span>',pod3:'<span class="led">063</span>',pod5:'<span class="advert">飞鱼修表</span><span class="led">028</span>'};
  return decals[d.id]||''
 }
 function preview(d,cl){
-  return '<span class="thumb '+cl+'"><img alt="" src="'+art['pod'+d.pic]+'">'+(d.id==='door'?'<span class="plate">47</span>':'')+clue(d)+'</span>'
+  return '<span class="thumb '+cl+'"><img alt="" src="'+art['pod'+d.pic]+'">'+clue(d)+'</span>'
  }
 function isStrong(d,q){
  const chunks=terms(q);
@@ -3011,10 +3017,10 @@ function searchLocal(value,placeholder){
  return `<div class="localfield">${ico('search')}<input type="search" id="localInput" placeholder="${placeholder}" aria-label="${placeholder}" value="${esc(value)}" maxlength="80" autocomplete="off"></div>`
 }
 function pic(d){
- return `<div class="snapshot" data-do="zoom:${d.id}"><img alt="${d.id==='door'?'旧绿门前的快递和粉伞':d.alt||d.title}" draggable="false" src="${art['pod'+d.pic]}">${d.id==='door'?'<span class="plate" aria-label="47">47</span>':''}${clue(d)}</div>`
+ return `<div class="snapshot" data-do="zoom:${d.id}"><img alt="${d.id==='door'?'旧绿门前的快递和粉伞':d.alt||d.title}" draggable="false" src="${art['pod'+d.pic]}">${clue(d)}</div>`
 }
 function zoom(id){
- let d=si(id);pop(`${label(d.title)}<div class="lens">${pic(d)}</div><div class="row">${btn('scale','放大 / 还原','link')}<small>点图缩放，放大后拖动查看</small></div><details><summary>无障碍画面描述</summary><p>${d.alt||['绿门左上有一块蓝底铝牌，写着「47」。门旁有粉色童伞。','海港蓝棚，一只戴着银镯的手。','卷帘门前的橙色手套。','送件人的黑腕表。'][d.pic]||fieldNotes[d.pic-4]||'左侧男子手持红柄起子，中间青年套白长袖，右侧男子戴眼镜。前方空椅上放着奖杯。'}</p></details>`,'big')
+ let d=si(id);pop(`${label(d.title)}<div class="lens">${pic(d)}</div><div class="row">${btn('scale','放大 / 还原','link')}${id==='door'?btn('topic:四十七',ico('search')+' 查「四十七」','plateLookup'):''}<small>点图缩放，放大后拖动查看</small></div><details><summary>无障碍画面描述</summary><p>${d.alt||['绿门左上钉着一块蓝底铝牌，两颗钉子之间用白漆写着「四十七」。门旁有粉色童伞。','海港蓝棚，一只戴着银镯的手。','卷帘门前的橙色手套。','送件人的黑腕表。'][d.pic]||fieldNotes[d.pic-4]||'左侧男子手持红柄起子，中间青年套白长袖，右侧男子戴眼镜。前方空椅上放着奖杯。'}</p></details>`,'big')
  const lens=$('.lens'),img=$('.lens .snapshot');let origin,drag;
  lens.onpointerdown=e=>{origin=[e.clientX,e.clientY,lens.scrollLeft,lens.scrollTop];drag=false;lens.setPointerCapture(e.pointerId)};
  lens.onpointermove=e=>{if(!origin||!lens.classList.contains('magnified'))return;let x=origin[0]-e.clientX,y=origin[1]-e.clientY;if(Math.hypot(x,y)>5)drag=true;lens.scrollTo(origin[2]+x,origin[3]+y)};
@@ -3065,10 +3071,10 @@ function exportTest(all){
   const slot=loadSlot(key)
   if(!slot?.ok)continue
   const {hits,tries,elapsed,events,done}=slot
-  chapters.push({build:'0.16.2',chapter,done,completed:slot.ok.filter(Boolean).length,hits,tries,elapsed,events})
+  chapters.push({build:'0.16.3',chapter,done,completed:slot.ok.filter(Boolean).length,hits,tries,elapsed,events})
  }
  const link=document.createElement('a')
- const content=all?{build:'0.16.2',chapters}:chapters[0]
+ const content=all?{build:'0.16.3',chapters}:chapters[0]
  link.href=URL.createObjectURL(new Blob([JSON.stringify(content,null,2)],{type:'application/json'}))
  link.download=all?'Undelivered-playtest.json':['GreenDoor-test.json','RainRoute-test.json','Annual-test.json','Return-test.json'][Number(chapter)]
  link.click()
