@@ -1,7 +1,7 @@
 <h1 align="center">无人签收 · UNDELIVERED</h1>
 
 <p align="center">
-  <strong><a href="https://danshao8888.github.io/undelivered/">▶ 在线试玩</a></strong>　·　中文搜索调查悬疑游戏　·　试玩版 v0.16.1<br>
+  <strong><a href="https://danshao8888.github.io/undelivered/">▶ 在线试玩</a></strong>　·　中文搜索调查悬疑游戏　·　试玩版 v0.16.2<br>
   用浏览器打开即可，无需下载或登录。推荐用电脑，方便并排核对资料。
 </p>
 

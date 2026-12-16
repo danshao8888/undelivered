@@ -98,7 +98,7 @@ dialog.report{width:min(590px,96vw)}.report h2{font-size:19px;line-height:1.7;ma
 .window[data-size=left],.window[data-size=right]{width:50%!important;min-width:0}
 .window[data-size=left]{left:0!important}.window[data-size=right]{left:50%!important}
 .wtitle{background:linear-gradient(#e8eced,#d1dadd);color:#48545a;justify-content:space-between;cursor:move;user-select:none;touch-action:none;padding-left:12px;border-bottom:1px solid #112c4026}
-.active .wtitle{background:linear-gradient(#faffff,#e2eaed);color:#14252c}
+.active .wtitle{background:linear-gradient(#f3f6f4,#dbe4e2);color:#14252c;border-bottom-color:#97acab}
 .wtitle span{gap:8px;font-size:13px;font-weight:600;letter-spacing:.04em}
 .wtitle .appimg{width:24px;height:24px;filter:none}
 .wtitle button{height:39px;width:38px;color:inherit;font-size:16px;border-radius:0;padding:0}.wtitle button:hover{background:#34586720}.wtitle .side{width:30px;opacity:.65}.wtitle .quit:hover{background:#c44837;color:white}
@@ -170,7 +170,13 @@ dialog{font-size:15px}.pair select{border:1px solid #486466;padding:8px;color:#d
 .film.doc{background:#172225;color:#ebede9}.film .dochead,.film .copy{color:#b6c7c6}.film h2{font-family:var(--mono)}.film .enlarge{color:var(--g)}.thumb{display:block;position:relative;overflow:hidden;flex:none;container-type:inline-size}.thumb>img{display:block;position:absolute;top:50%;left:0;width:100%;transform:translateY(-50%)}.thumb .plate{top:calc(50% - 24cqw);border-width:.18cqw;font-size:1.85cqw}
 
 /* evidence */
-.vault.window{background:#111e21;color:#dae6e8}.vault .wtitle{color:#b2c4c6;background:linear-gradient(#34474b,#213438);border-bottom:1px solid #536368}.vault.active .wtitle{color:#e2ecec}.vault .wtitle button:hover{background:#ffffff1a}
+.vault.window{background:#111e21;color:#dae6e8}
+.vault .wtitle{color:#d0dede;background:linear-gradient(#34474b,#213438);border-bottom:1px solid #536368}
+.vault.active .wtitle{color:#f5fffe;background:linear-gradient(#33535a,#1c3338);border-bottom-color:#64838a}
+.vault .wtitle .side{opacity:.88}
+.vault .wtitle button:hover{color:#fff;background:#ffffff24}
+.vault .wtitle .quit:hover{background:#b73c30}
+.vault .wtitle button:focus-visible{outline-offset:-3px}
 .shelf,.fileViewer{display:grid;height:100%;grid-template-rows:auto auto minmax(0,1fr) auto;background:radial-gradient(#667d8324 1px,transparent 1px) 0 0/15px 15px,#0c181b}.fileViewer{grid-template-rows:auto minmax(0,1fr) auto}
 .vaulthead,.viewbar,.tabs,.barPair,.chosenDocs,.vaulthead>div,.localfield{display:flex;align-items:center;gap:12px}
 .vaulthead,.barPair,.viewbar{padding:14px 23px;justify-content:space-between;background:#17272b}.vaulthead .appimg{width:42px}.vaulthead span{font-size:20px;font-weight:600}.localfield{padding:0 10px;border:1px solid #40545a;background:#0b171b;border-radius:4px;color:#a2bebe}.localfield input{background:transparent;padding:9px 0;border:0;color:white;font-size:14px}
@@ -186,7 +192,10 @@ dialog{font-size:15px}.pair select{border:1px solid #486466;padding:8px;color:#d
 .pick{position:absolute;right:8px;bottom:16px;color:#a1c3bc;padding:6px;border:1px solid #435858}.inpair{border-color:var(--g)}.inpair .pick{background:var(--g);color:#202a2b}
 .barPair{padding:10px 16px;border-top:1px solid #354347;font-size:13px;color:var(--m)}.barPair .primary{min-height:38px;flex:none;padding:8px 14px}
 .barPair button:disabled{opacity:.48}.chip{background:#233c3c;color:var(--a);min-width:0;padding:6px 8px}.chosenDocs{min-width:0}.chip span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.holdbtn{color:var(--a)}.viewbar{padding:6px 10px}
-.jot{height:100%;overflow:auto;padding:20px 22px;background:linear-gradient(#ffe38a 0 56px,#fff3c1 56px);color:#453d24}.notetop{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;font-size:17px}.notetop small{color:#766337}
+.jot{height:100%;overflow:auto;padding:0 22px 20px;background:#fff3c1;color:#453d24}
+.notetop{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;min-height:56px;margin:0 -22px 14px;padding:10px 22px;background:#ffe38a;font-size:17px}
+.notetop small{color:#685622}
+@supports (field-sizing:content){.jot textarea{field-sizing:content;resize:none}}
 .jot textarea{padding:0 8px;font-size:16px;border:0;border-left:1px solid #c99876;outline:none;min-height:180px;border-radius:0;line-height:30px;background:repeating-linear-gradient(transparent 0 29px,#93855b63 29px 30px);color:#342e20}.jot h3{border-bottom:1px solid #99814866;padding-bottom:8px}.jot p,.quotation{font:16px/1.7 var(--serif);overflow-wrap:anywhere}.quotation{padding:11px;background:#fff8d8;border-left:3px solid #c08537;margin-bottom:10px}.quotation .inline{font-size:13px}
 .casebody{height:100%;background:#e2ded4;overflow:auto}.casehead{display:flex;align-items:center;justify-content:space-between;background:#394e54;color:#f8f8f5;padding:18px 5%;border-bottom:3px solid #cba169}.casehead small{color:#d0dedd;font-family:var(--mono)}
 .casepages{display:flex;margin:24px 5% 0;gap:4px}.casepages button{background:#c8c2b3;color:#464238;padding:11px 18px;border-radius:5px 5px 0 0}.casepages .chosen{background:#fffdf6;box-shadow:inset 0 3px #ac602a}
@@ -437,7 +446,6 @@ kbd{font:12px var(--mono);border:1px solid #7ea09880;border-radius:3px;padding:2
 .dock{background:linear-gradient(#172e35,#0c1a1e);gap:8px}
 .taskicons button.ontop{box-shadow:inset 0 0 0 1px #9ba6a61f}
 .window.active{border:1px solid #94a6a5;box-shadow:0 15px 60px #020e11a6,0 1px 9px #0004}
-.active .wtitle{background:linear-gradient(#f3f6f4,#dbe4e2);border-bottom-color:#97acab}
 .notice{border-radius:5px;background:#102125ea;border-left:3px solid #e9b675}
 .clockpane{color:#faf5e9}
 #surface{background-image:linear-gradient(90deg,#00111b6b,transparent 47%),linear-gradient(180deg,#05182047,transparent 32%,#021c213d),var(--port)}
@@ -877,7 +885,7 @@ add("bag",D,"10.17 / 21:37","手持机回收袋 · 夜班交接表","208 207 209
 港线交接单被水泡过，看不清在哪一站装的车。港务处留存的港线班车记录上，还能辨认封条号。`)
 add("route",T,"10.17 / 20:55","港线班车 · 停靠站和封袋记录","汛期短驳 港线 港线路单 路单 短驳 接驳 车次 末班 南栈 司机 港线班车 港线夜车 装车顺序 封签顺序 港线停靠点 港线停靠站 封条 封条号 班车路线 封袋记录 停靠站 停靠顺序 夜班车 汛期短驳·港线路单 汛期短驳港线路单",
 `港线班车当晚停三站，每站收一个回收袋。
-停靠站　白堤站、鱼市口、盐灯房。这里按拼音排列，与行车顺序无关。
+停靠站　白堤站、鱼市口、盐灯房。以上站名的排列与实际投递顺序无关。
 随车人员每收一袋就贴一张封条，按号码从小到大依次使用。当晚留下的三个封条号是 284、296、301。
 司机须遵守当天的南堤通行公告。各站的车重另记在港线班车称重记录里。
 司机捎话　车里捡了个缝纫盒的盖子，帮我问问第二站有没有人丢了。`)
@@ -2958,7 +2966,7 @@ function title(){hideSelect();stopTour();clearInterval(clock);
  <p>${chapter===3?'「那一张我看过了。<br>　能把前后两张也留给我吗？」':chapter===2?'「陈平的全勤奖，又没人来领。<br>　能帮我在合影里圈出他吗？」':chapter?'「他们说，爸爸那天坐上了末班车。<br>　我想知道，他在哪一站下的车。」':'「照片是我家。<br>　可那栋楼，前年就拆了。」'}</p>
  <div class="chaptertabs">${chapterTabs()}</div><div class="start">${btn('play',(s?s.done?'查看结案记录':'继续调查':(chapter===3?'进入第三章':chapter===2?'进入第二章':chapter?'进入第一章':'开始调查'))+ico('go'),'primary')}${s?btn('reset','重新开始','quiet'):btn('guide','操作说明','quiet')}</div>
  ${s?`<small>已查阅 ${s.seen.length} 份　·　${s.done?(chapter===3?'第三章结束':chapter===2?'第二章结束':chapter?'第一章结束':'序章结束'):'调查中　·　已核实 '+s.ok.filter(Boolean).length+' / '+sections.length}　${btn('guide','操作说明','logLink')} ${btn('stats','试玩记录','logLink')}</small>`:''}</div>
- <footer><span>${chapter===3?"盐灯房":chapter===2?"西站人事部":chapter?"来电尾号 2036":"工单 2839"}　 /　 2028.10.18</span>${walkthroughLink()}<span>${developerBuild?'开发版':'西站值班室'}　 v0.16.1</span></footer></main>`;makeRain()
+ <footer><span>${chapter===3?"盐灯房":chapter===2?"西站人事部":chapter?"来电尾号 2036":"工单 2839"}　 /　 2028.10.18</span>${walkthroughLink()}<span>${developerBuild?'开发版':'西站值班室'}　 v0.16.2</span></footer></main>`;makeRain()
 }
 function pop(html,cl=''){
  modal.className=cl;modal.innerHTML=`${btn('close',ico('close'),'x square','关闭')}${html}`;if(!modal.open)modal.showModal();modal.scrollTop=0
@@ -3057,10 +3065,10 @@ function exportTest(all){
   const slot=loadSlot(key)
   if(!slot?.ok)continue
   const {hits,tries,elapsed,events,done}=slot
-  chapters.push({build:'0.16.1',chapter,done,completed:slot.ok.filter(Boolean).length,hits,tries,elapsed,events})
+  chapters.push({build:'0.16.2',chapter,done,completed:slot.ok.filter(Boolean).length,hits,tries,elapsed,events})
  }
  const link=document.createElement('a')
- const content=all?{build:'0.16.1',chapters}:chapters[0]
+ const content=all?{build:'0.16.2',chapters}:chapters[0]
  link.href=URL.createObjectURL(new Blob([JSON.stringify(content,null,2)],{type:'application/json'}))
  link.download=all?'Undelivered-playtest.json':['GreenDoor-test.json','RainRoute-test.json','Annual-test.json','Return-test.json'][Number(chapter)]
  link.click()
@@ -3424,11 +3432,14 @@ function mailView(){
  <div class="signature">—　${l.from}</div>${btn(l.cta,l.action+ico('go'),'mailgo')}</article></div>`;
 }
 function notesView(){
+ const scrollTop=area('notes').querySelector('.jot')?.scrollTop||0
  area('notes').innerHTML=`<div class="jot"><div class="notetop"><b>随手记</b><small>${canSave?'自动保存 · 本机':'仅限本窗口'}</small></div>
  <textarea aria-label="我的笔记" id="notetext" maxlength="8000" placeholder="在这里记录推测、时间和待查的词……">${esc(s.note)}</textarea><h3>原文摘录　${s.clips.length}</h3>${s.clips.length?'':'<p class="clipHelp">在原件或网页上划选一句话，点「摘录」。这里会保留原文和出处。</p>'}
  ${s.clips.map((v,i)=>`<div class="quotation">${esc(v.text)}<div class="row">${btn('quoteSource:'+i,esc(si(v.id).title)+' ↗','inline')}${btn('unclip:'+i,ico('close'),'square','移除摘录')}</div></div>`).join('')||'<p>划选一段原文，点击「摘录」保存。点出处可以重读原件。</p>'}
  ${s.ok.some(Boolean)?'<h3>已核实</h3>':''}${sections.filter((t,i)=>s.ok[i]).map(t=>`<p>✓ ${t.fact}</p>`).join('')}</div>`;
- $('#notetext').oninput=e=>{s.note=e.target.value;save()}
+ const note=$('#notetext')
+ note.parentElement.scrollTop=scrollTop
+ note.oninput=()=>{s.note=note.value;save()}
 }
 function caseView(error='',h=0){
  if(chapter===3)return returnCase(error,h)
