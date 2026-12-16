@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0a1416"><title>无人签收 · UNDELIVERED</title>
 <style>*{box-sizing:border-box;scrollbar-width:thin;scrollbar-color:#75898866 transparent}
-:root{color-scheme:dark;--bg:#0c1719;--p:#111e20;--m:#a1b2af;--l:#2b393b;--g:#ffb25c;--a:#83ceba;--serif:"Songti SC","STSong","SimSun",serif;--mono:Consolas,monospace}
-html,body,#root{margin:0;height:100%;background:var(--bg);color:#e4eae5;font:15px/1.6 "Microsoft YaHei","PingFang SC",sans-serif}body{overflow:hidden}
+:root{color-scheme:dark;--bg:#0c1719;--p:#111e20;--m:#a1b2af;--l:#2b393b;--g:#ffb25c;--a:#83ceba;--sans:"Microsoft YaHei","Microsoft YaHei UI","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Source Han Sans SC",system-ui,sans-serif;--serif:"Songti SC","STSong","SimSun",serif;--mono:Consolas,"SFMono-Regular",var(--sans)}
+html,body,#root{margin:0;height:100%;background:var(--bg);color:#e0d1b4;font:15px/1.6 var(--sans)}body{overflow:hidden}
 button,input,textarea,select{color:inherit;font:inherit}button{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;padding:9px 12px;background:none;font-size:14px;transition:.18s;border-radius:3px}
 button:hover,.lit,.link:hover{color:var(--g);background:#ffffff0a}
 button:active{transform:translateY(1px)}:focus-visible{outline:2px solid #ec9437;outline-offset:-2px}
@@ -22,7 +22,7 @@ header,footer,.row,.bar>div,header>div,.logo,.unit,.bar>span,.photohead,.search,
 h1{font:900 clamp(78px,min(9.3vw,16vh),166px)/1.1 var(--serif);letter-spacing:.085em;margin:2.2vh 0 1.5vh -.035em;text-shadow:0 4px 26px #021111b0}
 .latin{font:500 clamp(12px,1.1vw,19px) var(--mono);letter-spacing:.68em;color:#cccfc3;display:flex;align-items:center;gap:12px}
 .latin:after{content:"";width:5vw;height:15px;opacity:.65;background:repeating-linear-gradient(90deg,currentColor 0 1px,transparent 1px 4px,currentColor 4px 7px,transparent 7px 9px,currentColor 9px 10px,transparent 10px 12px)}
-.hero p,.reveal p{font:clamp(18px,1.5vw,25px)/1.95 var(--serif);letter-spacing:.065em;margin:5vh 0;color:#f1f1e9;text-shadow:0 2px 9px #000}
+.hero p,.reveal p{font:clamp(18px,1.5vw,25px)/1.95 var(--sans);letter-spacing:.065em;margin:5vh 0;color:#e5cfa9;text-shadow:0 2px 9px #000}
 .start{gap:15px}.start button{min-height:52px;font-size:16px}.start .primary{min-width:189px;justify-content:space-between}.hero small{margin-top:15px;letter-spacing:1px}
 dialog{color:#eef2e8;border:1px solid #495958;background:#142224;width:min(520px,95vw);padding:36px;box-shadow:0 15px 80px #0009;max-height:90dvh;border-radius:4px}
 dialog::backdrop{background:#020a0cce;backdrop-filter:blur(5px)}dialog .x{position:absolute;right:12px;top:10px;color:#c5d3d0}
@@ -33,7 +33,7 @@ textarea{display:block;width:100%;min-height:125px;resize:vertical;margin:10px 0
 .wide{width:min(1250px,96vw);padding:24px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}.pair>div{min-width:0}.pair select{width:100%;margin-bottom:14px}.pair .sheet{padding:23px}.pair .sheet p{font-size:15px}
 .big{width:min(1120px,98vw);padding:20px}#zoom{overflow:auto;max-height:69dvh;touch-action:none;cursor:zoom-in}#zoom img{display:block;width:100%}#zoom.large{cursor:grab}#zoom.large img{width:220%}
 #lookup{display:flex;gap:8px}#lookup input{flex:1}#lookup .primary{margin:0}.finding{padding:12px 16px;background:#0003;margin:12px 0}.found{color:var(--g)}
-.end:before{filter:brightness(.43) saturate(.65)}.reveal h2{font:700 58px/1.5 var(--serif);letter-spacing:8px}
+.end:before{filter:brightness(.43) saturate(.65)}.reveal h2{font:700 58px/1.5 var(--sans);letter-spacing:8px}
 .twocol{display:flex;gap:4vw;color:#bdccc7;border-block:1px solid #aabcd146;padding:18px 0}
 .twocol>div{width:170px;font-size:14px}.twocol strong{display:block;color:#fff;font:40px/1.45 var(--mono)}.twocol>div+div strong{color:var(--g)}
 .endbuttons{gap:10px;flex-wrap:wrap}
@@ -64,13 +64,13 @@ dialog.report{width:min(590px,96vw)}.report h2{font-size:19px;line-height:1.7;ma
 .note{width:min(640px,95vw)}.clip{border-left:2px solid var(--g);padding:10px 15px;overflow-wrap:anywhere;background:#0c1819;margin:10px 0}.note .link{text-align:left}
 #wordpop{position:fixed;z-index:99;background:#203c3c;color:#ffcb8c;box-shadow:0 3px 16px #0004;border-radius:4px}::selection{background:#e5a95a99;color:inherit}
 .pair select{font-size:14px}.pair .doc{padding:20px}.pair .doc p,.pair .quote{font-size:15px}
-.end .reveal h2{font-size:clamp(25px,3vw,51px);letter-spacing:.02em}.end .reveal p{margin:6px 0;font-size:clamp(16px,1.35vw,22px)}.words{font:700 36px var(--serif);margin:22px 0 32px;letter-spacing:.4em}
+.end .reveal h2{font-size:clamp(25px,3vw,51px);letter-spacing:.02em}.end .reveal p{margin:6px 0;font-size:clamp(16px,1.35vw,22px)}.words{font:700 36px var(--sans);margin:22px 0 32px;letter-spacing:.4em}
 
 #desk{height:100%;display:grid;grid-template-rows:minmax(0,1fr) 56px;background:#0f1b21;--edge:#ffffff25;--mut:#a7bac0}
 #surface{position:relative;overflow:hidden;background:linear-gradient(90deg,#03101a6e,transparent 52%),linear-gradient(#0002,transparent 55%,#03152135),var(--port) center center/cover}
 #surface canvas{position:absolute;inset:0;opacity:.46}
 .shortcuts{display:flex;flex-flow:column wrap;align-content:flex-start;gap:9px 8px;position:absolute;top:3vh;left:1.3vw;bottom:12px}
-.shortcut{display:flex;flex-direction:column;width:106px;text-shadow:0 1px 3px #000,0 0 12px #000;color:white;padding:6px;border:1px solid transparent;gap:2px}
+.shortcut{display:flex;flex-direction:column;width:106px;text-shadow:0 1px 3px #000,0 0 12px #000;color:#f0dcb7;padding:6px;border:1px solid transparent;gap:2px}
 .shortcut>span,.taskicons button{position:relative}.shortcut b{font-size:14px;font-weight:500}.shortcut:hover,.dock button:hover,.shortcut:focus-visible{background:#c8edff20;color:white;border-color:#c0e7ff56}
 .appimg{object-fit:contain;filter:drop-shadow(0 3px 3px #0004);user-select:none}
 .shortcut .appimg{width:clamp(40px,7.5vh,82px);height:clamp(40px,7.5vh,82px);display:block}
@@ -137,7 +137,7 @@ dialog{font-size:15px}.pair select{border:1px solid #486466;padding:8px;color:#d
 .mailbox h4{color:#577783;margin:4px 18px 9px;font-size:13px}.msgitem{display:block;text-align:left;width:100%;padding:14px 16px;border-block:1px solid #67899925;border-radius:0;border-left:3px solid transparent}
 .msgitem.chosen{border-left-color:#216987;background:#fcfdfd}.msgitem span{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.msgitem time{color:#637985;font:12px var(--mono)}.msgitem i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#cf562e;margin-right:5px}.msgitem strong{font-size:14px;font-weight:500}.msgitem small{margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mailPaper{overflow:auto;padding:27px clamp(20px,4cqw,50px) 35px;min-width:0}.mailPaper h2{font-size:23px;margin:0 0 16px}.letterby{display:flex;gap:10px;align-items:center;border-bottom:1px solid #d0dadd;padding-bottom:17px;font-size:14px}.letterby>div{background:#285567;color:white;width:36px;height:36px;border-radius:50%;display:grid;place-content:center}.letterby time{margin-left:auto;font:12px var(--mono);color:#607982}
-.mailPaper p{margin-block:14px;font-size:16px;line-height:1.85}.signature{font-family:var(--serif);text-align:right;padding-right:8px}
+.mailPaper p{margin-block:14px;font-size:16px;line-height:1.85}.signature{font-family:var(--sans);text-align:right;padding-right:8px}
 .tearoff{background:#f4efdf;display:flex;align-items:center;gap:18px;border-block:1px dashed #c9bfa6;padding:14px 18px;max-width:430px;position:relative;margin-block:20px}.tearoff i{background:#b6824b;width:4px;align-self:stretch}.tearoff small{color:#786247;font-weight:600}.tearoff b{font:700 21px/1.45 var(--mono);letter-spacing:1px;color:#292a28}.barcode{margin-left:auto;width:100px;height:39px;background:repeating-linear-gradient(90deg,#342f29 0 2px,transparent 2px 4px,#342f29 4px 5px,transparent 5px 8px,#342f29 8px 12px,transparent 12px 13px,#342f29 13px 15px,transparent 15px 18px)}
 .inboxbtn,.seeHistoryBtn{display:none}
 /* 搜索浏览器 */
@@ -153,30 +153,30 @@ dialog{font-size:15px}.pair select{border:1px solid #486466;padding:8px;color:#d
 .recents button{display:block;width:100%;text-align:left;overflow-wrap:anywhere;padding:8px 12px;font-size:14px}.recents p{color:#748990;font-size:13px;padding:0 8px}.recents small{display:block;color:#667d85;margin-top:2px;font-size:11px}
 .recentTerms{max-height:29cqh;overflow:auto;max-height:min(29vh,210px)}
 .webstage{min-width:0;overflow:auto;background:#fafbf9}
-.brandwall{position:relative;padding:32px;display:flex;align-items:center;color:#fff;height:230px;background:linear-gradient(90deg,#092533d9,#09253322),var(--port) center 47%/cover}.brandwall h2{font:700 39px var(--serif);margin:12px 0;letter-spacing:3px}.brandwall span{font:12px var(--mono);letter-spacing:.14em;color:#f4d2a8}.brandwall p{margin:10px 0 0;font-size:14px}
+.brandwall{position:relative;padding:32px;display:flex;align-items:center;color:#fff;height:230px;background:linear-gradient(90deg,#092533d9,#09253322),var(--port) center 47%/cover}.brandwall h2{font:700 39px var(--sans);margin:12px 0;letter-spacing:3px}.brandwall span{font:12px var(--mono);letter-spacing:.14em;color:#f4d2a8}.brandwall p{margin:10px 0 0;font-size:14px}
 .homenote{padding:12px 30px;color:#506870}.homenote h3{color:#1e3740;font-size:16px}.homenote>div{display:flex;gap:14px}.homenote section{flex:1;border:1px solid #d8e1e4;padding:16px 13px;background:#fff;border-radius:5px}.homenote section .ico{color:#337584;display:block;margin-bottom:14px;width:23px;height:23px}.homenote section b{color:#24414d;font-size:15px}.homenote section p{font-size:12px;line-height:1.6;margin:4px 0}
 .matches{padding:22px clamp(18px,3.6cqw,45px)}.matches strong{overflow-wrap:anywhere}.matches small{color:#678087}.matches select{border-color:#b5cbcc;padding:6px;color:#234457;background:#fff;font-size:13px;flex:none}.matches h4{color:#637674;margin:24px 0 0;border-bottom:1px solid #d3dfdd;padding-bottom:8px;letter-spacing:.06em}.matches details{margin-top:20px}.matches summary{font-size:14px;cursor:pointer;color:#566d72;padding:10px 0}
 .result{display:flex;width:100%;padding:16px 5px;gap:17px;text-align:left;border-bottom:1px solid #dbe4e3;border-radius:0}.result>span:not(.thumb){flex:1}.result b{font-size:16px;font-weight:500;color:#0f577e}.result:hover b{text-decoration:underline}.result small{display:block;margin-top:3px}.result em{font-size:12px;color:#637b85;font-style:normal}.result>.ico{color:#60929d;width:22px;height:22px}.resultImg,.miniature{width:92px;height:57px;object-fit:cover;border-radius:3px}
 .webtools{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:7px 15px;position:sticky;top:0;background:#f2f6f7fa;z-index:2;border-bottom:1px solid #d2dee1}.webtools button{color:#366274;font-size:13px;padding:6px 10px}
 .doc{color:#263031;position:relative;background:#faf8ef;overflow-wrap:anywhere;padding:clamp(19px,4cqw,43px);max-width:835px;margin:0 auto;box-shadow:0 4px 20px #05121310}
-.doc h2{font:700 clamp(20px,2.6cqw,29px)/1.5 var(--serif);margin:18px 0}.doc .copy{font:17px/1.9 var(--serif)}.doc p{margin:14px 0;line-height:1.95}
+.doc h2{font:700 clamp(20px,2.6cqw,29px)/1.5 var(--sans);margin:18px 0}.doc .copy{font:17px/1.9 var(--sans)}.doc p{margin:14px 0;line-height:1.95}
 .dochead,.stub{display:flex;align-items:center;gap:10px;color:#5e6764;font:13px var(--mono);letter-spacing:.04em}.dochead,.stub:has(i){justify-content:space-between}
 .illustration{display:block;width:100%;height:auto;margin:16px 0 21px}.stub i{width:77px;height:23px;background:repeating-linear-gradient(90deg,#41413a 0 1px,transparent 1px 3px,#41413a 3px 6px,transparent 6px 8px)}
-.doc.news{background:linear-gradient(90deg,#e9e3cf25,#f7f2e5),repeating-linear-gradient(0deg,#f0eadb,#f9f5eb 2px)}.newslogo{text-align:center;font:bold 34px/1.35 var(--serif);letter-spacing:.15em;color:#232925;padding-bottom:9px;border-block:3px double #292b26;border-top:0}.newslogo span{display:block;font:11px var(--mono);letter-spacing:.41em}.paperinfo{font:12px/1.5 var(--mono);color:#676a66;margin:9px 0}.news h2{text-align:center}.news p{text-indent:2em}
-.doc.civic{background:#fffdf8}.seal{color:#ad3833;font:700 25px var(--serif);text-align:center;padding-bottom:15px;border-bottom:2px solid #a82b29;letter-spacing:6px}.civic h2{text-align:center}.sealFoot{text-align:right;padding-top:20px;color:#7e655e;font:14px var(--serif)}
+.doc.news{background:linear-gradient(90deg,#e9e3cf25,#f7f2e5),repeating-linear-gradient(0deg,#f0eadb,#f9f5eb 2px)}.newslogo{text-align:center;font:bold 34px/1.35 var(--sans);letter-spacing:.15em;color:#232925;padding-bottom:9px;border-block:3px double #292b26;border-top:0}.newslogo span{display:block;font:11px var(--mono);letter-spacing:.41em}.paperinfo{font:12px/1.5 var(--mono);color:#676a66;margin:9px 0}.news h2{text-align:center}.news p{text-indent:2em}
+.doc.civic{background:#fffdf8}.seal{color:#ad3833;font:700 25px var(--sans);text-align:center;padding-bottom:15px;border-bottom:2px solid #a82b29;letter-spacing:6px}.civic h2{text-align:center}.sealFoot{text-align:right;padding-top:20px;color:#7e655e;font:14px var(--sans)}
 .doc.forum{background:#f2f6f9;padding:0 0 24px;min-height:100%}.waves{padding:21px 23px;background:linear-gradient(110deg,#086b85dd,#2b7692a6),var(--port) center/cover;color:white;font-size:24px;font-weight:bold}.waves small{color:#daf0f7;font-weight:400;font-size:12px;margin-left:14px}.forum .paperinfo,.forum h2,.forum>.copy>p{margin-inline:22px}.forum h2{font:600 19px/1.5 "Microsoft Yahei",sans-serif}
 .utter{display:flex;gap:15px;padding:18px 19px;background:#fff;margin:1px 0 10px;border-block:1px solid #dce6eb;font:15px/1.8 "Microsoft Yahei",sans-serif}
 .utter b{display:block;color:#236682;font-size:13px;margin-bottom:5px}.avatar{width:36px;height:36px;background:#367881;display:grid;place-content:center;flex:none;color:#fff;border-radius:50%;font-size:15px}.av0,.av3{background:#ad6e4e}.av1{background:#6a6b87}.av2{background:#546f9a}.av4{background:#727c55}
 .phone .utter{background:#e8efea;border-radius:6px;display:block;margin-right:10%;border:0}.phone .utter.caller{margin-right:0;margin-left:8%;background:#ebe5d7}.phone .avatar{display:none}.phone .utter b{color:#3a6a65}
 .records .copy,.film .copy{font:16px/1.9 var(--mono)}.records h2{border-bottom:1px solid #898f81;padding-bottom:15px}
 .formLine{display:grid;grid-template-columns:repeat(var(--count),minmax(0,1fr));gap:5px;border-bottom:1px solid #a8b3ae;padding:11px 4px;font:15px/1.5 var(--mono)}.formLine:first-child{background:#dae2df}
-.stampFoot{border:2px solid #983629bd;transform:rotate(-5deg);color:#963122b5;display:table;padding:3px 10px;margin:22px 0 0 auto;letter-spacing:.1em;font:bold 16px var(--serif)}
-.film.doc{background:#172225;color:#ebede9}.film .dochead,.film .copy{color:#b6c7c6}.film h2{font-family:var(--mono)}.film .enlarge{color:var(--g)}.thumb{display:block;position:relative;overflow:hidden;flex:none;container-type:inline-size}.thumb>img{display:block;position:absolute;top:50%;left:0;width:100%;transform:translateY(-50%)}.thumb .plate{top:calc(50% - 24.67cqw);font-size:2.85cqw}
+.stampFoot{border:2px solid #983629bd;transform:rotate(-5deg);color:#963122b5;display:table;padding:3px 10px;margin:22px 0 0 auto;letter-spacing:.1em;font:bold 16px var(--sans)}
+.film.doc{background:#172225;color:#e3bd83}.film .dochead,.film .copy{color:#d1bd94}.film h2{font-family:var(--mono)}.film .enlarge{color:var(--g)}.thumb{display:block;position:relative;overflow:hidden;flex:none;container-type:inline-size}.thumb>img{display:block;position:absolute;top:50%;left:0;width:100%;transform:translateY(-50%)}.thumb .plate{top:calc(50% - 24.67cqw);font-size:2.85cqw}
 
 /* evidence */
-.vault.window{background:#111e21;color:#dae6e8}
+.vault.window{background:#111e21;color:#dfcda6}
 .vault .wtitle{color:#d0dede;background:linear-gradient(#34474b,#213438);border-bottom:1px solid #536368}
-.vault.active .wtitle{color:#f5fffe;background:linear-gradient(#33535a,#1c3338);border-bottom-color:#64838a}
+.vault.active .wtitle{color:#ffe2a9;background:linear-gradient(#33535a,#1c3338);border-bottom-color:#64838a}
 .vault .wtitle .side{opacity:.88}
 .vault .wtitle button:hover{color:#fff;background:#ffffff24}
 .vault .wtitle .quit:hover{background:#b73c30}
@@ -200,12 +200,12 @@ dialog{font-size:15px}.pair select{border:1px solid #486466;padding:8px;color:#d
 .notetop{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;min-height:56px;margin:0 -22px 14px;padding:10px 22px;background:#ffe38a;font-size:17px}
 .notetop small{color:#685622}
 @supports (field-sizing:content){.jot textarea{field-sizing:content;resize:none}}
-.jot textarea{padding:0 8px;font-size:16px;border:0;border-left:1px solid #c99876;outline:none;min-height:180px;border-radius:0;line-height:30px;background:repeating-linear-gradient(transparent 0 29px,#93855b63 29px 30px);color:#342e20}.jot h3{border-bottom:1px solid #99814866;padding-bottom:8px}.jot p,.quotation{font:16px/1.7 var(--serif);overflow-wrap:anywhere}.quotation{padding:11px;background:#fff8d8;border-left:3px solid #c08537;margin-bottom:10px}.quotation .inline{font-size:13px}
-.casebody{height:100%;background:#e2ded4;overflow:auto}.casehead{display:flex;align-items:center;justify-content:space-between;background:#394e54;color:#f8f8f5;padding:18px 5%;border-bottom:3px solid #cba169}.casehead small{color:#d0dedd;font-family:var(--mono)}
+.jot textarea{padding:0 8px;font-size:16px;border:0;border-left:1px solid #c99876;outline:none;min-height:180px;border-radius:0;line-height:30px;background:repeating-linear-gradient(transparent 0 29px,#93855b63 29px 30px);color:#342e20}.jot h3{border-bottom:1px solid #99814866;padding-bottom:8px}.jot p,.quotation{font:16px/1.7 var(--sans);overflow-wrap:anywhere}.quotation{padding:11px;background:#fff8d8;border-left:3px solid #c08537;margin-bottom:10px}.quotation .inline{font-size:13px}
+.casebody{height:100%;background:#e2ded4;overflow:auto}.casehead{display:flex;align-items:center;justify-content:space-between;background:#394e54;color:#f5dfba;padding:18px 5%;border-bottom:3px solid #cba169}.casehead small{color:#d0dedd;font-family:var(--mono)}
 .casepages{display:flex;margin:24px 5% 0;gap:4px}.casepages button{background:#c8c2b3;color:#464238;padding:11px 18px;border-radius:5px 5px 0 0}.casepages .chosen{background:#fffdf6;box-shadow:inset 0 3px #ac602a}
 .sheetrow{margin:0 5% 30px;background:#fffdf6;box-shadow:0 6px 22px #5b584424;padding:28px 5%;min-height:285px}
-.sheetrow h2{font:700 21px/1.65 var(--serif);margin:0 0 24px}.sheetrow small,.ansrow label,.quiettext{color:#61675e}.ansrow input{background:#f4f3eb;color:#202823;border:1px solid #c3c5ba}
-.sheetrow .hintbox,.sheetrow .warn{background:#e5efe8;color:#395b58;border-color:#50857e}.sheetrow .warn{background:#f3e4d6;color:#7e3a15;border-color:#bf6630}.sheetrow .cloud button{background:#e5eeec;padding:7px}.verified{color:#347d68;letter-spacing:.15em;border:2px solid currentColor;display:table;transform:rotate(-4deg);padding:4px 10px;font:bold 16px var(--serif)}
+.sheetrow h2{font:700 21px/1.65 var(--sans);margin:0 0 24px}.sheetrow small,.ansrow label,.quiettext{color:#61675e}.ansrow input{background:#f4f3eb;color:#202823;border:1px solid #c3c5ba}
+.sheetrow .hintbox,.sheetrow .warn{background:#e5efe8;color:#395b58;border-color:#50857e}.sheetrow .warn{background:#f3e4d6;color:#7e3a15;border-color:#bf6630}.sheetrow .cloud button{background:#e5eeec;padding:7px}.verified{color:#347d68;letter-spacing:.15em;border:2px solid currentColor;display:table;transform:rotate(-4deg);padding:4px 10px;font:bold 16px var(--sans)}
 @container(max-width:670px){
  .mailbox{display:block}.mailbox aside,.mailPaper{height:100%}.mailbox.reading aside,.mailbox:not(.reading) .mailPaper{display:none}.inboxbtn{display:flex;margin-bottom:12px}
  #searchForm{gap:0;padding:8px 5px}#searchForm button{padding:7px 5px}.webhome{display:none}.seeHistoryBtn{display:flex;font-size:13px}.address{gap:2px;padding-left:6px}.address>.ico{display:none}#searchForm .address button[type=submit]{padding:9px 10px}.address input{padding:7px 3px}
@@ -238,7 +238,7 @@ dialog{font-size:15px}.pair select{border:1px solid #486466;padding:8px;color:#d
 .hero p{margin:3.2vh 0}.hero{padding-block:12px}
 .signing{display:grid;gap:12px}.signing button{text-align:left;justify-content:flex-start;line-height:1.7}
 #signmsg{color:var(--g);margin:10px 0 0}
-.lastSlip{max-width:420px;margin:24px 0;color:#263433;padding:17px 25px;background:#e0e0cf;line-height:1.9;box-shadow:0 7px 32px #0007;font:16px/1.8 var(--serif);border-left:5px solid #aa6c3a}.lastSlip b{font-size:19px}
+.lastSlip{max-width:420px;margin:24px 0;color:#263433;padding:17px 25px;background:#e0e0cf;line-height:1.9;box-shadow:0 7px 32px #0007;font:16px/1.8 var(--sans);border-left:5px solid #aa6c3a}.lastSlip b{font-size:19px}
 .led,.advert,.ferrytag{display:block;position:absolute;line-height:1.15;user-select:none;pointer-events:none}
 .led{right:9%;top:7.5%;background:linear-gradient(155deg,#100f0e,#2b2522);color:#ff8a45;font:3.2cqw/1.15 var(--mono);border:.3cqw solid #47453a;padding:.15cqw 1cqw;box-shadow:0 .22cqw .5cqw #0009;text-shadow:0 0 .52cqw #ff4a06;transform:rotate(-2deg);letter-spacing:.3cqw}
 .advert{left:10%;top:5%;padding:.32cqw 1.1cqw;color:#99341c;background:#d3bc92;font:700 2cqw/1.35 var(--serif);box-shadow:inset 0 0 0 .19cqw #6d2316,0 0 0 .2cqw #c3b58a;opacity:.93;transform:rotate(-3deg)}
@@ -246,7 +246,7 @@ dialog{font-size:15px}.pair select{border:1px solid #486466;padding:8px;color:#d
 .thumb .led,.thumb .advert{top:5%}
 .mapFrom,.openMap{background:#226375;color:#fff;margin-top:10px}.sheetrow .openMap{margin-top:0}
 .window .mapFrom:hover,.window.case button.openMap:hover{background:#13444b;color:white}
-#desk .route{background:#102029;color:#e8eee9}.route .wtitle{background:linear-gradient(#2c4959,#213844);color:#e7eff0;border-bottom:1px solid #547382}.mapempty{height:100%;overflow:auto;text-align:center;padding:10cqh 25px;background:linear-gradient(#0f2530c9,#0c1b23ec),var(--port) center/cover}.mapempty img{display:block;margin:22px auto;width:80px}.mapempty b{font:600 23px var(--serif)}.mapempty p{color:#c4d1d5;margin:20px auto 28px;max-width:460px}.mapempty button{margin:6px}
+#desk .route{background:#102029;color:#decca6}.route .wtitle{background:linear-gradient(#2c4959,#213844);color:#e7eff0;border-bottom:1px solid #547382}.mapempty{height:100%;overflow:auto;text-align:center;padding:10cqh 25px;background:linear-gradient(#0f2530c9,#0c1b23ec),var(--port) center/cover}.mapempty img{display:block;margin:22px auto;width:80px}.mapempty b{font:600 23px var(--sans)}.mapempty p{color:#c4d1d5;margin:20px auto 28px;max-width:460px}.mapempty button{margin:6px}
 .routeDesk{display:grid;height:100%;grid-template-rows:auto minmax(0,1fr) auto auto}.rhead,.rfooter,.legend,.strip,.rhead>div{display:flex;align-items:center;gap:8px}.rhead,.rfooter{justify-content:space-between;padding:10px 19px;background:#192e37}.rhead strong{font:700 19px var(--mono);color:#f1c491}.rhead button{padding:6px 14px;color:#acc1c7}.rhead button.lit{background:#32515d;color:#fff}
 .window.route .appbody button:hover:not(.primary){background:#426473;color:white}
 .routeMain{display:grid;grid-template-columns:minmax(0,1fr) clamp(242px,26cqw,310px);min-height:0}
@@ -257,7 +257,7 @@ dialog{font-size:15px}.pair select{border:1px solid #486466;padding:8px;color:#d
 .atlas .placed{background:#114343;color:#89ead7;border-color:#57c9b9}.atlas .site b{color:#fff4ce;font:600 1em var(--mono)}.atlas .hotpoint{outline:2px solid #ffdc92;outline-offset:2px}
 .legend{justify-content:center;padding-block:10px;flex-wrap:wrap;gap:15px;font-size:12px}.legend span:first-child{color:#ffc590}.legend span:nth-child(2){color:#82e4cf}.legend em{font-style:normal;color:#96aeb7}
 .routeInspect{min-height:0;overflow:auto;padding:15px 18px;border-left:1px solid #3e555f;background:#152630}
-.routeInspect b{font:700 19px var(--mono)}.routeInspect p{font-size:13px;color:#b6c9cc}.routeInspect button.link{color:var(--a)}
+.routeInspect b{font:700 19px var(--mono)}.routeInspect p{font-size:13px;color:#d3bc92}.routeInspect button.link{color:var(--a)}
 .mapPhoto,.missing{margin:12px 0;width:100%;position:relative;padding:0;overflow:hidden}.mapPhoto .contact{width:100%;aspect-ratio:1.42}.mapPhoto .ico{position:absolute;bottom:6px;right:6px;background:#0008;padding:3px;width:26px;height:26px}.missing{min-height:100px;border:1px dashed #7d959d;color:#a7cbc7}
 .summ{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:8px 13px}.summ strong{font-size:14px;font-weight:500}.resultStop{color:#f6bf77}
 .strip{padding:10px 15px;background:#10222a;gap:8px}.strip button{flex:1;display:grid;justify-content:start;text-align:left;gap:5px;padding:9px 11px;border:1px solid #3b535d;color:#e6eeec}.strip i{display:inline-block;background:#324d57;margin-right:10px;text-align:center;font:13px/19px var(--mono);border-radius:50%;width:19px;color:#e6ebe9}.strip span{font:16px var(--mono)}.strip .selected{border-color:#edb36b;background:#4d402e}.strip small{color:#adc5c9}.strip .selected i{color:#14242c;background:#efb86b}
@@ -311,7 +311,7 @@ dialog{font-size:15px}.pair select{border:1px solid #486466;padding:8px;color:#d
 .annual .leadLine button{margin-left:auto}
 .annual .sheetrow .annualChoice[aria-pressed=true]:not(.circle):hover{background:#215954;color:white}
 .doc[data-doc="rota"] .copy,.doc[data-doc="ledger"] .copy{background:repeating-linear-gradient(transparent 0 33px,#768c9844 33px 34px),linear-gradient(94deg,#e8ddbf,#f8f0d9 49%,#e8ddbf 50%,#f5ebd2 52%);padding:17px 6%;box-shadow:1px 3px 8px #30291826;border-left:3px double #a87954}
-.doc[data-doc="rota"] .copy p,.doc[data-doc="ledger"] .copy p{font:17px/34px var(--serif);color:#263e53;margin:0}
+.doc[data-doc="rota"] .copy p,.doc[data-doc="ledger"] .copy p{font:17px/34px var(--sans);color:#263e53;margin:0}
 .doc[data-doc="rota"] .copy p:first-child,.doc[data-doc="ledger"] .copy p:first-child{font:13px/34px var(--mono);color:#745b41}
 .doc[data-doc="rota"] .copy p:nth-child(2){font-weight:700;margin:0 0 34px}
 .annual:has(.circlePhoto) .casehead{padding-block:10px}
@@ -361,21 +361,27 @@ dialog{font-size:15px}.pair select{border:1px solid #486466;padding:8px;color:#d
 .readingResults h4{justify-content:space-between;flex-wrap:wrap}
 .readingResults h4 small{letter-spacing:0;font-weight:400}
 .readingHit>span{min-width:0}
-.readingHit b{display:block;font:700 19px/1.6 var(--serif);color:#154c61;margin:4px 0}
+.readingHit b{display:block;font:700 19px/1.6 var(--sans);color:#154c61;margin:4px 0}
 .readingHit small{line-height:1.5;font-size:12px;color:#5a7478}
 .readingHit .excerpt{color:#394950;font-size:14px;line-height:1.75;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
 .excerpt mark{background:#f5e4b8;color:#67411a}
 .doc.longPage{--ink:#213531;--accent:#854430;--paper:#fbf9f2;background:var(--paper);color:var(--ink);padding:clamp(22px,5cqw,54px) clamp(18px,6cqw,60px);min-height:100%}
 .longPage .edition,.longPage .credit,.longPage .colophon{font-size:13px;color:var(--accent);letter-spacing:.04em}
 .longPage .edition{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid;padding-bottom:10px}
-.longPage .edition strong{font:700 21px/1.35 var(--serif)}
+.longPage .edition strong{font:700 21px/1.35 var(--sans)}
 .longPage .edition span{flex:none}
-.doc.longPage h2{font:700 clamp(24px,4.8cqw,36px)/1.45 var(--serif);margin:1em 0 .45em;text-wrap:balance}
-.longPage .credit{color:#586365;line-height:1.75;margin-bottom:2em}
-.longPage .longCopy{max-width:36em;margin:auto;font:18px/2 var(--serif);letter-spacing:.025em}
-.doc.longPage p{margin:1em 0;line-height:2}
-.longPage .longCopy h3{font:700 21px/1.55 var(--serif);color:var(--accent);margin:1.8em 0 .7em}
-.longPage .interview b{color:var(--accent);margin-right:.9em}
+.doc.longPage h2{font:700 clamp(24px,4.8cqw,36px)/1.45 var(--sans);margin:1em 0 .45em;text-wrap:balance}
+.longPage .credit{color:#556064;line-height:1.7;margin-bottom:1.65em;display:flex;align-items:baseline;gap:.2em 1em;flex-wrap:wrap;letter-spacing:normal}
+.longPage .credit strong,.readingHit .resultVoice{color:var(--accent,#315856);font-weight:600}
+.longPage .credit strong{font-size:15px}
+.longPage:is(.bookPage,.serialPage) .credit{justify-content:center}
+.longPage .longCopy{max-width:36em;margin:auto;font:18px/1.9 var(--sans);letter-spacing:.015em;line-break:strict}
+.doc.longPage p{margin:.85em 0;line-height:1.9}
+.longPage .longCopy h3{font:700 21px/1.55 var(--sans);color:var(--accent);margin:1.8em 0 .7em}
+.longPage .longCopy .interview{display:flex;align-items:baseline;gap:.6em;text-indent:0}
+.longPage .interview b{color:var(--accent);flex:none;min-width:3em;font-size:.92em}
+.longPage .interview span{min-width:0}
+@container(max-width:540px){.longPage .longCopy .interview{display:block}.longPage .interview b{display:block}}
 .longPage .colophon{margin-top:38px;padding-top:14px;border-top:1px solid;text-align:right}
 .longPage.pressPage .edition{border-bottom:4px double}
 .longPage.pressPage .edition strong{font-size:29px;letter-spacing:.16em}
@@ -411,8 +417,8 @@ dialog{font-size:15px}.pair select{border:1px solid #486466;padding:8px;color:#d
 .opening .unit .ico{color:var(--amber);width:23px;height:23px}
 .opening footer{font-size:12px;opacity:.84}
 .hero{margin-left:8.4vw;max-width:min(600px,57vw)}
-.opening .hero h1{font:800 clamp(69px,min(8.6vw,15.3vh),154px)/1.13 var(--serif);color:#f5f0dc;letter-spacing:.07em;text-shadow:0 3px 24px #0009;margin:2vh 0 1.3vh -.026em}
-.hero .chapter{color:var(--amber);font:500 14px/1.5 "PingFang SC",sans-serif;letter-spacing:.24em}
+.opening .hero h1{font:800 clamp(69px,min(8.6vw,15.3vh),154px)/1.13 var(--serif);color:#edcc94;letter-spacing:.07em;text-shadow:0 3px 24px #0009;margin:2vh 0 1.3vh -.026em}
+.hero .chapter{color:var(--amber);font:500 14px/1.5 var(--sans);letter-spacing:.24em}
 .hero .chapter i{width:29px;margin-right:12px;height:1px}
 .opening .latin{font-size:clamp(12px,1.08vw,17px);color:#bdccc2;letter-spacing:.61em}
 .opening .latin:after{width:60px;height:12px}
@@ -422,7 +428,7 @@ dialog{font-size:15px}.pair select{border:1px solid #486466;padding:8px;color:#d
 .opening .chaptertabs button.pickchapter{border-top-color:var(--amber);color:var(--amber)}
 .opening .chaptertabs button.pickchapter:after{content:"";position:absolute;top:-2px;width:24px;height:3px;background:var(--amber);box-shadow:0 0 12px #fc9d4499}
 .chaptertabs .tabNo{font:12px/1.5 var(--mono);letter-spacing:.13em}
-.chaptertabs .tabName{grid-column:1/-1;font:600 18px/1.5 var(--serif)}
+.chaptertabs .tabName{grid-column:1/-1;font:600 18px/1.5 var(--sans)}
 .opening .chaptertabs .lockNote{font-size:11px;line-height:1.3;color:#b0beb9;letter-spacing:0;left:3px;top:94%;transform:none}
 .opening .chaptertabs button:hover:not(:disabled){background:linear-gradient(180deg,#fdc27f12,transparent);color:#ffda93}
 .start .primary{border:1px solid #ffd59e;box-shadow:0 4px 20px #36180033}
@@ -434,7 +440,7 @@ dialog{font-size:15px}.pair select{border:1px solid #486466;padding:8px;color:#d
 .scene0 .lamplight{position:absolute;pointer-events:none;inset:0;background:radial-gradient(ellipse 12% 21% at 56% 30%,#f9962824,transparent);mix-blend-mode:screen}
 #desk{grid-template-rows:42px minmax(0,1fr) 54px}
 #shift{display:flex;align-items:center;gap:14px;background:#0f2126;padding:0 18px;border-bottom:1px solid #79949352;color:#d1e3dc}
-.shiftTitle{color:#e6dabe;font:600 15px var(--serif);letter-spacing:.16em;padding-right:17px;border-right:1px solid #aac6ba42}
+.shiftTitle{color:#e6dabe;font:600 15px var(--sans);letter-spacing:.16em;padding-right:17px;border-right:1px solid #aac6ba42}
 #shift button{font-size:13px;padding:6px 12px;gap:8px}
 #shift button:hover{background:#80acaa17;color:#ffe4a9}
 .nowTask small{font:12px var(--mono);color:#a8bcb9;margin-right:8px}
@@ -463,7 +469,7 @@ kbd{font:12px var(--mono);border:1px solid #7ea09880;border-radius:3px;padding:2
 #addPin{display:flex;gap:8px;margin-bottom:20px}
 #addPin input{flex:1}
 #addPin button{margin:0}
-.pinPanel h2,.mixer h2{font:700 30px var(--serif);margin:0 0 20px}
+.pinPanel h2,.mixer h2{font:700 30px var(--sans);margin:0 0 20px}
 .pinRow,.mixbottom,.readerTools{display:flex;align-items:center;gap:10px}
 .pinRow{border-block-start:1px solid #6c96913d;padding:11px 0}
 .pinRow>div{flex:1;min-width:0}
@@ -474,12 +480,27 @@ kbd{font:12px var(--mono);border:1px solid #7ea09880;border-radius:3px;padding:2
 .readerTools{gap:0}
 .readerTools button{color:#304e57}
 .webtools .inkOn{background:#385759;color:#f1dfbb}
-.nightRead:has(.longPage){background:#102123}
-.nightRead .doc.longPage{--paper:#182b2e;--ink:#d7dcd2;--accent:#eab975;background:#182b2e;border-color:#607978;box-shadow:none}
-.nightRead .longPage .credit,.nightRead .longPage .longCopy p:last-child{color:#b6c8c2}
-.nightRead .longPage h3{background:transparent}
-.nightRead:has(.longPage) .webtools{background:#112629;color:#d4e8da;border-color:#496264}
-.nightRead:has(.longPage) .webtools button,.nightRead .readAbout{color:#d0ded9}
+/* 夜读以柔和的麦色分出正文、说话人和题头。 */
+/* 只在长文打开时调暗搜索框和历史栏，不改变其他应用的主题。 */
+.window:has(.nightRead .longPage) .wtitle{background:#2d3332;color:#e4c88d;border-color:#554933}
+.browser:has(.nightRead .longPage) #searchForm,.browser:has(.nightRead .longPage) #webhistory{background:#1c211f;border-color:#443f34}
+.browser:has(.nightRead .longPage) .address{background:#292e2a;border-color:#6d624a;color:#bcaa83}
+.browser:has(.nightRead .longPage) .address:focus-within{border-color:#e5b26c}
+.browser:has(.nightRead .longPage) #searchForm button,.browser:has(.nightRead .longPage) .address input,.browser:has(.nightRead .longPage) .recents{color:#d5bd8f}
+.browser:has(.nightRead .longPage) #searchForm .address button[type=submit]{background:#53432e;color:#ffda97}
+.browser:has(.nightRead .longPage) .recents :is(h4,p,small),.browser:has(.nightRead .longPage) .address input::placeholder{color:#bbaa85;border-color:#514939}
+.browser:has(.nightRead .longPage) #webhistory button:hover,.browser:has(.nightRead .longPage) #searchForm button:hover{background:#453b2e;color:#ffcf85}
+.nightRead:has(.longPage){background:#171b1b;color-scheme:dark}
+.nightRead .doc.longPage{--paper:#232624;--ink:#d5bd8f;--accent:#e8b266;background:var(--paper);border-color:#725c37;box-shadow:none}
+.nightRead .longPage .credit,.nightRead .serialPage .longCopy p:last-child{color:#bba780}
+.nightRead .longPage h2{color:#e2c087}
+.nightRead .longPage h3{background:transparent;border-color:#987542}
+.nightRead .bulletinPage .edition{background:#34342a;color:var(--accent)}
+.nightRead:has(.longPage) .webtools{background:#1b201f;color:#d9bc89;border-color:#554933}
+.nightRead:has(.longPage) .webtools button,.nightRead .readAbout{color:#d9bc89}
+.nightRead:has(.longPage) .webtools button.inkOn{background:#4f3c25;color:#ffca75}
+.window .nightRead:has(.longPage) button:hover{background:#453b2e;color:#ffcf85}
+.nightRead .longCopy mark:not(.currentHit){background:#584126;color:#ffda97}
 .webstage.largeRead .longPage .longCopy,.webstage.largeRead .longPage .longCopy p{font-size:21px;line-height:1.9}
 .webstage .longPage .longCopy p{overflow-wrap:anywhere}
 .mixer{width:min(482px,94vw);background:linear-gradient(135deg,#1b3236,#101e22);border-radius:9px}
@@ -564,12 +585,12 @@ kbd{font:12px var(--mono);border:1px solid #7ea09880;border-radius:3px;padding:2
 .recapDialog[open]{display:grid;grid-template-columns:minmax(235px,34%) 1fr;grid-template-rows:auto minmax(0,1fr);height:min(680px,89dvh)}
 .recapDialog .x{color:#eff5ec;z-index:2}
 .recapHeader{grid-column:1/-1;background:linear-gradient(100deg,#0a282a 2%,#112c35c7 52%,#05181aa1),var(--port) center 53%/cover;padding:22px 30px;color:#faf1d8;border-bottom:3px solid #dbb67d}
-.recapHeader h2{font:700 29px/1.3 var(--serif);letter-spacing:.1em;margin:5px 0 0}
+.recapHeader h2{font:700 29px/1.3 var(--sans);letter-spacing:.1em;margin:5px 0 0}
 .recapHeader small{color:#ebc68e;letter-spacing:.12em}
 .recapLeft,.recapContent{min-height:0;overflow:auto;overscroll-behavior:contain}
 .recapLeft{padding:24px;background:#e6e4d9;border-right:1px solid #c9cebf}
 .recapCurrent small,.recapFact b{color:#28605d;font-size:14px;font-weight:600}
-.recapCurrent p{font:600 18px/1.8 var(--serif);margin:12px 0 20px}
+.recapCurrent p{font:600 18px/1.8 var(--sans);margin:12px 0 20px}
 .recapGo{background:#225852;color:#fff;padding:10px 18px}
 .recapGo:hover{background:#16423b;color:#ffdb92}
 .recapPins{border-top:1px solid #bdc7bd;margin-top:22px;padding-top:12px}
@@ -591,7 +612,7 @@ kbd{font:12px var(--mono);border:1px solid #7ea09880;border-radius:3px;padding:2
 .recapLink small{margin-top:3px}
 .recapContent .recapLink:hover,.recapTabs button:hover,.recapPin:hover,.pinHeading:hover,.recapContent .inline:hover{color:#205b54;background:#d7e2d9}
 .recapFact,.recapQuote{padding:12px 8px;border-bottom:1px solid #d1d6ca}
-.recapFact p,.recapQuote p{font:16px/1.8 var(--serif);overflow-wrap:anywhere}
+.recapFact p,.recapQuote p{font:16px/1.8 var(--sans);overflow-wrap:anywhere}
 .recapQuote p{padding-left:14px;border-left:2px solid #bf9956}
 .recapFact .cloud{gap:4px;margin-top:6px}
 .recapFact .inline{background:#e3ece6;font-size:13px}
@@ -633,14 +654,14 @@ kbd{font:12px var(--mono);border:1px solid #7ea09880;border-radius:3px;padding:2
 @media(max-width:450px){.recapHeader h2{font-size:21px}.recapTabs button{font-size:13px}.trackControl select{font-size:13px}.trackInfo small{font-size:11px}.recapPins{margin-top:-43px}}
 
 /* 文章与记录按同一次检索的相关度排列 */
-.matches .readingHit b{font:600 17px/1.5 var(--serif);margin:0}
+.matches .readingHit b{font:600 17px/1.5 var(--sans);margin:0}
 .matches .readingHit .excerpt{margin-top:6px}
 .matches .readingHit>.ico{color:#947341}
 .matches .readingHit>em{flex:none}
 .caseQuotes{margin:0 0 14px;border-left:3px solid #be9250;background:#f3efdf;color:#34464a;font-size:14px;line-height:1.65}
 .caseQuotes summary{padding:8px 12px;cursor:pointer;color:#5a4628}
 .caseQuotes blockquote{margin:0 12px;padding:9px 0;border-top:1px solid #daceb4;overflow-wrap:anywhere}
-.caseQuotes blockquote p{margin:0 0 5px;white-space:pre-line;font:16px/1.8 var(--serif)}
+.caseQuotes blockquote p{margin:0 0 5px;white-space:pre-line;font:16px/1.8 var(--sans)}
 .caseQuotes button{text-align:left;white-space:normal;color:#195869}
 /* 时间示例与输入回显不依赖鼠标悬停。 */
 .sheetrow .timeHelp{margin:12px 0 0;padding:9px 13px;background:#e7efe9;border-left:3px solid #40786d;color:#355751;font-size:14px;line-height:1.65}
@@ -673,9 +694,9 @@ kbd{font:12px var(--mono);border:1px solid #7ea09880;border-radius:3px;padding:2
 .returning .annualChoice:focus-visible,.leaf:focus-visible{outline:3px solid #c47432;outline-offset:2px}
 .paperDesk{background:linear-gradient(140deg,#22494b,#192d31);color:#e1efe9;padding:12px 14px;margin-bottom:14px;border-radius:5px}
 .paperDesk .inline,.paperDesk small{color:#bbd9d3}
-.paperTools b{margin-right:auto;font:600 15px var(--serif)}
+.paperTools b{margin-right:auto;font:600 15px var(--sans)}
 .paperFan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:11px 0}
-.paperDesk .leaf{border-radius:2px;position:relative;display:block;text-align:left;align-self:stretch;padding:11px 9px 9px;box-shadow:0 5px 8px #06171655;min-height:116px;color:#423d31;background:radial-gradient(ellipse at 2% 95%,#c7935740,transparent 39%),repeating-linear-gradient(transparent 0 22px,#94877030 22px 23px),#f6ebcd;font:14px/23px var(--serif)}
+.paperDesk .leaf{border-radius:2px;position:relative;display:block;text-align:left;align-self:stretch;padding:11px 9px 9px;box-shadow:0 5px 8px #06171655;min-height:116px;color:#423d31;background:radial-gradient(ellipse at 2% 95%,#c7935740,transparent 39%),repeating-linear-gradient(transparent 0 22px,#94877030 22px 23px),#f6ebcd;font:14px/23px var(--sans)}
 .paperDesk .leaf:nth-child(2){background-color:#b2d4dc;color:#203d51}
 .paperDesk .leaf:before{content:"••";color:#4d442f8c;position:absolute;top:-5px;left:9px;letter-spacing:18px}
 .paperDesk .leaf[aria-pressed=true]{outline:2px solid #ffc376}
@@ -690,7 +711,7 @@ kbd{font:12px var(--mono);border:1px solid #7ea09880;border-radius:3px;padding:2
 .roomField input::placeholder{color:#696c61}
 .group3 fieldset{border-bottom:1px dashed #c9c9bd;padding-bottom:6px;margin-bottom:9px}
 .group3 legend{float:left;width:49%;padding:9px 8px 0 0}
-.group5 legend,.group6 legend{font:600 17px/1.6 var(--serif);color:#344844}
+.group5 legend,.group6 legend{font:600 17px/1.6 var(--sans);color:#344844}
 .group6 fieldset:nth-child(-n+2){background:#f0e9d7;padding:8px 12px 13px;border-left:2px dashed #b49062}
 .group6 fieldset:nth-child(-n+2) legend{float:left;width:100%}
 .returnPhoto{max-width:470px;position:relative;margin:0 auto}
@@ -701,7 +722,7 @@ kbd{font:12px var(--mono);border:1px solid #7ea09880;border-radius:3px;padding:2
 .returning .returnPhoto .spot:nth-of-type(3){left:57%;top:86%}
 .returning .returnPhoto .spot[aria-pressed=true],.returning .returnPhoto .spot[aria-pressed=true]:hover{background:#f7c27d;color:#222}
 .group4 .paperTools{justify-content:center;margin:4px 0}
-.homeCall{background:#193937;color:#e7f4ec;font:16px/1.65 var(--serif);padding:18px 6%;border-radius:5px;margin:12px 0}
+.homeCall{background:#193937;color:#e2c897;font:16px/1.65 var(--sans);padding:18px 6%;border-radius:5px;margin:12px 0}
 .homeCall small,.homeCall strong{color:#ffd29c}
 @container(max-width:650px){.group3 legend{float:none;width:auto;padding:0}.returning .casepages button{padding:8px 6px}}
 @container(max-width:490px){
@@ -761,7 +782,7 @@ add("door",P,"10.15 / 12:09","运单 3065 · 绿门投递照片","3065 绿门 �
 补记　老街坊还认得这把粉伞。她说双井里有家小卖部，到现在账上还少收了一把。`,0)
 add("tear",N,"2026.08.08","双井里最后一天","双井里4栋 双井里四栋 拆迁 老楼 旧址 双井巷 旧料牌 回迁 旧门",
 `记者手记／梁禾
-拆楼那天，我在警戒线外站了两个小时。有人拿走门框上的身高刻度，有人只要厨房那块熏黑的砖。负责清场的年轻人不理解，一扇已经关不严的门，为什么值得来回搬三次。陈伯把铁钩放进衣袋，说孩子的伞总得有地方挂。
+拆楼那天，我在警戒线外站了两个小时。有人拿走门框上的身高刻度，有人只要厨房那块熏黑的砖。负责清场的年轻人不理解，一扇已经关不严的门，为什么值得来回搬三次。陈伯把铁钩放进衣袋，说：“孩子的伞总得有地方挂。”
 街道把这次旧门回迁叫作“带门上楼”。施工队起初嫌麻烦，后来专门空出了一辆车。表决那天，砂糖橘录了音，开头二十分钟净是案板响，底下才听得见一句「不赞成的，请举手」。门板靠在一起，像一排还没有找到房间的入口。
 
 四栋的楼梯在早上九点拆完。水管工陈伯拆走最后一扇窗，开玩笑说他家的门已经先他一步去住新房了。
@@ -820,15 +841,18 @@ add("device",M,"10.14 / 06:00","靠窗充电位 · 手持机换班记录","靠�
 快递员要先登录派送账号，扫快递单上的条码，再用软件拍照。西站分开记录谁领了机器、机器登录了哪个账号。只看充电位，认不出当时是谁在用。`)
 add("repair",M,"10.14 / 16:30","蒲记修理铺 · 手持机维修收条","蒲记 627 1627 2627 胶带 黑胶带 手带扣 左扣 靠窗机位 维修 修理 收条 手带断了 PDA维修 PDA修理 黑胶布 胶布 蒲记维修铺 左手带 黑色胶带 PDA 手持机维修 腕带 皮带扣 扣子 维修记录 扫码机维修 维修店 蒲记修理铺·寄修收条 蒲记修理铺寄修收条 腕带扣 手持设备 终端",
 `蒲师傅口述／补录
-两台手持机一起送来时，我正给隔壁孩子修台灯。来取的人站在门外，身上的雨顺着袖口往下滴。她不肯进，说地刚拖过。我说，腕带是套在手上防摔的，固定带子的小插销得明天才到。她问，能不能先想个办法，今天就得用。
-旁边那个姑娘帮我拿着线轴。我一转身，她又替我把胶带找了出来。她问两台都这么凑合到明天啊？我说那得看坏的是哪一处。
+两台手持机一起送来时，我正给隔壁孩子修台灯。来取机器的人站在门外，雨水顺着袖口往下滴。她不肯进，说地刚拖过。
+我说：“腕带是套在手上防摔的，固定带子的小插销得明天才到。”
+她问：“能不能先想个办法？今天就得用。”
+旁边那个姑娘帮我拿着线轴。我一转身，她又替我把胶带找了出来。姑娘问：“两台都这么凑合到明天啊？”
+我说：“那得看坏的是哪一处。”
 
 1627　腕带扣丢了插销，已订货。
 2627　插销还在，扣眼松了。
 领件人签注　照蒲师傅那本礼金簿上的老办法，两台都临时固定好了。
 10 月 17 日补记　两台机器都没再送来修。谁领了哪台，得查西站的手持机领用登记。
 
-小姑娘走到巷口又跑回来，问胶带淋雨会不会松。我剪了两截，贴在她的伞柄上，说要是翘边了，就从这儿揭。`)
+小姑娘走到巷口又跑回来，问：“胶带淋雨会不会松？”我剪了两截，贴在她的伞柄上，说：“要是翘边了，就从这儿揭。”`)
 add("roll",M,"10.17 / 22:04","手持机领用登记 · 10 月 17 日","627 1627 2627 终端领用 卡号 离线任务 本地缓存 设备台账 原始照片 索引 PDA领用 PDA去向 黑胶带 PDA 设备领用 领用记录 手持机领用 手持机登记 领用登记 设备领用表 领用台账 终端领用台账 终端领用台账·当日记录 终端领用台账当日记录 手持设备 终端",
 `西站把手持机（PDA）发给快递员随身使用。出站前，三台备用机都已联网对过时间。账号和机器分开登记，这页只记机器。
 手持机编号　　　断网记录页码　　　待上传照片
@@ -922,7 +946,7 @@ add("morning",T,"10.17 / 08:00","南堤通行公告 · 第一版","闸道公告 
 add("shop",F,"10.17 / 22:16","南栈路怎么走","南栈路 南栈 补传台 西站 洗相片 冲印 PDA 手持设备 终端",
 `松籽｜今天第三个人来问哪儿能让手持机联网传照片了。我这儿卖灯泡，连仓库账号都没有。
 砂糖橘｜她是不是把西站的南栈听成这条路了？南栈原来是木料仓，现在是收机器和给设备充电的地方。
-松籽｜我跟她说了。她问机器到了，人是不是也会到。我哪知道。
+松籽｜我跟她说了。她问：“机器到了，人是不是也会到？”我哪知道。
 砂糖橘｜姑娘还在吗？末班车快没了。
 砂糖橘｜我爸也把两个地方弄混过。西站那本公司历史，开篇就讲木料场。沿着那条旧货道走才能找到充电的地方。`)
 add("needle",F,"10.11 / 18:20","求购缝纫盒的搭扣","缝纫盒 手带扣 针线盒 39.90 商品 星期天 求购缝纫盒的手带扣 PDA 手持设备 终端",
@@ -959,7 +983,7 @@ add("rebate",G,"2028.04.30","邻里换管 · 报销公示","邻里换管 自修 
 五十七　　 叶岚　　　　　申请退回，非住宅门
 公示期结束后，存根移交物业。`)
 add("thread",F,"2028.10.16","守灯人收到的剪报","星期天 守灯人 寻物栏 工作服 阅报 右兜 蓝纸条 口袋 守灯人收到的旧报剪影 PDA 手持设备 终端 交接联",
-`星期天｜今天翻到报纸上那件工作服，照片的颜色已经淡了。我女儿说袖子看起来像灰的，我记得是深蓝，洗过很多回也没变。她说那就再去问一次。
+`星期天｜今天翻到报纸上那件工作服，照片的颜色已经淡了。我女儿说袖子看起来像灰的，我记得是深蓝，洗过很多回也没变。女儿说：“那就再去问一次。”
 
 星期天｜报上那条寻物启事是我登的。寄存处搬迁公告里，问剪报底稿的也是我。他把钥匙和交接单揣在补过的那个兜里。我以为衣服找回来就好了。
 守灯人｜你登了三年。你到底是要找衣服，还是找那个人？
@@ -1124,13 +1148,13 @@ add("curtain",F,"2025.06.14","剧团公告 · 演出临时换场","临场更换 
 市演出队｜来不及撤报纸了。门口贴了改场告示，但一淋雨就卷起来。绿折椅别搬出礼堂，明天学校要用。`)
 add("busnews",N,"2025.05.16","没有终点的 17 路","末班车 17路 十七路 车厢 公交 车牌 书架 旧书 图书车 书车 阅读车 旧车 橙色扶手 退休公交 最后一排",
 `本报记者梁禾／城市边缘
-退休司机罗师傅带我看车的时候，习惯性地伸手去扶驾驶座旁的挡杆，摸到的却是一摞儿童画册。他笑了一下，说这里以前放的是保温杯。十七路最后一次收班，他把沿线每一个站名都报了一遍，车里只有三个人。
-现在志愿者把站牌换成借书牌。下雨天，孩子们喜欢坐最后一排，那里离大人的招呼最远。问他们车能开去哪儿，一个孩子说“等雨停”。
+退休司机罗师傅带我看车的时候，习惯性地伸手去扶驾驶座旁的挡杆，摸到的却是一摞儿童画册。他笑了一下，说：“这里以前放的是保温杯。”十七路最后一次收班，他把沿线每一个站名都报了一遍，车里只有三个人。
+现在志愿者把站牌换成借书牌。下雨天，孩子们喜欢坐最后一排，那里离大人的招呼最远。我问他们车什么时候开。一个孩子说：“等雨停。”
 
 临港公交把两辆淘汰的 17 路改成阅读车。车身编号 314、714，皆为蓝色座椅、橙色拉手。书多得摆不下，两车后排都绑了书架。司机戏称它们是「末班车」。
 两辆车均已卸掉车轮，固定在地基。原车窗上各有不同的店铺广告。六月补记　罗师傅送来一本《不开走的车》，有两个天天坐车的小乘客，认车比他还快。
 
-罗师傅提醒我，两辆车长得一样，窗上的旧广告却不同。有次送书的人走错院子，抱着纸箱绕了大半圈。市图书馆把车窗广告和阅读车安放地点分开存档。记者在两张纸上找了半天，没找到同一个名字。`)
+罗师傅提醒我，两辆车长得一样，窗上的旧广告却不同。有次送书的人走错院子，抱着纸箱绕了大半圈。市图书馆把车窗广告和阅读车安放地点分开存档。我在两张纸上找了半天，没找到同一个名字。`)
 add("ad",G,"2025.05.30","车窗广告 · 补贴退款表","车号314 车号714 车身编号314 车身编号714 沿街广告补贴 飞鱼修表 飞鱼 修表 广告 手表 314 714 17路 车身 车窗广告退款表 车窗广告 车窗广告补贴 沿街广告补贴·退还表 沿街广告补贴退还表",
 `旧窗广告　　　　实退　　　　收款人
 飞鱼修表　　　　42 元　　　店主本人
@@ -1191,8 +1215,8 @@ add("cart",D,"2025.06.14","西站卸货记录 · 灰色手推车","灰车底联 
 这张清单只能说明包裹卸下来了，不能证明谁又把它们领走了。`)
 add("cup",C,"2025.06.16","半杯茶 · 老秦回访","半杯茶 水房 电话 老秦 最后 目击 车闸 陈平 1657 水房目击 最后见面 警方走访 最后一次见到陈平 陈平最后出现 陈平最后目击 老秦证言 老秦回访",
 `回访附件／家属同意阅览的节录
-访问地点为西站水房。老秦坚持坐在靠窗的凳子上，说那天陈平就站在对面。采访人请他先只讲亲眼所见，传闻另记。老秦摸了摸桌上的茶渍，问这是不是又要画路线图。
-他说自己跟陈平住过一层楼，认人不靠衣服。他们小时候在同一个澡堂排队，陈平左手拿搪瓷杯，杯口缺了一小块。
+访问地点为西站水房。老秦坚持坐在靠窗的凳子上，说那天陈平就站在对面。采访人请他先只讲亲眼所见，传闻另记。老秦摸了摸桌上的茶渍，问：“这是不是又要画路线图？”
+他说自己跟陈平先是楼上楼下，后来住过隔壁，认人不靠衣服。他们小时候在同一个澡堂排队，陈平左手拿搪瓷杯，杯口缺了一小块。
 
 老秦｜我以前跟他住隔壁，上来一看就知道是陈平。他在水房给我倒水。电话响的时候我看了一眼钟，四点五十七。
 调查员｜电话是谁打的？
@@ -1229,7 +1253,8 @@ add("adextra",N,"2025.04.17","城市公交退役表","17路 公交车 17路公�
 志愿者募集儿童书，封面写有名字的也收。有人把一本练习册塞进了捐书箱，扉页写着「爸爸代签」。`)
 add("gateposter",G,"2025.06.14","风雨夜 · 紧急寻人告示","失联 失踪 陈平 寻人 西站 0719 19点12 1912 失踪告示 家属寻人",
 `家属提供的寻人告示底稿
-许春梅把照片裁了三遍，最后选了一张没有看镜头的。照片里陈平正在低头修车门，袖口卷到肘上。她说这张比较像他，证件照太年轻了。打印店问联系电话放多大，她说大一点，别让人看不清。
+许春梅把照片裁了三遍，最后选了一张没有看镜头的。照片里陈平正在低头修车门，袖口卷到肘上。她说：“这张比较像他，证件照太年轻了。”
+复印店老板问联系电话放多大。许春梅说：“大一点，别让人看不清。”
 
 6 月 14 日 22:30 登记。陈平，西站配送员，最后位置暂录「19:12 春江里」。依据为站内轨迹截图，待补现场证言。附注见西站《派送报表》。
 家属另报：白色面包车，车号 507。右边车门把手不牢，要用两只手才能拉开。
@@ -1240,9 +1265,9 @@ add("gateposter",G,"2025.06.14","风雨夜 · 紧急寻人告示","失联 失踪
 add("pressreturn",N,"2027.06.14","地图停在十九点十二分","陈平 寻人 失踪 末班车 搜寻 路线图 十九点十二分 梁禾",
 `记者梁禾／旧闻回访
 许春梅从抽屉里取出那张路线图时，先把杯子挪开了。纸边起了毛，六个地址被圆珠笔描过，最后一个旁边写着十九点十二分。她说当年每到一户，都先问有没有收到快递。对方点头，他们就去下一家。
-她后来觉得自己少问了一句。她没有说是哪一句，只把图折回原来的折痕。女儿在厨房喊她，锅里的水快干了。
+她后来觉得自己少问了一句。她没有说是哪一句，只把图折回原来的折痕。女儿在厨房喊：“妈，锅里的水快干了！”
 西站当年是照着照片上传记录写的说明。地方报纸沿用了“仍在派送”的措辞，本次回访未找到能够当面辨认司机的收件人。车辆后来在旧港寻回，详情见家属保留的《旧港车辆调查记录》。
-本报采访了末班车的读者。对方说自己抱走了一个纸箱和四本书，没有乘车离开。关于那辆车的来历，请参阅本报《没有终点的17路》。
+本报记者找到了一位在车上取件的读者。对方说自己抱走了一个纸箱和四本书，没有乘车离开。关于那辆车的来历，请参阅本报《没有终点的17路》。
 采访结束时，许春梅问旧报纸能不能按月份翻。她想找那年下雨前的几天，看看有没有一条消息，当时没人觉得值得记住。
 六月二十一日编后记　梁禾把那张报纸借给同行周遥。还回来的时候，里面夹着两张校样，一张圈出了「仍在」，另一张的题目是《十九点十二分，报纸多写了哪两个字》。`)
 add("policecar","临港公安 · 家属阅档","2025.06.17","旧港车辆调查记录 · 家属查阅版","旧港 车辆 查验 警方 陈平 失踪 白色面包车 507 寻人 车辆调查 警方调查 警方记录 旧港车辆查验摘录",
@@ -1254,7 +1279,7 @@ add("policecar","临港公安 · 家属阅档","2025.06.17","旧港车辆调查�
 add("independent","岸线周刊","2025.06.21","那一夜，地址还在，路已经断了","接雨点 暴雨 临时交接 记者 第三方 港机礼堂 汽水厂 松桥小学",
 `撰文／周遥　摄影／读者提供
 暴雨过后的第四天，我们沿着居民留言走访临时交接点。收件人常说“在楼下拿的”，再问一句，才知道那晚他们借住在学校或剧场，楼下已经不是自己的楼下。
-松桥小学的志愿者记得有人拎着湿鞋进门，怕踩坏体育馆的地板。墙上鲸鱼的尾巴刚补过金黄色的漆，孩子们绕着它排队。另一所学校也有鲸鱼，连我们带去的照片都认错了一次。
+松桥小学的志愿者记得有人拎着湿鞋进门，怕踩坏体育馆的地板。墙上鲸鱼的尾巴刚补过金黄色的漆，孩子们绕着它排队。另一所学校也有鲸鱼，我们拿着照片，也认错过一次。
 港机礼堂的舞台没有撤幕，道具救生圈靠在折椅旁。演员说撤场公告发出去时，旧场地的演出预告已经卖到报摊。有人举着那张报纸来找他们，问为什么电话里说的地点跟纸上不一样。
 汽水厂的阅读车里堆着书，最后一排腾出半张座位放纸箱。收件短信晚于现场交接，有人走回家才看到提示，以为还要再去取一次。负责叫号的人把每次换号的时刻写在簿子上，说怕有人回来争论。
 这些簿子后来随叫号屏交回，按地点保存。三处现场能否对应到某一件货，需要核对现场照片。采访中的概括不能替代逐件辨认。`)
@@ -1286,8 +1311,10 @@ annualRecord(0,"portrait",P,"2028.09.30","年度员工 · 食堂合影","合影 
 退回意见　先别裁。食堂师傅说，椅子得留着。
 纸袋上粘过一张午间评审会的便条。背面透着夏宁的铅笔字，掌声留到最后。`,10)
 annualRecord(0,"cameraNote",D,"2028.09.30","摄影手记 · 四碗面","合影 摄影手记 摄影师 站位 名单 红柄 螺丝刀 合影里有谁 合影名单 合影站位 照片里的人 白袖套 白长袖 邵站长 食堂 运务内网",
-`我问谁能把椅子修稳。何有福蹲下去拧了两下，起身的时候还攥着那把红柄螺丝刀。站他旁边的小伙子把白袖子往下拉。我只记得他蹲在记录席底下找过一颗扣子。邵站长最后一个来，借我的镜头布擦了眼镜。
-一共就这三个人入镜。我说要不先把奖杯捧起来？他们互相看了看。老何说放那儿就行。他把椅子往前挪了半步。
+`食堂合影摄影师手记
+我问：“谁能把椅子修稳？”何有福蹲下去拧了两下，起身的时候还攥着那把红柄螺丝刀。站他旁边的小伙子把白袖子往下拉。我只记得他蹲在记录席底下找过一颗扣子。邵站长最后一个来，借我的镜头布擦了眼镜。
+一共就这三个人入镜。我提议：“要不先把奖杯捧起来？”
+他们互相看了看。老何说：“放那儿就行。”他把椅子往前挪了半步。
 后补照片栏空白。底片未拼接。`)
 annualRecord(0,"canteen",F,"2028.10.02","食堂那碗面给谁留的","食堂 合影 四碗面 颁奖 照片里的人 站位",
 `面汤｜我掌勺的，站在拍照那人背后。照片里有老何、邵站长。中间那个我叫他白袖口，他替夏宁搬过蒸笼。白衬衣那个是站长，别再拿他的照片发寻人帖了。
@@ -1311,18 +1338,19 @@ annualRecord(1,"driver",F,"2026.11.09","蒲记修理铺的留言簿 · 旧船票
 annualRecord(1,"workshop",N,"2026.11.12","船厂散了，星期三还在修东西","何有福 船厂 修门 修门师傅 旧船票 左撇子 白堤 门铃",
 `梁禾／口述小记
 星期三是何有福在白堤的义修日。退休前他在船厂装舱门，工具包里有一沓作废的渡船票，垫合页正好。他用左手，给徒弟示范时得让人站到对面。
-上周日是个例外。他去送米，把一扇门修得太安静，第二天只好再走一趟。老人给我看他装好的铃，说这回连隔壁也知道闺女回来了。
+上周日是个例外。他去送米，把一扇门修得太安静，第二天只好再走一趟。收米的老人给我看老何装好的铃，说：“这回连隔壁也知道闺女回来了。”
 十二月补记　老何把退下来的经历写了寄给厂里编文集的人，开头是他给自己开的那张介绍信。`)
 annualRecord(1,"medicine",C,"2027.05.21","感谢信 · 六楼的药","药 送药 白堤药房 六楼 送药上楼 谁送的药 送药的感谢信 感谢信 长袖 白袖套 陈师傅",
-`陈师傅：
-我在楼下给你指了六楼，你说你上去，我在原地等。过了一刻钟你又下来，说我老伴没听清，得麻烦我写几个大字。你从白长袖里抽出一支铅笔，把药盒翻过来给我当桌子。
+`白堤六楼住户来信
+陈师傅：
+我在楼下给你指了六楼，你说：“我上去，您在这儿等。”过了一刻钟你又下来，说我老伴没听清，得麻烦我写几个大字。你从白长袖里抽出一支铅笔，把药盒翻过来给我当桌子。
 天那么热，你两只袖口都洇湿了，还把自己的作业纸撕给我。我孙子说，纸上画的是两块木头咬在一块儿。
 你走得急，忘了拿笔。一直搁在白堤药房柜台上。
 附　称呼照派件短信抄录。
-七月回信　您问那张作业纸怎么办，学校说他把缺了角的纸补成一张桌子，交了。`)
+七月，西站回信您问那张作业纸怎么办，学校说他把缺了角的纸补成一张桌子，交了。`)
 annualRecord(1,"joinery",N,"2027.05.24","夜校木工班 · 铅笔回来了","林舟 夜校 木工班 木工 燕尾榫 铅笔 白长袖 长袖 白袖套 送药",
 `岸边夜校的老师每次点名都要喊两声林舟。头一声，小伙子往往在门外把车挪到不挡道的地方。
-五月二十一日晚，他交了一张缺角的燕尾榫作业。老师问他为什么撕，他说给白堤六楼的阿姨写字了。那天他替药房送了最后一趟，铅笔忘在楼下。
+五月二十一日晚，他交了一张缺角的燕尾榫作业。老师问他为什么撕，林舟说：“给白堤六楼的阿姨写字了。”那天他替药房送了最后一趟，铅笔忘在楼下。
 他的白长袖是拿旧校服改的。白天骑车怕晒，晚上刨木头怕扎。今天上课前，药房把笔送来了，削得很尖。`)
 annualRecord(1,"pharmacy",D,"2027.05.21","白堤药房 · 晚间送药登记","白堤药房 药房 送药 六楼 林舟 铅笔 夜校 白堤药房·晚间取送簿 白堤药房晚间取送簿 运务内网",
 `末趟　六楼老两口的两盒药。经手人林舟，柜员当面交给他，双方签了字。来回两趟楼梯，晚了些。
@@ -1330,13 +1358,13 @@ annualRecord(1,"pharmacy",D,"2027.05.21","白堤药房 · 晚间送药登记","�
 annualRecord(1,"porridge",F,"2028.08.12","白堤粥铺 · 那个不肯上楼的陈师傅","白堤粥铺 粥铺 银镯 手镯 女快递员 女人 门口 包裹 送布 粥铺留言 陈师傅",
 `小河虾｜去年五月那封感谢信说他一口气跑上六楼，今天两层都不肯上。把一包围裙布放我店门口就走了。
 一纸船｜你出去晚了。她没走，坐在后巷台阶上揉膝盖。
-小河虾｜我出去时她正跟隔壁阿姨借剪子。她说要是过意不去，留两碗粥，一碗不要葱。
+小河虾｜我出去时她正跟隔壁阿姨借剪子。她说：“要是过意不去，留两碗粥，一碗不要葱。”
 小河虾｜我叫她陈师傅，她回头了。短信上也写着陈平。`)
 annualRecord(1,"mending","岸线周刊","2028.08.19","补衣摊前，椅子比人先到","补衣摊 缝补 许春梅 蓝线 银镯 蓝线银镯 围裙 粥铺 女快递员",
-`周遥　白堤早市
-许春梅每天支摊，先放一把小椅子。有人问裤脚改短多少，她就让人坐下试，说站着合适，坐下就短了。
-粥铺老板提着一摞围裙来，跟她约好了收边。老板娘说，早知道你膝盖不好，就叫我儿子送过来。
-「你下来接了我还怎么量你的裤子？」她说。笑完就低头拆线。她很少讲自己家的事，椅子底下压着一叠寻人启事，倒是任谁都能拿。`)
+`记者周遥　白堤早市
+许春梅每天支摊，先放一把小椅子。有人问裤脚改短多少，她就让人坐下试，说：“站着合适，坐下就短了。”
+粥铺老板娘提着一摞围裙来，跟她约好了收边。“早知道你膝盖不好，就叫我儿子送过来。”
+“你要不来，我还怎么量你的裤子？”许春梅说。笑完就低头拆线。她很少讲自己家的事，椅子底下压着一叠寻人启事，倒是任谁都能拿。`)
 annualRecord(1,"apron",F,"2028.08.20","围裙改短了，来认领","粥铺 围裙 蓝线 星期天 补衣摊 许春梅 银镯",
 `星期天｜白堤粥铺的围裙改好了，一共十二条。别再跑来摊上了，我带过去。
 小河虾｜这回您坐着吧。布钱我已经付了，改边的钱也得收。
@@ -1351,9 +1379,10 @@ annualRecord(2,"audit",M,"2028.10.18","白堤三单 · 派送账号核对记录"
 三单用过两台手持机，登录的都是陈平的同一个个人账号。每一单从扫码、拍照到确认送达，中途都没换账号，事后也没改派。机器没有拍下操作人的脸。
 转交说明　编辑夏宁来借这张表，想改上期站报的图注。附件随《回复所有人》一并发还。`)
 annualRecord(2,"book",D,"2028.10.18","值班长回信 · 谁按了确认送达","复函 值班长 提交 本人 代班 代送 签字 回访 交接 值班长回信 值班长复函 确认送达 谁按的提交 值班长复函·谁按的提交 值班长复函谁按的提交 运务内网 PDA 手持设备 终端",
-`你问有没有可能一个人跑腿，另一个人留在站里点「确认送达」。我把当时的回访记录找出来了。
-米袋那家说，门刚不响，师傅把红柄起子夹在胳膊下，当着老人的面在手持机上点了「确认送达」。药房柜员陪白袖子下楼，看他在柜台边点了「确认送达」。第三段我只收到半截，正替夏宁补发。
-三次回访的原话分别记在三年里。记录里只写了这些特征，没查身份证。纸背有一行铅笔字，「月底找食堂对账」。
+`西站值班长刘师傅给方远的回信
+小方，你问有没有可能一个人跑腿，另一个人留在站里点「确认送达」。我把当时的回访记录找出来了。
+米袋那家说，门铃刚停，师傅把红柄起子夹在胳膊下，当着老人的面在手持机上点了「确认送达」。药房柜员陪白袖子下楼，看他在柜台边点了「确认送达」。第三段我只收到半截，正替夏宁补发。
+三次回访，分散在三年的记录里。记录里只写了这些特征，没查身份证。纸背有一行铅笔字，「月底找食堂对账」。
 夏宁说杜先生写信来，信封背面写着「请把感谢信退给我」，她还没拆开，就知道得把上个月的版面翻出来。`)
 annualRecord(2,"counterNote",C,"2028.10.18","白堤回访录音 · 屏幕朝外","回访 白堤回访 录音 提交 妥投 终端 三件 持机人",
 `以下三段录音分别来自送米那家、药房和粥铺隔壁。
@@ -1372,7 +1401,7 @@ annualRecord(3,"schoolAid",N,"2027.09.10","助学回访 · 一只多余的饭盒
 `梁禾／双井里社区
 开学那天陈小满带了个空饭盒。食堂换了刷卡机，家长都知道，她也知道。她说装两只没吃完的馒头带走，晚上妈妈收摊就不用做饭了。
 老师劝她把助学申请填了。她说家里已经交过钱了，把表折好，夹进了同桌的课本里。
-「我爸还在上班。只是暂时回不了家。」
+小满对我说：“我爸还在上班。只是暂时回不了家。”
 采访结束后，她追下楼来，让我把「暂时」两个字留着。`)
 annualRecord(3,"ferryBill",T,"2026.12.11","旧港船户 · 第二趟油钱","旧港 油钱 寻人 找人 搜寻 寻人费用 船户 船费 寻人启事",
 `十二月十一日　旧港内河　谭家船
@@ -1406,42 +1435,47 @@ index.medicine.alias+=' 杜敬山'
 function reading(id,chapterFrom,after,genre,src,date,byline,title,words,text){
  add(id,src,date,title,[genre,byline,words,'长文',genre==='公司史'?'海汐速递公司史 公司历史 公司沿革 企业历史 公司简介 企业大事记 公司大事记':genre==='办事通知'?'事项 通知 办事指南':genre==='书摘'?'书籍 图书 书摘':genre==='期刊'||genre==='校刊'?'杂志 期刊':genre==='特写'||genre==='调查报道'?'报道 新闻 新闻报道':'故事'].join(' '),text.trim())
  const d=docs.at(-1)
- Object.assign(d,{reading:true,chapterFrom,after,genre,byline})
+ Object.assign(d,{reading:true,chapterFrom,after,genre,byline,voice:byline.split('｜')[0]})
  index[id]=d
 }
 function availableReading(d,chapterNumber,solved){
  return chapterNumber>d.chapterFrom || (chapterNumber===d.chapterFrom && (d.chapterFrom<2||solved>=d.after))
 }
 
-reading('watchdoors',0,0,'特写','临港日报','2026.09.04','梁禾　城市现场','拆楼以后，她替六十户人家看门','双井里 双井里四栋 旧门 绿门 回迁 榆木计划 旧门铭牌 蓝牌 砂糖橘 陈伯 海桐里 带门上楼 拆迁 新闻',`
-八月最后一个星期，姚素琴每天下午五点锁上自家的防盗门，去旧校舍看一晚上的门。人家听说她找了份差事，问她坐在传达室里闷不闷。姚素琴说，传达室早拆了，我坐在操场上，四面八方全是门。
-六十扇。高矮不齐，底下垫着从器材室拆出来的跳箱板。离篮球架最近的一扇是绿的，邮递员把车往它跟前一停，伸手就去按铃。姚素琴在背后叫他，说师傅，那户人家还在亲戚家借住呢。
+reading('watchdoors',0,0,'特写','临港日报','2026.09.04','梁禾 · 现场记者｜城市现场','拆楼以后，她替六十户人家看门','梁禾　城市现场 双井里 双井里四栋 旧门 绿门 回迁 榆木计划 旧门铭牌 蓝牌 砂糖橘 陈伯 海桐里 带门上楼 拆迁 新闻',`
+八月最后一个星期，姚素琴每天下午五点锁上自家的防盗门，去旧校舍看一晚上的门。人家听说她找了份差事，问她坐在传达室里闷不闷。姚素琴笑了。“传达室早拆了。我坐在操场上，四面八方全是门。”
+六十扇。高矮不齐，底下垫着从器材室拆出来的跳箱板。离篮球架最近的一扇是绿的，邮递员把车往它跟前一停，伸手就去按铃。姚素琴在他背后喊：“师傅，那户人家还在亲戚家借住呢！”
 # 一把钥匙认错了两回
 双井里四栋拆除前，街道答应，愿意把旧门装回新家的住户，可以把门交给木工车间。起初人人觉得自家的门一眼就能认出来。头一场大雨过后，车间把翘起来的漆皮铲了，来认门的两兄弟拿着同一把钥匙，一人守住一扇，吵得要请母亲来。
-水管工陈伯蹲下去，拿指甲刮出门底下的两道白杠。小儿子小时候学骑车，连人带车撞上去，车把上缠着白胶布。兄弟俩这才笑出来。陈伯回头叫人买了蓝底铝牌，每扇门钉一块，进车间时登记，出车间时再抄一遍。
-姚素琴拿出一支细毛笔，给绿门上的「四十七」补了最后一钩。我问她，四十七号那户人家住哪儿？她把笔往搪瓷盘上一搁，笑了。「你问的是门呀，还是人呀？找门，往篮球架那边去。找人，得等我翻本子。」
+水管工陈伯蹲下去，拿指甲刮出门底下的两道白杠。原来，这家的小儿子学骑车时连人带车撞上去，车把上缠着白胶布。兄弟俩这才笑出来。陈伯回头叫人买了蓝底铝牌，每扇门钉一块，进车间时登记，出车间时再抄一遍。
+姚素琴拿出一支细毛笔，给绿门上的「四十七」补了最后一钩。我问她：“四十七号那户人家住哪儿？”
+她把笔往搪瓷盘上一搁，笑了。“你问的是门呀，还是人呀？找门，往篮球架那边去。找人，得等我翻本子。”
 我在现场见到的登记簿上有两栏。一栏抄蓝牌，一栏抄送往哪一户。街道把这摊活并进了榆木计划，几户人在海风论坛上互相传的那张旧门安装记录，就是从这本簿子誊出来的。
 # 夜里来过一个女孩
-值夜的第三天，一个女孩骑车赶来，问能不能进操场找一件东西。她找到了那扇绿门，摸了摸门背，拧着眉毛问，谁把钩子拔了？
-姚素琴找来搪瓷盘，里头一堆门链、猫眼、小铁钩。女孩专拣歪的。挑到一只，她把从车筐里带来的粉伞挂上去试，伞柄上的豁口恰好卡住一处焊疤。她说就是这个了，能不能别给我掰直。姚素琴后来跟我学，那把伞一松手，伞尖就往墙那头歪，轻轻敲两下。她问小姑娘，家里就没个会扶正的人？小姑娘说，有，就是他装歪的。
+据姚素琴回忆，她值夜的第三天，一个女孩骑车赶来，问能不能进操场找一件东西。她找到了那扇绿门，摸了摸门背，皱着眉头问：“谁把钩子拔了？”
+姚素琴找来搪瓷盘，里头一堆门链、猫眼、小铁钩。女孩专拣歪的。挑到一只，她把从车筐里带来的粉伞挂上去试，伞柄上的豁口恰好卡住一处焊疤。“就是这个了。能不能别给我掰直？”女孩说。
+姚素琴比画给我看。手一松，伞尖就往墙那头歪，轻轻敲两下。她当时问小姑娘：“家里就没个会扶正的人？”
+“有。”小姑娘说，“就是他装歪的。”
 交班时姚素琴怕忘了，找了根鞋带，把钩子系在绿门上。后来，海桐里有个叫砂糖橘的住户给我看了一张楼道照片。那把伞又挂回了原位，伞尖底下接水的，还是一只印着双井里小学字样的塑料杯。
-姚素琴现在住松园。她说，六十扇门里，没有一扇是她的。我问她怎么没留。她从衣兜里掏出一只旧门铃，叫我按。隔着两层布，里面传出一声细细的鸟叫。
+姚素琴现在住松园。六十扇门里，没有一扇是她的。我问她：“您怎么没给自己留一扇？”她从衣兜里掏出一只旧门铃，叫我按。隔着两层布，里面传出一声细细的鸟叫。
 `)
 
-reading('umbrella',0,0,'书摘','临港市图书馆','2022.06.01','《操场边的小卖部》　沈玉兰 著','借出去的伞，少收了一把','粉伞 童伞 粉色雨伞 运动会 小满爸爸 双井里小学 陈小满 雨伞 小卖部 书籍 回忆录 绿门',`
+reading('umbrella',0,0,'书摘','临港市图书馆','2022.06.01','沈玉兰 · 双井里小学小卖部店主｜《操场边的小卖部》','借出去的伞，少收了一把','《操场边的小卖部》　沈玉兰 著 粉伞 童伞 粉色雨伞 运动会 小满爸爸 双井里小学 陈小满 雨伞 小卖部 书籍 回忆录 绿门',`
 我在双井里小学卖了二十三年文具，最不乐意卖的东西是学生雨伞。新伞到店，孩子们十个有九个要把伞撑开，在屋里转一圈。我那排放墨水的玻璃架子就跟着抖。后来我把伞吊在檐下，来一辆公交车，伞骨就哗啦啦响，倒替我省了一只招呼客人的铃。
-那年春季运动会，学校从我这里订了一批粉伞，布面上印一只长耳朵兔子。体育老师挑的颜色。他说站在马路对过，隔老远都知道哪个孩子乱跑。我想，也就他这么想，谁家丢了孩子，往一百只一模一样的兔子底下找？
-开幕式刚过，天像有个人把一盆洗衣水兜头泼下来。我剪开箱带，把伞往外递。领操的孩子站在我旁边拿铅笔记，一笔一把。到最后只剩一根扎伞的橡皮筋，手里还捏着接力棒的小姑娘问我，沈老师，还有没有坏的？
-我给她拿了一把样品。伞柄摔过，缺了块月牙。她把手贴上去试，说不扎。我说你爸来接你没有。她拿接力棒朝校门一指。一个穿快递工作服的人，裤腿卷到大腿根，正把两个一年级的小孩一个一个往干地上背。
+那年春季运动会，学校从我这里订了一批粉伞，布面上印一只长耳朵兔子。体育老师挑的颜色。他说：“站在马路对过，隔老远都知道哪个孩子乱跑。”我想，也就他这么想，谁家丢了孩子，往一百只一模一样的兔子底下找？
+开幕式刚过，雨就下来了，像有人把一盆洗衣水兜头泼下来。我剪开箱带，把伞往外递。领操的孩子站在我旁边拿铅笔记，一笔一把。到最后只剩一根扎伞的橡皮筋，手里还捏着接力棒的小姑娘问我：“沈老师，还有没有坏的？”
+我给她拿了一把样品。伞柄摔过，缺了块月牙。她把手贴上去试了试，说：“不扎。”
+我问：“你爸来接你没有？”她拿接力棒朝校门一指。一个穿快递工作服的人，裤腿卷到大腿根，正把两个一年级的小孩一个一个往干地上背。
 # 家长栏
-雨小一点，我替门房补志愿者登记。那人报了姓名，我耳背，没听清。他又说了一遍，我正忙着给一只湿透的书包套塑料袋。等我把登记本递过去，他歪着左手写了四个字，小满爸爸。纸都洇破了。
-他闺女在旁边说，你以后去别的地方也这么写，人家怎么知道我是谁？他想了想，把笔给她，说，那你在边上补全吧。
+雨小一点，我替门房补志愿者登记。那人报了姓名，我耳背，没听清。他又说了一遍，我正忙着给一只湿透的书包套塑料袋。等我把登记本递过去，他歪着左手写了四个字，“小满爸爸”。纸都洇破了。
+他闺女在旁边问：“你以后去别的地方也这么写，人家怎么知道我是谁？”
+她爸想了想，把笔递给她。“那你在边上补全吧。”
 她写了个陈字，听见老师喊集合，拔腿就跑。她爸拎着伞追上去，她又折回来把伞夺走。父女两个肩挨肩走了一段，她把手举得很高，伞顶只遮着她爸的头。雨水沿着她自己的辫子往下淌。
-第二天报纸登了运动会被大雨截停的消息。照片里，我的小卖部占了半个版面，父女俩只露出四条腿。我拿给来买橡皮的小满看。她一眼认出了自己的鞋，说这张我也要。那双鞋她跑接力的时候丢了一只，回头捡，叫全年级看了笑话。
-我把报纸裁给了她。到年底盘账，样品伞还在账上挂着。我在最后一栏写，借出一把，等她长高了再还。
+第二天报纸登了运动会被大雨截停的消息。照片里，我的小卖部占了半个版面，父女俩只露出四条腿。我拿给来买橡皮的小满看。她一眼认出了自己的鞋。“这张我也要！”那双鞋她跑接力的时候丢了一只，回头捡，叫全年级看了笑话。
+我把报纸裁给了她。到年底盘账，样品伞还在账上挂着。我在最后一栏写下这么一句：“借出一把，等她长高了再还。”
 `)
 
-reading('depot',0,0,'公司史','海汐速递 · 西站站史馆','2024.11.09','站史编写组　口述人 费师傅','木料场里长出了一座快递站','海汐速递 公司历史 公司史 西站历史 西站站史 西站 临港西站 南栈 南栈路 木料仓 手持机 回收袋 港线 班车 企业沿革 物流公司',`
+reading('depot',0,0,'公司史','海汐速递 · 西站站史馆','2024.11.09','费师傅口述｜站史编写组整理','木料场里长出了一座快递站','站史编写组　口述人 费师傅 海汐速递 公司历史 公司史 西站历史 西站站史 西站 临港西站 南栈 南栈路 木料仓 手持机 回收袋 港线 班车 企业沿革 物流公司',`
 # 一九九六年，寄一副眼镜
 公司筹备处收到的第一笔运费是两块钱。那天下午，白堤眼镜店配好一副老花镜，船上等着用。店老板把它交给回旧港的木料车，往驾驶室里扔了两枚硬币。司机急着把钱还给他，手一松，眼镜盒掉进座位缝里。全车人拆了坐垫，才在一截烂木头旁边找到它。
 费师傅记得那副眼镜，因为垫子就是他缝回去的。下趟发车，司机在墙上钉了个搁小件的木匣子。没过半年，墙上有了两排匣子，寄件的人每天把钱塞进一只玻璃罐。年底，木料场腾出南边一间仓库，办了海汐速递的第一个收件柜台。
@@ -1451,511 +1485,563 @@ reading('depot',0,0,'公司史','海汐速递 · 西站站史馆','2024.11.09','
 # 从竹筐到充电架
 最初跑港线的班车出门捎包裹，回来捎竹筐。遇上雨，司机拿油布一蒙，到了西站才知道少了几只。后来班车每停一站，司机就把收来的东西封好，留一份封条号码，再把车开上秤。费师傅的抽屉里至今留着第一本称重记录，纸薄得能隔着看见掌纹。
 公司给快递员换上手持机以后，南栈挪走了一排筐，装上靠窗的充电架。遇到沿岸大片断网，西站试过让班车把机器装进回收袋带回来。机子往架子上一放，屏幕上憋了一路的照片一张张往外跳。维修架子的师傅嫌插头老松，在每个插座底下拿铅笔写了一个「按」字。
-站史馆开门那天，费师傅送来一块从前的木匣盖。馆员请他写用途。他想了半天，写道，放眼镜，放假牙，放赶不上船的人托你带给船上那个人的东西。
+站史馆开门那天，费师傅送来一块从前的木匣盖。馆员请他写用途。他想了半天，提笔写道：“放眼镜，放假牙，放赶不上船的人托你带给船上那个人的东西。”
 `)
 
-reading('bench',0,0,'人物','岸线周刊','2028.03.18','周遥　街角手艺人','蒲师傅不肯扔的那截胶带','蒲记 蒲师傅 手持机 腕带扣 黑胶带 蒲记修理铺 维修 充电位 西站 南栈 缝纫盒 人物 故事',`
+reading('bench',0,0,'人物','岸线周刊','2028.03.18','周遥 · 采访记者｜街角手艺人','蒲师傅不肯扔的那截胶带','周遥　街角手艺人 蒲记 蒲师傅 手持机 腕带扣 黑胶带 蒲记修理铺 维修 充电位 西站 南栈 缝纫盒 人物 故事',`
 我去蒲记修理铺取台灯，看见柜台上压着一本婚宴用的礼金簿。翻开第一页，男方亲友一栏填着「塑料壳，左下角烫了一个小坑」。女方亲友一栏填着「右边少两颗螺丝」。礼金数额一栏，一分钱也没有。
-「你把灯搁回去。」蒲师傅说。他在第三页找到一行，把灯底翻给我看。白色塑料底座上有个圆圆的烫痕。我初中写作业时拿香头烫的，当时怕挨骂，拿贴画盖了十几年。灯罩换过，电线换过，底座还在。他把台灯交给我，这才在那行字上打了一个勾。
+“你把灯搁回去。”蒲师傅说。他在第三页找到一行，把灯底翻给我看。白色塑料底座上有个圆圆的烫痕。我初中写作业时拿香头烫的，当时怕挨骂，拿贴画盖了十几年。灯罩换过，电线换过，底座还在。他把台灯交给我，这才在那行字上打了一个勾。
 # 谁的东西
-西站有几年在他铺子里修手持机。每次抱来一摞，搁在柜台上，等人来领。站里的小伙子图省事，说拿靠窗那台。蒲师傅问他，窗子挪过地方没有？小伙子说你铺子的窗子还能动？两个人说了半天，一个说的是南栈的充电位，一个说的是蒲记的柜台。
-那天取错机器的人走出两条街才折回来。从此蒲师傅给西站开维修收条，多写两样，机身上印的数字，和修过哪一边。哪怕只拿黑胶带缠了一圈腕带扣，也画一笔。他拿给我看一张旧收条，上头画了两只小小的手，连大拇指都画全了。
-我以为他分不清左右。他叫我把手心朝上，再朝下，问现在左边是哪边。「来的人说他看见的左边，我得知道他手里那台东西，脸朝着谁。」
-他从礼金簿里抽出一根褪了色的蓝线，拿我手腕试了试。扣眼松了，往插销上多绕几匝线，手腕再细也滑不出来。我说你干脆都贴上黑胶带吧。他把插销一拔，腕带啪地落在桌上。
-「这才轮得到胶带。没了插销，线往哪儿绕？西站送来的都是这款。我拿黑胶带救过的，有一台算一台，全是丢了插销的。」
+有几年，西站的手持机都送到蒲记来修。站里的人每次抱来一摞，修好一台领走一台。有一回，一个小伙子来取机器，图省事，说：“拿靠窗那台。”
+蒲师傅问：“窗子挪过地方没有？”
+“你铺子的窗子还能动？”
+两个人说了半天，一个说的是南栈的充电位，一个说的是蒲记的柜台。
+那天取错机器的人走出两条街才折回来。从此蒲师傅给西站开维修收条，总要写清机身上印的数字，还要注明修的是哪一边。哪怕只拿黑胶带缠了一圈腕带扣，也画一笔。他拿给我看一张旧收条，上头画了两只小小的手，连大拇指都画全了。
+我以为他分不清左右。他叫我把手心朝上，再朝下，问我：“现在左边是哪边？”
+蒲师傅说：“来的人说他看见的左边，我得知道他手里那台东西，脸朝着谁。”
+他从礼金簿里抽出一根褪了色的蓝线，拿我手腕试了试。扣眼松了，往插销上多绕几匝线，手腕再细也滑不出来。我说：“您干脆都贴上黑胶带吧。”他把插销一拔，腕带啪地落在桌上。
+蒲师傅指着那根腕带说：“这才轮得到胶带。没了插销，线往哪儿绕？西站送来的都是这款。我拿黑胶带救过的，有一台算一台，全是丢了插销的。”
 他叫我把线解下来，还给他。那是他老伴从前盘扣子剩下的线，用到今天，还剩半轴。
 # 营业到最后一班车
-快打烊的时候，一位女客拿来一只铁皮缝纫盒，盒盖关不拢，里面夹着一沓蓝纸。蒲师傅找不到合适的搭扣，想把盒盖卸下来带去配。女客问要几天。三四天吧。她说那先算了，明天一早还得带去盐灯房。
-她走后，蒲师傅在礼金簿上画了一只搭扣。我说这单你又没接。他从柜台沿上揭下一截粘过好几次的胶带，贴在那个小小的图旁边，免得翻起来找不着。
-「她来过两回了。万一我哪天碰见一个呢。」
+快打烊的时候，一位女客拿来一只铁皮缝纫盒，盒盖关不拢，里面夹着一沓蓝纸。蒲师傅找不到合适的搭扣，想把盒盖卸下来带去配。女客问：“要几天？”
+“三四天吧。”蒲师傅说。
+“那先算了，明天一早还得带去盐灯房。”
+她走后，蒲师傅在礼金簿上画了一只搭扣。我说：“这单您又没接。”他从柜台沿上揭下一截粘过好几次的胶带，贴在那个小小的图旁边，免得翻起来找不着。
+“她来过两回了。”蒲师傅说，“万一我哪天碰见个合适的搭扣呢？”
 `)
 
-reading('windows',0,0,'地方志','旧港文史丛书','2021.12.03','《沿着潮线走》节选　郭芦','三扇圆窗为什么只亮两扇','盐灯房 原盐务所 旧港 守灯人 三扇圆窗 档案寄存处 蓝纸 港线 书籍 地方志',`
+reading('windows',0,0,'地方志','旧港文史丛书','2021.12.03','郭芦 · 作者｜《沿着潮线走》节选','三扇圆窗为什么只亮两扇','《沿着潮线走》节选　郭芦 盐灯房 原盐务所 旧港 守灯人 三扇圆窗 档案寄存处 蓝纸 港线 书籍 地方志',`
 从鱼市口顺着石阶下去，走到卖冰的棚子，停一下。看对岸，有座小房子像一只横躺的煤球炉，朝水一面三个圆孔。当地孩子把它画在美术本上，老师常替他们添一根高高的烟囱。那房子从来没有烟囱。
 盐务所还在的时候，过秤的盐得趁潮搬上船。夜里看不清岸上有没有人，船老大就把铜哨吹得满河响。几户人家的婴儿夜夜惊醒，最后是卖豆腐的周嫂想了个法子。她把三盏煤油灯搁在窗台上，搬走一筐盐，顺手给灯捻子挑一下。
 # 最靠西的一扇
-灯是周嫂的。她每夜把最西面一盏提回家，照着石磨磨头一锅豆浆。等岸上人发现少一盏灯的时候，早点摊已经开了。那几年码头最稳当的钟，就是看盐灯房还亮着几扇窗。
+灯是周嫂的。她每夜把最西面一盏提回家，点在石磨旁，磨当天头一锅豆浆。等岸上人发现少一盏灯的时候，早点摊已经开了。那几年码头最稳当的钟，就是看盐灯房还亮着几扇窗。
 后来河面架电线，库房改了用途，一间存街上铺子的旧账，一间收各单位没地方搁的纸。潮水大时地砖冒汗，纸垫在旧收音机的木壳子上。一册册厚簿竖在墙边，像一排端端正正站罚的小学生。
-我去借过一张盐票。看门人从箱子底下摸出三张一模一样的单子，白的、蓝的、淡得快看不出来的粉红。过去一次交接要垫上复写纸，一支笔写三份。白纸上的名字叫水泡开，蓝纸上倒还能看清。我嫌他拿得多，他说你只拿走一张，下回谁知道它原来挨着哪两张？
+我去借过一张盐票。看门人从箱子底下摸出三张一模一样的单子，白的、蓝的、淡得快看不出来的粉红。过去一次交接要垫上复写纸，一支笔写三份。白纸上的名字叫水泡开，蓝纸上倒还能看清。我嫌他拿得多。看门人说：“你只拿走一张，下回谁知道它原来挨着哪两张？”
 # 新来的看门人
-海风论坛刚有人发起旧港地名征集时，大家都叫他守灯人。他用了这个网名，头像却挑了一只装豆浆的搪瓷缸。每逢有人问盐灯房怎么走，他都先问一句，你走水路还是坐班车？坐港线的人得从背后绕，面朝水的三扇圆窗底下，只有台阶，没有门。
-他带我从后面出来，反手把西边的灯拉灭。对岸摊主马上掀开蒸笼盖，隔着水问，今天怎么这么早？
+海风论坛刚有人发起旧港地名征集时，大家都叫他守灯人。他用了这个网名，头像却挑了一只装豆浆的搪瓷缸。每逢有人问盐灯房怎么走，他都先问一句：“你走水路还是坐班车？”坐港线的人得从背后绕，面朝水的三扇圆窗底下，只有台阶，没有门。
+他带我从后面出来，反手把西边的灯拉灭。对岸摊主马上掀开蒸笼盖，隔着水问：“今天怎么这么早？”
 `)
 
-reading('clearance',0,0,'办事通知','旧港街道办事处','2028.10.12','盐灯房档案寄存处　十月十五日更新','旧档寄存处搬迁公告及来信答复','寄存处清退 盐灯房 清柜 旧档 档案 交接单 守灯人 星期天 寻物栏 工作服 旧港 公告 事项 办事通知',`
+reading('clearance',0,0,'办事通知','旧港街道办事处','2028.10.12','盐灯房档案寄存处答复｜十月十五日更新','旧档寄存处搬迁公告及来信答复','盐灯房档案寄存处　十月十五日更新 寄存处清退 盐灯房 清柜 旧档 档案 交接单 守灯人 星期天 寻物栏 工作服 旧港 公告 事项 办事通知',`
 因旧盐务所屋顶持续漏雨，街道将于十月十七日上午搬走临水一排木柜，下午清理靠过道的最后一排。寄存在盐灯房的旧单据将由街道图书室暂存。十七日傍晚五点半以后，原址只保留班车交接点。
 搬走的材料不会当天销毁。旧报、账册和交接单分开装车，重新上架预计需要两个月。急需查阅的居民，请在搬迁前与看门人约好时间。正门已经封闭，请从修船厂一侧的小门进入。
 # 来信一　手里只有一张剪报
-「报纸的边给我剪掉了，哪一年登的倒还记得。寻物栏只印了衣裳的颜色和补丁，没写我名字。我能把底稿要回来吗？」
-旧报底稿归报社保管。寄存处只存当年合订本。衣物捐赠一类的小启事多半在社区版，遇到暴雨增刊，寻物栏会挪到公交时刻表背面。请带上剪报，值班人可以帮忙比对版面。我们翻了旧厂报，负责给西站换拉链的师傅写过一句话，「衣裳归了谁，问领衣服的。白布是谁拿来的，问我。」他记工钱的册子叫夏装返修登记，原件随他调回了西站。
+来信人　“报纸的边让我剪掉了，哪一年登的倒还记得。寻物栏只印了衣裳的颜色和补丁，没写我名字。我能把底稿要回来吗？”
+寄存处　旧报底稿归报社保管。寄存处只存当年合订本。衣物捐赠一类的小启事多半在社区版，遇到暴雨增刊，寻物栏会挪到公交时刻表背面。请带上剪报，值班人可以帮忙比对版面。我们翻了旧厂报，负责给西站换拉链的师傅写过这样一句话：“衣裳归了谁，问领衣服的。白布是谁拿来的，问我。”他记工钱的册子叫夏装返修登记，原件随他调回了西站。
 # 来信二　纸张粘住了
-「我上回把夹在中间那张蓝纸拍糊了。能不能在搬以前，把前一张和后一张都替我留着？如果要带走，我有装纸的铁盒。」
-三张可以一起留。请不要把湿纸夹进铁盒，盒盖一压，字会印到另一面。请带干净的硬纸袋。现场只准翻拍与申请人有关的部分，其他住户的地址由值班人先拿纸遮好。
+来信人　“我上回把夹在中间那张蓝纸拍糊了。能不能在搬以前，把前一张和后一张都替我留着？如果要带走，我有装纸的铁盒。”
+寄存处　三张可以一起留。请不要把湿纸夹进铁盒，盒盖一压，字会印到另一面。请带干净的硬纸袋。现场只准翻拍与申请人有关的部分，其他住户的地址由值班人先拿纸遮好。
 # 十月十五日补记
 这两封信的回邮地址都填了早已拆掉的双井里四栋。邮局退回来，信封上盖着四个红字「无人签收」。信还在门口那只饼干桶里。
 若您在海风论坛上见过守灯人的帖子，可以在那里给他留话。请别再把自家门牌写在公开回复里。上周有人把自己家的钥匙照片也一块儿发了上去，邻居连夜赶来替她换了锁。
 `)
 
-reading('nightdesk',1,0,'口述史','临港声音档案','2027.11.20','采访 梁禾　口述 苏敏　节选','夜班话务员最怕听见孩子说谢谢','2036 来电 电话 客服 回电 撤回 未收到 投诉 夜班 苏敏 陈小满 旧投诉 通话记录 西站 口述史',`
-问　您记得第一次有人请您找人吗？
-苏敏　我记得是给一个人找西瓜。丈夫从乡下寄了一只，说是地里今年结的头一只。妻子给我打了好几通电话，问能不能把快递员喊回来。瓜到了，她切开了，里面留着一把家门钥匙。原来两人拌了嘴，她男人在楼底下等着，想知道她还肯不肯让他进门。
-问　那您能做什么？
-苏敏　我把电话转给跑那条街的小伙子。他说，苏姐，人家两口子的事，怎么还得我给跑个来回。过了一会儿，给我发张照片，瓜皮，三副碗筷。他在人家吃了饭才走的。
+reading('nightdesk',1,0,'口述史','临港声音档案','2027.11.20','苏敏 · 夜班接线员｜梁禾采访','夜班话务员最怕听见孩子说谢谢','采访 梁禾　口述 苏敏　节选 2036 来电 电话 客服 回电 撤回 未收到 投诉 夜班 苏敏 陈小满 旧投诉 通话记录 西站 口述史',`
+梁禾　“您记得第一次有人请您找人吗？”
+苏敏　“头一回说是找人，讲了半天，倒像是在找一只西瓜。丈夫从乡下寄了一只，说是地里今年结的头一只。妻子给我打了好几通电话，问能不能把快递员喊回来。瓜到了，她切开了，里面留着一把家门钥匙。原来两人拌了嘴，她男人在楼底下等着，想知道她还肯不肯让他进门。”
+梁禾　“那您能做什么？”
+苏敏　“我把电话转给跑那条街的小伙子。他在电话里嚷：‘苏姐，人家两口子的事，怎么还得我给跑个来回？’过了一会儿，他给我发来一张照片。桌上一堆瓜皮，三副碗筷。他在人家吃了饭才走的。”
 # 来电登记表
-问　桌上这摞夹着复写纸的本子，是您当年用的？
-苏敏　老东西了。左边记人家几点开口说要投诉，右边等屏幕上跳出「已受理」再填。忙起来两件事能隔一会儿。我们带新人，头一个礼拜就让她把两栏时间念出来。人家在电话里等，你手边又有别的活，最容易把两边写成一样。
-问　暴雨那晚呢？
-苏敏　我坐在夜班那姑娘身后给她换纸。六月十四号，区里叫我们能不打出去的电话先别打，给急事让路。有个小姑娘隔一会儿就来问一声。头回问送不送，后来一口咬定包裹没收到，说要快递员给她回个电话。旁边的人说，那单明明昨天就签收了。
-她知道说什么话才管用。普通问询我们当场答复，有投诉，西站得接过去处理。我们这边桌角压了张投诉转交记录，碰上找不着人的，照着班组一排排打。有些电话能通，通了只能听见风。
-问　后来她又打来过吗？
-苏敏　又打了。说邻居来接了，麻烦你，跟他说不用来了。我还没换好下一页纸，她已经说了两声谢谢。
-问　为什么过了两年，这句话还记得？
-苏敏　她以为我一搁下电话，就能转过头跟她要找的人说话。其实我转过头，只看见一墙挂起来晾的雨衣。
-我能肯定的，就是那姑娘在登记表上又给她添了一行。写完，笔夹在那页，搁在大家都够得着的地方。
+梁禾　“桌上这摞夹着复写纸的本子，是您当年用的？”
+苏敏　“老东西了。左边记人家几点开口说要投诉，右边等屏幕上跳出「已受理」再填。忙起来两件事能隔一会儿。我们带新人，头一个礼拜就让她把两栏时间念出来。人家在电话里等，你手边又有别的活，最容易把两边写成一样。”
+梁禾　“暴雨那晚呢？”
+苏敏　“我坐在夜班那姑娘身后给她换纸。六月十四号，区里叫我们能不打出去的电话先别打，给急事让路。有个小姑娘隔一会儿就来问一声。头回问送不送，后来一口咬定包裹没收到，说要快递员给她回个电话。我旁边的同事说：‘那单明明昨天就签收了。’”
+苏敏　“那孩子知道说什么话才管用。普通问询我们当场答复，有投诉，西站得接过去处理。我们这边桌角压了张投诉转交记录，碰上找不着人的，照着班组一排排打。有些电话能通，通了只能听见风。”
+梁禾　“后来她又打来过吗？”
+苏敏　“又打了。小姑娘说：‘邻居来接了。麻烦你，跟他说不用来了。’我还没换好下一页纸，她已经说了两声谢谢。”
+梁禾　“为什么过了两年，这句话还记得？”
+苏敏　“她以为我一搁下电话，就能转过头跟她要找的人说话。其实我转过头，只看见一墙挂起来晾的雨衣。”
+苏敏　“我能肯定的，就是接电话的同事在登记表上又给那孩子添了一行。写完，她把笔夹在那一页，把本子搁在大家都够得着的地方。”
 `)
 
-reading('timetable',1,0,'书摘','临港市图书馆','2025.06.06','《不开走的车》试读本　罗庆生 口述　周遥 整理','最后一班 17 路，开进了两座院子','17路 末班车 阅读车 飞鱼修表 季风照相馆 橙色扶手 书架 罗师傅 罗庆生 公交 汽水厂 车窗广告 书籍',`
-我退休那天，叫我选一块东西带走。我想要后视镜。带我的老师傅说没见过有人退休带后视镜的，人都下车了，还想看后面？
-我说你没开过十七路。后视镜里有家做馄饨的，过去一点是钟表摊，再过去有家照相的。冬天早晨天还黑，那三家灯一盏一盏开过去，我这班开得快了慢了，抬眼就晓得。
+reading('timetable',1,0,'书摘','临港市图书馆','2025.06.06','罗庆生 · 退休公交司机｜周遥整理《不开走的车》试读本','最后一班 17 路，开进了两座院子','《不开走的车》试读本　罗庆生 口述　周遥 整理 17路 末班车 阅读车 飞鱼修表 季风照相馆 橙色扶手 书架 罗师傅 罗庆生 公交 汽水厂 车窗广告 书籍',`
+我退休那天，车队叫我挑一样东西带走。我想要后视镜。带我的老师傅笑我：“没见过有人退休带后视镜的。人都下车了，还想看后面？”
+我说：“你没开过十七路。”
+后视镜里有家做馄饨的，过去一点是钟表摊，再过去有家照相的。冬天早晨天还黑，那三家灯一盏一盏开过去，我这班开得快了慢了，抬眼就晓得。
 # 两块旧玻璃
-市图书馆要了两辆退下来车况好的，拆掉轮子，焊在两处院子里，好把书送到借书证办得最少的两片街上去。我去帮他们装书架，年轻人嫌车窗上的字挡光，拎着一瓶水要刮。我说先慢点，你们知道有多少人靠这两块玻璃分车吗？
-有对双胞胎，每天从白堤上车，到西岸下。大人怕他们坐反方向，教他们上车先看窗。早上坐飞鱼，晚上坐季风。那两年排班排得齐，还真管用。后来修表的给自己改名叫飞鱼修表，字变长了，鱼尾巴挪到下一块玻璃上。小的那一个不肯上车，说这条鱼断了。
-第二天我特地把车头停在他跟前，敲敲挡风玻璃。小的还拉着哥哥往后退。我问他，不坐我的车了？他说，你自己看。
+市图书馆要了两辆退下来、车况还好的公交车，拆掉轮子，焊在两处院子里，好把书送到借书证办得最少的两片街上去。我去帮他们装书架，年轻人嫌车窗上的字挡光，拎着一瓶水要刮。我拦住他们：“先慢点。你们知道有多少人靠这两块玻璃分车吗？”
+有对双胞胎，每天从白堤上车，到西岸下。大人怕他们坐反方向，教他们上车先看窗：“早上坐飞鱼，晚上坐季风。”那两年排班排得齐，还真管用。后来修表的给自己改名叫飞鱼修表，字变长了，鱼尾巴挪到下一块玻璃上。小的那一个不肯上车，说：“这条鱼断了。”
+第二天我特地把车头停在他跟前，敲敲挡风玻璃。小的还拉着哥哥往后退。我问他：“不坐我的车了？”
+他说：“你自己看。”
 他在路边水泥地上捡了一截粉笔，照着我的车身编号，歪歪扭扭写了个 314，底下画了一条整鱼。我这才看清，前一天车队给窗框补漆，把有鱼尾的那片窗用报纸糊上了。我把报纸撕下来，兄弟俩都在下面拍巴掌。后来我每回开另一辆 714，他俩就冲我比个照相的手势。
-我说，真要刮，得先问问人家广告费算到哪天。我带着他们跑到管车窗广告那间办公室，人家早把钱算完了，给我看两行退款表，只有店名，没有车号。留字有留字的好处，等两边的阅读车安放地点一公布，老搭客们就能各自找到自己那辆。
+我跟装书架的小伙子说：“真要刮，得先问问人家广告费算到哪天。”我带着他们跑到管车窗广告那间办公室，人家早把钱算完了，给我看两行退款表，只有店名，没有车号。留字有留字的好处，等两边的阅读车安放地点一公布，老搭客们就能各自找到自己那辆。
 # 我带走的东西
 书架装好以后，白堤客站来电话，说他们那辆车里的钟走得太响。汽水厂那边说，有几个孩子轮流来拉停车铃。两边都问能不能来拆一下。
-我坐第一班公交去，拆了钟里的电池。到了汽水厂，天都黑了。一个梳小辫子的孩子站在末排橙色扶手下，拿脚尖踮了半天，才把铃拉响。她妈坐在外头补书包，听见响就进来接她。孩子说，这样我妈不用老站在窗户外面等。
+我坐第一班公交去，拆了钟里的电池。到了汽水厂，天都黑了。一个梳小辫子的孩子站在末排橙色扶手下，拿脚尖踮了半天，才把铃拉响。她妈坐在外头补书包，听见响就进来接她。孩子说：“这样我妈不用老站在窗户外面等。”
 我跟馆里说铃坏得太厉害，螺丝拧不动。回家才发觉兜里揣着四节电池。后视镜，我倒忘了要。
 `)
 
-reading('underpaint',1,0,'期刊','临港美术教育通讯','2025.04.09','校园壁画专栏　美术教师 曹岚','借来两桶黄漆，怎么画出两条蓝鲸','鲸鱼 蓝鲸 鲸尾 黄鲸尾 篮球架 体育馆 松桥小学 灯塔小学 颜料 曹岚 尾巴工程 学校编号 期刊 杂志',`
-把一张鲸鱼的图稿翻过来，贴在教室的窗玻璃上，背面的孩子就有了另一张一模一样的图。两校合办运动会那年，我们缺纸，靠这个法子给两座体育馆各画了一头鲸。画出来一条朝东游，一条朝西游。孩子说隔着一条江，它们总有碰头的一天。
-今年开春，两边的墙都起了泡。区里批下来两桶耐水漆，金黄，原是给图书馆门框备的。新老师问，曹老师，鲸是蓝的，金的往哪儿搁？我说让孩子管。
+reading('underpaint',1,0,'期刊','临港美术教育通讯','2025.04.09','曹岚 · 美术教师｜校园壁画专栏','借来两桶黄漆，怎么画出两条蓝鲸','校园壁画专栏　美术教师 曹岚 鲸鱼 蓝鲸 鲸尾 黄鲸尾 篮球架 体育馆 松桥小学 灯塔小学 颜料 曹岚 尾巴工程 学校编号 期刊 杂志',`
+把一张鲸鱼的图稿翻过来，贴在教室的窗玻璃上，窗那头的孩子照着描，就有了一张反过来的图。两校合办运动会那年，我们缺纸，靠这个法子给两座体育馆各画了一头鲸。画出来一条朝东游，一条朝西游。孩子们说：“隔着一条江，它们总有碰头的一天。”
+今年开春，两边的墙都起了泡。区里批下来两桶耐水漆，金黄，原是给图书馆门框备的。新老师问：“曹老师，鲸是蓝的，金的往哪儿搁？”
+我说：“让孩子们定。”
 # 送漆的货车停在了哪所学校
-先得把这个问题说清。车是开到灯塔小学的。两桶漆从门卫室搬出来时，我还在电话上跟总务处拌嘴。区里怕送货师傅跑两趟，把两校的东西合在一张单子上，送到东岸统一签收了。第二天一早又有学校来领，领回去干什么，得看工程验收时拍的照片。
-那天我拿着两所学校的体育节秩序册，在收条上填了个号码。总务老师一看就把我叫住。她从抽屉里翻出本薄薄的学校编号对照表，说去年九月重新编过，照我那个填法，回头验收得跑到江对面去。
+先得把这个问题说清。车是开到灯塔小学的。两桶漆从门卫室搬出来时，我还在电话上跟总务处拌嘴。区里怕送货师傅跑两趟，把两校的东西合在一张单子上，送到东岸统一签收了。第二天一早，另一所学校来领走了漆。领回去干了什么，得看工程验收时拍的照片。
+那天我拿着两所学校的体育节秩序册，在收条上填了个号码。总务老师一看就把我叫住。她从抽屉里翻出本薄薄的学校编号对照表，说：“去年九月重新编过了。照你那个填法，回头验收得跑到江对面去。”
 # 会掉色的奖牌
-孩子们投了三轮票。给鲸画皇冠，给鲸挂奖牌，给鲸换一条金尾巴。奖牌一度领先。体育老师说，奖牌落在篮球架后面，前排的看得见，后排的只看得见一截绳子。大家扛着两把扫帚比了一回，改投尾巴。
-鲸尾补漆做到第二天，有孩子发现站在罚球线往右看，金尾巴和场地的白线刚好接成一把大剪子。于是整整一个下午，孩子们轮流去罚球。那个总也投不进的姑娘投中了第一颗球。她说，一踩上那把剪子，就想起她妈教她裁衣服，手腕得松。
-交稿前，编辑问我，为什么没有附两所学校的对比照。另一所学校的老师还在等木工把新门框送来，工程排到了暑假。她说请你一定写上，门框的颜色是我们选的，尾巴的颜色是他们自己选的。
+孩子们投了三轮票。给鲸画皇冠，给鲸挂奖牌，给鲸换一条金尾巴。奖牌一度领先。体育老师说：“奖牌落在篮球架后面，前排的看得见，后排的只看得见一截绳子。”大家扛着两把扫帚比了一回，改投尾巴。
+鲸尾补漆做到第二天，有孩子发现站在罚球线往右看，金尾巴和场地的白线刚好接成一把大剪子。于是整整一个下午，孩子们轮流去罚球。那个总也投不进的姑娘投中了第一颗球。她说：“一踩上那把剪子，我就想起我妈教我裁衣服，手腕得松。”
+交稿前，编辑问我，为什么没有附两所学校的对比照。另一所学校的老师还在等木工把新门框送来，工程排到了暑假。那位老师特意打电话来：“请你一定写上，门框的颜色是我们选的，尾巴的颜色是他们自己选的。”
 `)
 
-reading('curtainCall',1,0,'随笔','潮汐线剧团会刊','2025.06.19','后台日记　道具员 顾葵','演出取消后，谁把船长留在台上','潮汐线 剧团 海员宫 港机礼堂 红幕 轮渡 救生圈 绿折椅 演出 改场 临时取件点 顾葵 叫号 期刊',`
+reading('curtainCall',1,0,'随笔','潮汐线剧团会刊','2025.06.19','顾葵 · 道具员｜后台日记','演出取消后，谁把船长留在台上','后台日记　道具员 顾葵 潮汐线 剧团 海员宫 港机礼堂 红幕 轮渡 救生圈 绿折椅 演出 改场 临时取件点 顾葵 叫号 期刊',`
 六月十四日这场戏，我们卖了七十六张票。到现在还有五个人没退。其中一个问，能不能把那张票换成戏里的一件道具，她想要船长手里那根指挥棒。我得告诉她，船长手里拿的是我家晾衣杆拧下来的半截，演出当晚就给我丈夫拿回去挂尿布了。
-早上九点到海员宫，剧场门口新贴的海报已经淋透。红色印泥顺着船长的下巴往下淌。剧务说今天恐怕没戏。我还骂他乌鸦嘴，说你去看看报纸，整整半版写我们这趟首演。十分钟以后，电话就来了。
+早上九点到海员宫，剧场门口新贴的海报已经淋透。红色印泥顺着船长的下巴往下淌。剧务说：“今天恐怕没戏。”我还骂他乌鸦嘴：“你去看看报纸，整整半版写我们这趟首演。”十分钟以后，电话就来了。
 # 二十四把椅子
-接电话的人一只手按住听筒，一只手把桌上东西往帆布包里扫。我们只听见最后三个字，过江去。轮渡借来的那只白色救生圈还在第一排，红道道是昨晚才补的漆，谁伸手谁沾一手。老船长拿麻绳打了个死结，把它捆在绿折椅上，一口气搬下楼。
-我心里净顾着算二十四把椅子的押金。港机礼堂的人数来数去只数出二十三把。我急得跑到门外找，一回头，少的那把正撑着侧门。门外有位老人腿脚不好，一群人正连人带轮椅往里抬。
+接电话的人一只手按住听筒，一只手把桌上东西往帆布包里扫。我们只听见他撂下听筒前说的三个字：“过江去！”轮渡借来的那只白色救生圈还在第一排，红道道是昨晚才补的漆，谁伸手谁沾一手。演老船长的师傅拿麻绳打了个死结，把它捆在绿折椅上，一口气搬下楼。
+我心里净顾着算二十四把椅子的押金。到了港机礼堂，大伙儿数来数去只数出二十三把。我急得跑到门外找，一回头，少的那把正撑着侧门。门外有位老人腿脚不好，一群人正连人带轮椅往里抬。
 下午剧团公告发出去，报摊上的旧消息收不回来了。仍有人抱着孩子从海员宫赶过来，以为换地方照演。大厅里支了一排桌子，人从两头进，一头领毛毯，一头领快递。我们那块红幕正好把睡觉的地方和排队的地方隔开。
 # 演到哪儿算哪儿
 天黑以后，取件那边新挂了一块叫号屏。怕吵着睡觉的人，只亮数字，谁也不喊。老船长嫌后排看不清，扯来一块纸板，照着屏上的号码写，举起来走一圈。每换一个号，桌边的小姑娘就在簿子上记个时间。
-后来我问那个想要指挥棒的人，你坐哪一排？她说我站最后头。船长每次走到我这儿，都用那根棒子敲敲纸板，我就比个大拇指，他才往回走。
+后来我问那个想要指挥棒的人：“你坐哪一排？”
+她说：“我站最后头。船长每次走到我这儿，都用那根棒子敲敲纸板。我比个大拇指，他才往回走。”
 票款我给她留着。她说下回还要来，想听听船长原来打算说些什么。
 `)
 
-reading('retraction',1,0,'调查报道','岸线周刊','2027.06.21','周遥　旧闻重访','十九点十二分，报纸多写了哪两个字','19:12 1912 十九点十二分 陈平 失踪 寻人 老秦 车辆进出记录 半杯茶 旧港 目击 更正 春江里 梁禾 周遥 西站 派送报表 新闻',`
-六月十四日晚，梁禾把两年前的报纸放到我的录音笔下面。报纸装在透明文件袋里，我把它抽出来，她又伸手塞回去，说借来时人家交代过，纸可以弄坏，折痕不能压平。
+reading('retraction',1,0,'调查报道','岸线周刊','2027.06.21','周遥 · 采访记者｜旧闻重访','十九点十二分，报纸多写了哪两个字','周遥　旧闻重访 19:12 1912 十九点十二分 陈平 失踪 寻人 老秦 车辆进出记录 半杯茶 旧港 目击 更正 春江里 梁禾 周遥 西站 派送报表 新闻',`
+六月十四日晚，梁禾把两年前的报纸放到我的录音笔下面。报纸装在透明文件袋里，我把它抽出来，她又伸手塞回去，说：“借来时人家交代过，纸可以弄皱，折痕可不能压平。”
 那是一张寻人消息。最后两行写着「十九点十二分，陈平仍在春江里派送」。印刷厂夜里加印过一批，许春梅拿去贴遍了春江里的楼道。把纸沿旧折痕叠起，只剩下「仍在」两个字，恰好露在外面。
 # 谁写的“仍在”
 我和梁禾分头回去问了当年的夜班。排版员说这两个字不是他添的。他还想删掉，省出两个字的位置，给家属多留一个电话号码。值班记者说自己照抄了西站的报告。报告执笔人已经调走，电话接通时，他正在幼儿园门口排队。
-「图上有一个点。鼠标放上去，有时间，有地址，还有司机姓名。我那天临时替班，你给我看这个，我能怎么念？」
-他同意把这句原话登出来。过了一小时又打来，问能不能帮他查一件事，当天那张图，点是不是会动。他在家里试过好几遍，如今的地图上，车开走了，点也跟着走。
+西站那份报告的执笔人说：“图上有一个点。鼠标放上去，有时间，有地址，还有司机姓名。我那天临时替班，你给我看这个，我能怎么念？”
+他同意把这句原话登出来。过了一小时又打来，问：“能不能帮我查一件事？当天那张图，点是不是会动？”他在家里试过好几遍，如今的地图上，车开走了，点也跟着走。
 西站后来找出两份不同部门的说明。一份讲旧版路线图的画法，一份讲派送报表里的人名是从哪儿来的。两张纸原先分放在不同的柜子里。我们请值班记者把两份说明放在一起再看一遍。他读到一半，问起当年有没有人去过西站水房。
 # 让他再说一回
-门卫老秦不肯再到水房接受采访。上次有人请他拿着搪瓷杯做个倒水的动作，隔天配图下面写的是「最后见到失踪者的地方」。他怕自己把摆拍的动作也记进去。他只让我们听当年那份叫《半杯茶》的回访。录音里有很长一段翻纸声，然后一个女声问他，后来在车上见过他吗。
-六月十七日，家属接到消息，车在旧港找到了。警方给家属看的车辆调查记录里，夹着一段对门岗的补充询问。它能解答一件事，门口那道闸杆抬起来的时候，留下的是谁的记录。
-采访结束，我把报纸送还许春梅。她把文件袋往里推了推，问，报上如果改了，街上那些还找得回来吗？
+门卫老秦不肯再到水房接受采访。上次有人请他拿着搪瓷杯做个倒水的动作，隔天配图下面写的是「最后见到失踪者的地方」。他怕自己把摆拍的动作也记进去。他只让我们听当年那份叫《半杯茶》的回访。录音里有很长一段翻纸声，随后，一位调查员问老秦：“后来在车上见过陈平吗？”
+两年前的六月十七日，家属接到消息，车在旧港找到了。警方给家属看的车辆调查记录里，夹着一段对门岗的补充询问。它能解答一件事，门口那道闸杆抬起来的时候，留下的是谁的记录。
+采访结束，我把报纸送还许春梅。她把文件袋往里推了推，问我：“报上如果改了，街上那些还找得回来吗？”
 我们第二天去了春江里。楼下贴小广告的木板换成了玻璃，板上的东西清过两遍。自行车棚里还剩一份，压在打气筒底下，纸面上有个很圆的黑印子。她蹲下来，拿指甲抠了半天，连一角都没揭起来。
 `)
 
-reading('engrave',2,0,'公司史','海汐速递 · 西站站史馆','2028.09.29','《一站人》秋季号　编辑 夏宁','奖杯上的名字是怎么刻上去的','年度员工 奖杯 颁奖 食堂合影 全勤奖 西站 公司历史 公司史 海汐速递 宣传部 站史 人事部 事项',`
-庆祥刻字店在西站门口摆了二十多年的摊。店主陆师傅手一抬，比出两根指头。我们以为他说两百块，赶忙解释公司有报销上限。他说我说的是两个字，今年往下挪两个字的位置，别再把人的脑袋挡住。
+reading('engrave',2,0,'公司史','海汐速递 · 西站站史馆','2028.09.29','夏宁 · 站报编辑｜《一站人》秋季号','奖杯上的名字是怎么刻上去的','《一站人》秋季号　编辑 夏宁 年度员工 奖杯 颁奖 食堂合影 全勤奖 西站 公司历史 公司史 海汐速递 宣传部 站史 人事部 事项',`
+庆祥刻字店在西站门口摆了二十多年的摊。店主陆师傅手一抬，比出两根指头。我们以为他说两百块，赶忙解释公司有报销上限。陆师傅摇头：“我说的是两个字。今年往下挪两个字的位置，别再把人的脑袋挡住。”
 他记得上一回颁奖，摄影的把相机架得低，举杯的人把脸挡得干干净净。印到企业年历上，十二个月翻过去，只有九月看不清谁是谁。九月恰好是他女儿在西站上班的头一个月，他把那页夹在刻字机底下，逢人就问能不能认出来。
 # 第一只奖杯装过花生
 早年公司只有一只奖杯。金属皮的，没底座，杯身有个小坑。每年票选一个最受街坊欢迎的快递员，杯子在谁那儿就由谁负责洗。轮到跑鱼市口的老赵，第二天他拿来装了满满一杯盐焗花生。年末清点时花生壳还卡在杯柄里。
-后来西站线路多了，居民来信装满了两只邮袋。有人从白堤寄来感谢信，落款写着「六楼」，收信人只有一声陈师傅。有人往信封里塞门铃的发票，说等你们有空，请顺便替我把修门的钱付了。评委们辨不清该算给谁，开会开到晚上十点，散会时有人提议，明年能不能评个看一眼就知道的。
+后来西站线路多了，居民来信装满了两只邮袋。有人从白堤寄来感谢信，落款写着「六楼」，收信人只有一声陈师傅。有人往信封里塞门铃的发票，写道：“等你们有空，请顺便替我把修门的钱付了。”评委们辨不清该算给谁，开会开到晚上十点，散会时有人提议：“明年能不能评个看一眼就知道的？”
 这才有了全勤奖。现在人事部每年九月底把评选办法和候选名单贴在食堂。陆师傅照着单子刻字，名字刻在一小片铜上，背后有两颗螺丝。遇到错别字，拧下来换一片，不伤杯子。
 # 明天下午拍照
-今年食堂让他提早来修一把椅子。他说自己只能修金属，木头的事得找何有福。电话那头换了个人，问能不能把奖杯上的红带子改短，老垂在椅面上，两个字全遮住了。
-我们问带子要短到哪里。对方拿手比了个高度，说你们把杯子放上去，人站后面，照一张就知道了。
-明天的食堂合影定在午饭以后。窗口师傅请所有来拍照的人自带饭盒。他在电话里强调了两次，拍照的人也得带。去年摄影师来得晚，最后只好用盛葱花的小碗吃了四碗面。
+今年食堂让他提早来修一把椅子。他说自己只能修金属，木头的事得找何有福。电话那头换了个人，问：“能不能把奖杯上的红带子改短？老垂在椅面上，两个字全遮住了。”
+我们赶到食堂，问带子要短到哪里。打电话那人拿手比了个高度，说：“你们把杯子放上去，人站后面，照一张就知道了。”
+明天的食堂合影定在午饭以后。窗口师傅请所有来拍照的人自带饭盒。他在电话里强调了两次：“拍照的人也得带。”去年摄影师来得晚，最后只好用盛葱花的小碗吃了四碗面。
 `)
 
-reading('sounddoor',2,1,'人物','白堤街坊报','2026.11.26','口述 陈淑兰　整理 梁禾','我投诉了一个把门修好的人','修门 白堤 何有福 送米 红柄起子 门铃 旧船票 船厂 左手 陈师傅 投诉 蒲记 义修 故事',`
+reading('sounddoor',2,1,'人物','白堤街坊报','2026.11.26','陈淑兰口述｜梁禾整理','我投诉了一个把门修好的人','口述 陈淑兰　整理 梁禾 修门 白堤 何有福 送米 红柄起子 门铃 旧船票 船厂 左手 陈师傅 投诉 蒲记 义修 故事',`
 我爸耳朵好得很。楼道里谁拎塑料袋，谁拿搪瓷盆，他听一遍就能认出来。唯独我回家，他非得听见铁门那声尖响，才肯把面条往锅里下。
-我在白堤药房隔壁卖馄饨。上午卖完一锅，灶台还没擦，他就能在电话里听出我打烊了。我总要先去菜场，再去一趟楼下的裁缝摊，有时候碰见熟人，说着话就忘了点。面条等不起。从前他提前煮过两回，我俩拿筷子一提，半锅都起来了。从此听门。
-那天有人送米，我爸在里屋听着两个人说话。一个说你家这门再这么响下去，左邻右舍得有意见。另一个是我，我说那你有本事就替我修。说完我就往厨房去了。过了一会儿人家敲墙叫我，已经修好了。好家伙，关上连个气声也没有。
-# 客服问，您想退哪一样
-那天下午我从菜场回来，把菜都摘干净了，我爸还坐在里屋听收音机。他说你怎么还不回来？我在厨房应了一声，他吓了一大跳。他说你明天进屋记得喊我一声。过了一会儿又问，花多少钱修的？
-我打给客服，照着短信叫人家陈师傅。小姑娘的声音一下就紧了，问我米袋破了没有。我说我想让他把门给我修回来。那头有个人咳了一声，我听得出是在笑。
-第二天来人手里多了个门铃。红柄起子搁在窗台，底下压着两片旧船票。那人说船厂装舱门，垫片用完了也这么干。我一听船厂，问他认不认识我大哥。他把起子换到左手，掀起右手袖子，露出个烧伤的疤，说你大哥结婚那天放炮仗，还是我给点的火。
+我在白堤药房隔壁卖馄饨。上午卖完一锅，灶台还没擦，他就能在电话里听出我打烊了。我总要先去菜场，再去一趟楼下的裁缝摊，有时候碰见熟人，说着话就忘了点。面条等不起。从前他提前煮过两回，我俩拿筷子一提，半锅都起来了。从此我爸就听门响。
+那天有人送米，站在门口跟我说：“你家这门再这么响下去，左邻右舍得有意见。”
+我随口回了一句：“那你有本事就替我修。”说完就往厨房去了。
+过了一会儿，送米的敲敲墙，喊我过来试门。好家伙，关上连个气声也没有。
+# 客服问我想退哪一样
+那天下午我从菜场回来，菜都摘干净了，我爸还坐在里屋听收音机。他拨了我的电话，开口就问：“你怎么还不回来？”
+我在厨房应了一声，他吓了一大跳。“你明天进屋记得喊我一声。”过了一会儿，他又探头问：“花多少钱修的？”
+我打给客服，照着短信叫人家陈师傅。小姑娘的声音一下就紧了，问我米袋破了没有。我说：“我想让他把门给我修回来。”那头有个人咳了一声，我听得出是在笑。
+第二天来人手里多了个门铃。红柄起子搁在窗台，底下压着两片旧船票。那人说船厂装舱门，垫片用完了也这么干。我一听船厂，问他认不认识我大哥。他把起子换到左手，掀起右手袖子，露出个烧伤的疤，说：“你大哥结婚那天放炮仗，还是我给点的火。”
 我这才知道他是谁。我大哥有个装工具的铁箱，箱盖内侧写着「何有福欠一把钳子」。小时候我一直当那是句骂人的话。
-门铃接好，老何把按钮装在楼下拐弯的地方。现在我一按，爬完两层，开门，面条正好出锅。老头子把另一个碗洗好了搁在碗柜最外面，说老何哪天来还钳子，叫他也吃一口。
+门铃接好，老何把按钮装在楼下拐弯的地方。现在我一按，爬完两层，开门，面条正好出锅。老头子把另一个碗洗好了搁在碗柜最外面，说：“老何哪天来还钳子，叫他也吃一口。”
 `)
 
-reading('pencil',2,1,'校刊','岸边夜校','2027.07.02','学员习作　林舟　木工班','把一张作业纸补成一张桌子','林舟 白长袖 夜校 木工班 燕尾榫 铅笔 送药 白堤药房 感谢信 六楼 学员 故事 期刊',`
-老师出题，做一件家里用得着的东西。别人交的是板凳、书架、调味瓶架。我交的时候，老师翻来翻去，问是不是少了四条腿。
-我说这是桌子，放在膝盖上用。上面有一道槽，卡一支笔。两边有两条细木边，纸搁上去，风吹不掉。底下那两块白布是我从袖子上拆的，包一层海绵，坐得久了腿不疼。
-老师问我给谁做的。我说，白堤六楼。
+reading('pencil',2,1,'校刊','岸边夜校','2027.07.02','林舟 · 夜校木工班学员｜学员习作','把一张作业纸补成一张桌子','学员习作　林舟　木工班 林舟 白长袖 夜校 木工班 燕尾榫 铅笔 送药 白堤药房 感谢信 六楼 学员 故事 期刊',`
+老师给我们留了道作业：“做一件家里用得着的东西。”别人交的是板凳、书架、调味瓶架。我交的时候，老师翻来翻去，问：“是不是少了四条腿？”
+我说：“这是桌子，放在膝盖上用。”上面有一道槽，卡一支笔。两边有两条细木边，纸搁上去，风吹不掉。底下那两块白布是我从袖子上拆的，包一层海绵，坐得久了腿不疼。
+老师问我给谁做的。我说：“白堤六楼。”
 # 五月二十一日
 那天药房喊我去拿最后两盒药。楼下有个老先生，手指头在楼上楼下划来划去。我听明白了，他老伴一个人在六楼，他想让我替他把药带上去。他得在楼下等卖煤气罐的人来。
-我上去，门里有人问谁。我说送药的。她说你说话怎么这么轻。我又说了一回，隔着防盗门，她拿手指了指耳朵。楼下有辆车在倒，滴滴滴响。我靠着门等车倒完，她隔着铁栅栏递给我一支没水的笔，说，你能写给我看吗？
+我敲了门。里头一个老太太问：“谁呀？”
+我说：“送药的。”
+“你说话怎么这么轻？”我又说了一回，隔着防盗门，她拿手指了指耳朵。楼下有辆车在倒，滴滴滴响。我靠着门等车倒完，她隔着铁栅栏递给我一支没水的笔，问：“你能写给我看吗？”
 我从白袖子里抽出铅笔，又摸了摸口袋，没纸。书包里有张画到一半的燕尾榫，老师叫我们把两块木头咬在一起的地方画大，整张纸密密麻麻，只有右下角是空的。我撕了一角，跑下楼请老先生写。他把纸往大腿上一按，第一笔就把纸戳穿了。
 我把药盒翻过来垫在纸底下。老先生写了一行很大的字，又写一行小的，嘱咐我一定得让她看见小的那行。我爬回去，先把纸贴在门上给她看。等她开了门，再把纸摊在饭桌上，拿碗压住。她看完大字，弯腰贴近桌面，眼睛眯起来，忽然笑了。
 # 交作业那天
-我把桌子送过去，老先生拿到手里试了一下。他说要是这条木边再低一点，写到最后一个字就不硌手了。他把手伸给我看。我捋起自己的白长袖，两只手腕并在一起，红印子正好接成一条线。
-那支铅笔我落在了楼下，老先生送去药房，柜员又送到夜校。我从槽里把笔扣出来，请他给我写个收条，好拿回去交作业。他写，收到桌子一张，缺四条腿。底下又添一行小字。
-「煤气罐早送到了。她叫我在楼下晒会儿太阳。」
+我把桌子送过去，老先生拿到手里试了一下。他说：“要是这条木边再低一点，写到最后一个字就不硌手了。”他把手伸给我看。我捋起自己的白长袖，两只手腕并在一起，红印子正好接成一条线。
+那支铅笔我落在了楼下，老先生送去药房，柜员又送到夜校。今天我把它带来了，正好搁进桌上的笔槽。我把笔抠出来，请老先生写张收条，好拿回去交作业。他写：“收到桌子一张，缺四条腿。”
+底下又添了一行小字。
+“煤气罐早送到了。她叫我在楼下晒会儿太阳。”
 `)
 
-reading('measure',2,1,'书摘','临港妇女口述文库','2028.09.02','《白堤早市》　许春梅口述　沈玉兰记录','两碗粥，一碗不要葱','许春梅 星期天 补衣摊 白堤粥铺 围裙 银镯 蓝线 送布 缝纫盒 口述 女快递员 书籍',`
-我妈教我改衣裳，头一件教我改的是我自己的校服。她把两边的袖口挽好，一边两指宽，一边三指宽。我说你怎么给我挽得一长一短？她说你把书包背上，走两步。带子老往一边滑，我得抬着一边肩膀，抬起来就齐了。
-后来有人来改裤脚，我先借她一把椅子。你让人站得笔直，她能站上一天吗？从这里坐车去西站，一趟就快四十分钟。她坐下来，我再拿粉笔划一下，省得她回头找我，说一下车两只脚脖子都露在外面。
+reading('measure',2,1,'书摘','临港妇女口述文库','2028.09.02','许春梅 · 补衣摊主｜沈玉兰记录《白堤早市》','两碗粥，一碗不要葱','《白堤早市》　许春梅口述　沈玉兰记录 许春梅 星期天 补衣摊 白堤粥铺 围裙 银镯 蓝线 送布 缝纫盒 口述 女快递员 书籍',`
+我妈教我改衣裳，头一件教我改的是我自己的校服。她把两边的袖口挽好，一边两指宽，一边三指宽。我问：“妈，你怎么给我挽得一长一短？”
+她说：“你把书包背上，走两步。”带子老往一边滑，我得抬着一边肩膀，抬起来就齐了。
+后来有人来改裤脚，我先搬把椅子请她坐。你让人站得笔直，她能站上一天吗？从这里坐车去西站，一趟就快四十分钟。她坐下来，我再拿粉笔划一下，省得她回头找我，说一下车两只脚脖子都露在外面。
 # 手上的蓝线
-有个孩子常在我这里等她妈收摊，最喜欢拿我手上的银镯子当算盘，拨来拨去。银镯子是开口的，从前老挂住线。我拿绣花线把开口裹住，红的用完了，换蓝的。她拿两根针比了半天，说阿姨你这个结跟我妈捆粽子的结一样。
-八月十二，白堤粥铺订的那包围裙布是我送的。我记得准，那天我带了两把剪子去磨，一把给我闺女开学剪纸使。那天膝盖疼，台阶跟长高了似的。我在门口喊了两声，里头打豆浆的机器正开着，谁也没听见。隔壁阿姨拿张矮凳子让我坐，我刚坐下，手腕就跟手持机上的带子缠在了一块儿。两把剪子都留在磨刀摊上了，只好管隔壁阿姨借。她拿剪子过来，我说您先别动，等我把这单送完。
-粥铺老板后来到摊上来，我给她改了围裙。她问我，短信上那个人怎么没来。这时有人打电话来加两碗粥，我说你先去忙吧。她真就忙去了。
+有个孩子常在我这里等她妈收摊，最喜欢拿我手上的银镯子当算盘，拨来拨去。银镯子是开口的，从前老挂住线。我拿绣花线把开口裹住，红的用完了，换蓝的。她拿两根针比了半天，说：“阿姨，你这个结跟我妈捆粽子的结一样。”
+八月十二，白堤粥铺订的那包围裙布是我送的。我记得准，那天我带了两把剪子去磨，一把给我闺女开学剪纸使。那天膝盖疼，台阶跟长高了似的。我在门口喊了两声，里头打豆浆的机器正开着，谁也没听见。隔壁阿姨拿张矮凳子让我坐，我刚坐下，手腕就跟手持机上的带子缠在了一块儿。两把剪子都留在磨刀摊上了，只好管隔壁阿姨借。她拿剪子过来，我说：“您先别动，等我把这单送完。”
+粥铺老板后来到摊上来，我给她改了围裙。她问我：“短信上那个人怎么没来？”这时有人打电话来加两碗粥，我说：“你先去忙吧。”她真就忙去了。
 # 收摊
-你问我用什么名字在海风论坛上卖旧衣服？星期天。我原来答应我闺女，星期天整天陪她。有一回她在摊上坐到傍晚，我问她怎么还不回去写作业，她说妈，今天这一天你打算从几点开始算？
-现在我收摊，她来帮我抬机器。粥铺还欠我改衣裳的钱，我说拿两碗粥抵了吧。老板把葱花另装进一只小袋，往我手里一推，说回去谁吃谁自己加。
+你问我用什么名字在海风论坛上卖旧衣服？叫「星期天」。我原来答应我闺女，星期天整天陪她。有一回她在摊上坐到傍晚，我问她怎么还不回去写作业，她说：“妈，今天这一天，你打算从几点开始算？”
+现在我收摊，她来帮我抬机器。粥铺还欠我改衣裳的钱，我说：“拿两碗粥抵了吧。”老板把葱花另装进一只小袋，往我手里一推，说：“回去谁吃谁自己加。”
 我闺女跟她爸一样，闻见葱就躲。家里只有我一个人吃葱。我也不知道怎么回事，每天切起来，还是要切上三个人的量。
 `)
 
-reading('ledgerSchool',2,3,'调查报道','临港日报','2028.09.12','梁禾　教育版回访','退回去的那笔餐费','陈小满 助学回访 饭卡 餐费 馒头 生活费 食堂对账 饼干盒 派送费 双井里小学 西站 新闻',`
-九月开学，双井里社区有笔几十块钱的餐费没退成。退款单上的缴款人写着陈平，来领钱的是个扎头发的姑娘，手里拿张饭卡，说是她爸付的。出纳请她打个电话给父亲，姑娘问，可不可以打给食堂？
-这件事见报以前，我把去年的稿子找出来读了一遍。陈小满坐在窗边，面前一只空饭盒，说父亲还在上班。我当时给文章取名《一只多余的饭盒》，她看见标题不太高兴，说已经告诉过我，盒子要用来装馒头。后来社区把那篇助学回访做成展板，她拿圆珠笔在「多余」上轻轻划了一道。
+reading('ledgerSchool',2,3,'调查报道','临港日报','2028.09.12','梁禾 · 采访记者｜教育版回访','退回去的那笔餐费','梁禾　教育版回访 陈小满 助学回访 饭卡 餐费 馒头 生活费 食堂对账 饼干盒 派送费 双井里小学 西站 新闻',`
+九月开学，双井里社区有笔几十块钱的餐费没退成。退款单上的缴款人写着陈平，来领钱的是个扎头发的姑娘，手里拿张饭卡，说是她爸付的。出纳请她打个电话给父亲，姑娘问：“可不可以打给食堂？”
+这件事见报以前，我把去年的稿子找出来读了一遍。陈小满坐在窗边，面前一只空饭盒，对我说：“我爸还在上班。”我当时给文章取名《一只多余的饭盒》，她看见标题不太高兴，说：“我跟你说过的，盒子要用来装馒头。”后来社区把那篇助学回访做成展板，她拿圆珠笔在「多余」上轻轻划了一道。
 # 一张退费单的旅行
-出纳给我看了一叠存根。西站食堂每学期有人来一趟，把餐费和缴款名单放在小窗口里。春天来的人戴着口罩，秋天来的人总把零钱一枚一枚摞好。信封倒是一样，牛皮纸上写着「陈平 · 派送费」，背面有轻微的油渍。
+出纳给我看了一叠存根。每学期，西站食堂都会有人来学校一趟，把餐费和缴款名单放在小窗口里。春天来的人戴着口罩，秋天来的人总把零钱一枚一枚摞好。信封倒是一样，牛皮纸上写着「陈平 · 派送费」，背面有轻微的油渍。
 退费必须原路退回。学校先把单子寄到西站，站里按姓名投到派送员的信格。过了两星期，那只信格还插着原来的信封。收发员把它抽出来，塞进自己去吃午饭时要带的报纸里，端着餐盘就往厨房走。
-厨房收款的人一摸口袋，说等一下。他走到收音机旁边，从一只旧饼干盒里取出食堂对账用的饭票本。学校的收条在里面压得很平，还夹着几张旧港船户开的油钱收据。食堂只替人经手其中一部分款项，剩下的钱收发员没见过，厨师也说叫他去问别人。
-那几十块最后留到了下一学期。出纳说，信封下回可以不带了，报学生名字就行。
+厨房收款的人一摸口袋，说：“等一下。”他走到收音机旁边，从一只旧饼干盒里取出食堂对账用的饭票本。学校的收条在里面压得很平，还夹着几张旧港船户开的油钱收据。食堂只替人经手其中一部分款项，剩下的钱收发员没见过，厨师也说叫他去问别人。
+那几十块最后留到了下一学期。出纳说：“信封下回可以不带了，报学生名字就行。”
 # 她给我的更正
 今年我带了两份校样回来。小满读完，把一份折好，另一份推回给我，问有没有笔。
-她把「父亲来校缴费」里的「来校」圈掉，旁边写「有人送到窗口」。我问，父亲两个字还留吗？
-「那是信封上写的。」她把纸翻过来，沿着刚才那道圆珠笔印描了一圈，「你照你看见的写就行了。」
+她把「父亲来校缴费」里的「来校」圈掉，旁边写「有人送到窗口」。我问：“‘父亲’两个字还留吗？”
+“那是信封上写的。”小满把纸翻过来，沿着刚才那道圆珠笔印描了一圈，“你照你看见的写就行了。”
 `)
 
-reading('menu',2,4,'回忆录','海汐速递 · 西站站史馆','2028.10.18','《食堂小事》增补页　面汤 口述　方远整理','菜单背面，六月十四日没有鱼','食堂 菜单 交班纸 脸盆 接雨 老秦 排班 代班 顶班 暴雨 陈平 食堂对账 公司历史 饭票本',`
-有人说我记错了，六月十四号那天，西站晚饭吃的是红烧鱼。他见过菜单，红烧带鱼四个字印在最前头。我说，你要真在这儿吃过，那天就该知道一点鱼腥味都没有。
-送鱼的车压在北桥那头过不来。我捧着电话听了半天，听见司机在那边跟人商量，冷库能不能腾一个角。油锅已经热了，我把案板上切好的葱姜往里一倒，一大锅炒鸡蛋，全做成了鱼味。老秦来打饭，说今天鸡跟谁学的游泳。
+reading('menu',2,4,'回忆录','海汐速递 · 西站站史馆','2028.10.18','面汤 · 西站食堂师傅｜方远整理《食堂小事》增补页','菜单背面，六月十四日没有鱼','《食堂小事》增补页　面汤 口述　方远整理 食堂 菜单 交班纸 脸盆 接雨 老秦 排班 代班 顶班 暴雨 陈平 食堂对账 公司历史 饭票本',`
+有人说我记错了，六月十四号那天，西站晚饭吃的是红烧鱼。他见过菜单，红烧带鱼四个字印在最前头。我说：“你要真在这儿吃过，就该知道那天一点鱼腥味都没有。”
+送鱼的车堵在北桥那头过不来。我捧着电话听了半天，听见司机在那边跟人商量，冷库能不能腾一个角。油锅已经热了，我把案板上切好的葱姜往里一倒，赶着炒了一大锅鸡蛋。老秦来打饭，一看菜单就问：“今天这鸡跟谁学的游泳？”
 # 纸从墙上揭下来的时候
-食堂靠窗那排灯坏了两盏。有人来借笔，想写一写还剩哪些地方的货没送。我给他一截铅笔，他说没纸。我手上都是油，拿下巴点了一下墙。整张六月菜单让他揭走了。过了一会儿又有人来问，那份今天谁跑。
+食堂靠窗那排灯坏了两盏。有人来借笔，想写一写还剩哪些地方的货没送。我给他一截铅笔，他说：“没纸。”我手上都是油，拿下巴点了一下墙。整张六月菜单让他揭走了。过了一会儿又有人来问：“他那份今天谁跑？”
 水正顺着灯绳往下滴，底下拿了两只搪瓷脸盆接雨。我得端着满的那只往外倒，跨过门槛又让人撞了一下。再进来，纸已经传到窗台那头。我若是现在告诉你，哪个人站在什么地方写了谁的名字，你拿去登在报上，那可就害了人了。我连自己那天在哪张桌子上吃的饭都想不起来。
 早班来接手的人照例把头一晚没做完的事接着写。纸翻过面来贴回去，菜单朝墙，铅笔字朝外。过了两天，食堂有人问今天吃什么，老秦去揭，纸背已经粘在墙上了。
 # 一件我能作证的事
 我拿废饭票本压过那张纸。纸上的蓝格印到了饭票上，铅笔写的字有一半还留在墙上。后来我拿牙刷蘸水，一点一点把墙上的碎纸剔下来，装进装过白胡椒的小袋里。老秦嫌呛，打了好几个喷嚏。
-今天老秦拿着那张交班纸来问我，油手印那行到底是哪天添的。我说你得看另一面，六月十四号，鱼那一栏。我没来得及划掉，边上按了一个油手印。你看，手指头还少半截，那年我切南瓜，食指上包着纱布。
-方远把白胡椒袋里的几块碎纸摊在一张玻璃上。最小的那片上有半截油印，怎么转也对不上。我说小方，你把纸翻过来，菜单这一面朝你试试。
-那半截手指接上了。方远蹲到玻璃底下，拿手电筒朝上照。我问底下写的什么。他说，「十四」。隔着一层玻璃，他用手指从左到右慢慢划过去，一直划到「夜里剩下的我们分」。他站起来，叫我也到桌子底下去看一眼。
-他把纸翻过来，贴近窗户看了好久。说，我本来是想知道，写字那个人，吃过饭了没有。
+今天老秦拿着那张交班纸来问我，油手印那行到底是哪天添的。我说：“你得看另一面，六月十四号，鱼那一栏。我没来得及划掉，边上按了一个油手印。你看，手指头还少半截。那年我切南瓜，食指上包着纱布。”
+方远把白胡椒袋里的几块碎纸摊在一张玻璃上。最小的那片上有半截油印，怎么转也对不上。我说：“小方，你把纸翻过来，菜单这一面朝你试试。”
+那半截手指接上了。方远蹲到玻璃底下，拿手电筒朝上照。我问：“底下写的什么？”
+方远说：“十四。”隔着一层玻璃，他用手指从左到右慢慢划过去，一直划到「夜里剩下的我们分」。他站起来，叫我也到桌子底下去看一眼。
+他把纸翻过来，贴近窗户看了好久。方远说：“我本来是想知道，写字那个人，吃过饭了没有。”
 `)
 
-reading('letters',2,2,'读者来信','海汐速递 · 西站站史馆','2028.10.18','《一站人》编辑信箱　夏宁 整理','请把感谢信退给我','无人签收 感谢信 陈师傅 海汐速递 账号 送药 白堤 何有福 林舟 公司历史 名字 快递员 读者来信 编辑信箱 食堂',`
+reading('letters',2,2,'读者来信','海汐速递 · 西站站史馆','2028.10.18','杜敬山与夏宁的往来信件｜《一站人》编辑信箱','请把感谢信退给我','《一站人》编辑信箱　夏宁 整理 无人签收 感谢信 陈师傅 海汐速递 账号 送药 白堤 何有福 林舟 公司历史 名字 快递员 读者来信 编辑信箱 食堂',`
+# 杜敬山致夏宁
 夏编辑：
-昨天你给我打电话，问我同不同意把写给陈师傅的感谢信印在你们的刊物上。我那会儿正忙着给老伴洗头，手上全是泡沫，听了个大概就说行。等到晚上，她把脸凑到电话边，让我把你那条短信放大给她看。她说，不行，你得给人家打回去。
-我老伴耳朵背，眼睛可比我好。你发来那张排好的版样，最底下三个人站成一排，她一下子就指给我看，中间这个白袖子才是给她送药的。照片上头写着年度员工，底下却只有陈平一个名字。她说这名字我倒是头一次听。人家那天跑了两趟楼梯，怎么上了报，连个名字都没有？
+昨天你给我打电话，问我同不同意把写给陈师傅的感谢信印在你们的刊物上。我那会儿正忙着给老伴洗头，手上全是泡沫，听了个大概就说行。等到晚上，她把脸凑到电话边，让我把你那条短信放大给她看。她说：“不行，你得给人家打回去。”
+我老伴耳朵背，眼睛可比我好。你发来那张排好的版样，最底下三个人站成一排，她一下子就指给我看：“中间这个白袖子才是给我送药的。”照片上头写着年度员工，底下却只有陈平一个名字。我老伴说：“这名字我倒是头一次听。人家那天跑了两趟楼梯，怎么上了报，连个名字都没有？”
 你问我，当时怎么知道他姓陈。我给你交个底。写信那天，我把派件短信举到太阳底下，一个字一个字抄。那个「陈」字我还写错了一次，用刀片把纸刮毛了。你们要是还留着原信，用手摸得出来。
-我这人毛病，写字一紧张，心里想的是一回事，笔下又是一回事。你把信退给我吧。我重新写。
+我这人有个毛病，写字一紧张，心里想的是一回事，笔下又是一回事。你把信退给我吧。我重新写。
 白堤新街六楼　杜敬山
-# 编辑的回信
+# 夏宁回信给杜敬山
 杜先生：
 信今天已经寄还。您在电话里问，中间的年轻人叫什么。昨天我们和夜校木工班核过合影，他叫林舟。您另外寄来的那张小桌子的照片，我也转给他了。
 还有一件事得跟您商量。西站保存的派送账号核对记录里，这笔送药的活仍记在原来那个名字下面。人事部可以改版样，已经结过的钱我们动不了。您托我给送药人补的那份谢礼，林舟不肯拿，信封里原样退给您。
-他倒托我找食堂要一样东西。以前站里代人送去学校的款子，有时用大信封装，剩下的牛皮纸他拿去垫木工台。您在背面画的那张小桌子，正缺这么大一张纸。他问能不能把尺寸写全，给班里其他人也做一张。
-# 又一张便条
+他倒托我找食堂要一样东西。以前站里代人送去学校的款子，有时用大信封装，剩下的牛皮纸他拿去垫木工台。他想把您画在信背面的小桌子放成原大的图样，正缺这么大一张纸。他问能不能把尺寸写全，给班里其他人也做一张。
+# 杜敬山随信夹回的便条
 夏编辑，尺寸都写在背后了。你上回问要怎么称呼，我和老太太商量好了，开头写「送药来我们家、下楼又上楼的那位小伙子」。名字你替我写。空白留得够大，你好好写。
 `)
 
 // 潮声特刊。沿用 reading 的开放规则，小说卷末的报刊附记属于临港当代。
-reading('showOfHands',0,0,'会议实录','双井里街道 · 居民议事厅','2026.07.29','录音整理　砂糖橘　｜　附表决结果','不赞成的，请举手','潮声特刊 双井里 绿门 旧门 回迁 表决 海桐里 姚素琴 砂糖橘 陈伯 榆木计划 居民会议 会议纪要 事项 报道',`
+reading('showOfHands',0,0,'会议实录','双井里街道 · 居民议事厅','2026.07.29','砂糖橘 · 居民大会计票人｜据本人录音整理','不赞成的，请举手','录音整理　砂糖橘　｜　附表决结果 潮声特刊 双井里 绿门 旧门 回迁 表决 海桐里 姚素琴 砂糖橘 陈伯 榆木计划 居民会议 会议纪要 事项 报道',`
 录音的前二十分钟是我妈在包馄饨。各位原谅，我把手机搁在她那张桌子上，开会的长条桌叫面粉占了。
-主持人说今天总共两件事。头一件，楼下那辆没轮子的自行车，哪一家的，赶快认领。后一件，原来说好的搬家车只肯来两趟，第一趟运人家的家具，第二趟得运旧门。愿意照原计划办的请举手。
-有个人问，那没领着车的怎么办。主持人说你那辆缺俩轮子，抬上去好不好。那人说，我家是没领着搬家的车。
-这两位后来吵得很凶。一个是我舅，一个是我爸。
+主持会议的是我舅。他清了清嗓子。“今天总共两件事。头一件，楼下那辆没轮子的自行车，哪一家的，赶快认领。后一件，原来说好的搬家车只肯来两趟，第一趟运人家的家具，第二趟得运旧门。愿意照原计划办的请举手。”
+我爸在底下问：“那没领着车的怎么办？”
+我舅说：“你那辆缺俩轮子，抬上去好不好？”
+“我家是没领着搬家的车！”
+他俩后来为这个吵得很凶。
 # 下午两点四十七分，第一次表决
-我坐在讲台上数手。坐最前排的姚素琴举了两只，右手还替在住院的楼上邻居投了一票。我说姚姨，你先放下来一只，我从没住过院的开始数。她放下右手，左手也放下去了。
+我坐在讲台上数手。坐最前排的姚素琴举了两只，右手还替在住院的楼上邻居投了一票。我说：“姚姨，你先放下来一只，我从没住过院的开始数。”她放下右手，左手也放下去了。
 我那时候还以为她跟我赌气。
 她家有一张拆不开的双人床，进门那年是从窗子吊上去的。丈夫走了以后，她夜夜只睡靠门的半边，另半边码着冬天的棉衣。搬家公司看了一眼，说这床得包辆车。她已经托我爸给她留了第二趟车的车尾。
-双井里四栋原来有一户做木活的，叫他来，他说锯开吧，到了海桐里我再给你接上。她问要多少钱。他说看在邻居份上，一顿饭。她说邻居到那会儿还剩几个。那人把锯子搁下，出门抽烟去了。
+双井里四栋有个做木活的。请他来一看，他说：“锯开吧，到了海桐里我再给你接上。”
+姚姨问：“要多少钱？”
+“看在邻居份上，一顿饭。”
+“邻居到那会儿还剩几个？”
+那人把锯子搁下，出门抽烟去了。
 第一次表决，赞成的多。我在黑板上写了个「过」字。
 # 下面是录音里能分辨的几个人
-陈伯　你问问没举手的什么意见。
-主持人　不赞成的，请举手。
-陈伯　你看，一个也没有。拿手里那张报名单念，谁没举手问谁。
-姚素琴　别念了。拿我家床换车上六十扇门，我当着这么多人的面，能怎么说啊？
+陈伯　“你问问没举手的什么意见。”
+主持人　“不赞成的，请举手。”
+陈伯　“你看，一个也没有。拿手里那张报名单念，谁没举手问谁。”
+姚素琴　“别念了。拿我家床换车上六十扇门，我当着这么多人的面，能怎么说啊？”
 〔很长一段揉塑料袋的声音。〕
-陈伯　门装上车，你就知道了。最下面要有个平的东西垫着，不然路上颠，几个角一碰就掉。你那床倒过来，四条腿朝上，正好当栏杆。
-我爸　你有本事叫司机来听听你这主意。
-司机　我在这儿呢。我不同意。
+陈伯　“门装上车，你就知道了。最下面要有个平的东西垫着，不然路上颠，几个角一碰就掉。你那床倒过来，四条腿朝上，正好当栏杆。”
+我爸　“你有本事叫司机来听听你这主意。”
+司机　“我在这儿呢。我不同意。”
 这地方大家笑得没完。连我妈都从馄饨里抬起头看了一眼。
-司机说他白天只跑两趟，车是厂里的。晚上他能借来一辆矮厢的，专门运门，得找块能存门的地方，再找个晚上肯看门的人。姚姨说她能看，问要看几晚。陈伯说那得看木工车间一天能装几扇。她说我就问个大概，我好把住院那位的花抱下去一块儿浇。
+司机说他白天只跑两趟，车是厂里的。晚上他能借来一辆矮厢的，专门运门，得找块能存门的地方，再找个晚上肯看门的人。
+姚姨说：“我能看。要看几晚？”
+陈伯说：“那得看木工车间一天能装几扇。”
+“我就问个大概，”姚姨说，“我好把住院那位的花抱下去一块儿浇。”
 后来管这件事的叫榆木计划。签字的时候还没这么好听的名字，纸上就写了「另外叫车」。
 # 散会前
 我把黑板擦了，让大家重新举一回手。这回姚姨把两只手都举过头顶，谁说她也不放。
-回家路上我问我妈，你看明白没有，怎么人家三句话就叫到车了，我们开了一下午的会。我妈说那车是她跟你舅中午去借的，司机都坐那儿了。你舅想给你爸留个认错的机会。
-我回去找录音。前头我妈擀皮，我舅果然在旁边小声说，姐，你跟他讲还是我跟他讲？
+回家路上我问我妈：“咱们开了一下午的会，怎么人家三句话就叫到车了？你看明白没有？”
+我妈说：“那车是我跟你舅中午去借的。司机都坐那儿了。你舅想给你爸留个认错的机会。”
+我回去找录音。前头我妈擀皮，我舅果然在旁边小声问她：“姐，你跟他讲还是我跟他讲？”
 〔街道补记〕本次会议通过另行调车运送旧门。双井里小学同意借出旧操场。自行车已认领，车主说拆迁前它还有一个轮子。
 `)
 
-reading('lampshop',0,0,'论坛长帖','海风论坛 · 城南买卖街','2028.10.18','松籽　凌晨一点二十六分编辑','今晚在南栈路买灯泡的，钱退给你了','潮声特刊 松籽 南栈路 灯泡店 手持机 夜班 砂糖橘 西站 投诉 补传 论坛 南栈 失联 故事',`
+reading('lampshop',0,0,'论坛长帖','海风论坛 · 城南买卖街','2028.10.18','松籽 · 南栈路灯具店店主｜凌晨一点二十六分编辑','今晚在南栈路买灯泡的，钱退给你了','松籽　凌晨一点二十六分编辑 潮声特刊 松籽 南栈路 灯泡店 手持机 夜班 砂糖橘 西站 投诉 补传 论坛 南栈 失联 故事',`
 订单我关了。你要是能看见，先检查一下钱退到了没有。收款的那个小盒子整晚掉线，我明早再对一次账。
 前面那帖「南栈路怎么走」底下有人问我干嘛不拦住人家。几位，我一个开灯具店的，半夜店里一个姑娘说要走，我把卷帘门拉下来，你们明天能给我作证吗？
 我跟你们讲讲当时的情形。
-十点来钟，我蹲在地上给一台吊扇穿珠子。这个月店里的生意就数这串珠子好，五毛钱一颗，少一颗都能叫老头老太从城北坐车过来配。她进来就问，南栈在哪里。我手里那一串刚好穿完，心情很好，说，恭喜你，整条街都是。
-她听见恭喜两个字，嘴一扁。我想这下完了。
+十点来钟，我蹲在地上给一台吊扇穿珠子。这个月店里的生意就数这串珠子好，五毛钱一颗，少一颗都能叫老头老太从城北坐车过来配。那姑娘进来就问：“南栈在哪里？”
+我手里那一串刚好穿完，心情很好，回了她一句：“恭喜你，整条街都是。”
+她听见“恭喜”两个字，嘴一扁。我想这下完了。
 她给我看手机上的通话记录。好几通打给同一个地方，最长的一通有二十多分钟。她说人家教她找个能充电的架子，机器上插着线，挨个儿写着谁领的。她从街东头走到西头，我这儿瞧着有点像。
 我叫她转过身去看对面。对面那家也像。卖灯的谁家没有一排亮灯的架子。
 # 她买了一只螺口灯泡
 我爸开这家店的时候，柜台底下有一沓去西站的公交时刻表，专给走错的人。架不住公交车换线比灯泡还勤，几年前就不印了。我打开地图帮她找，她说不用，西站她刚去过，车进来的时候一股子鱼腥气，她站在旁边看他们把袋子一只只抱下来。
-「人家说送到了，就是送到这儿了。」她把手机搁在玻璃上，两根手指横着往两边拉。小小一片玻璃，叫她拉得只剩下四个大字。
-我问，你要找的东西多大？
-她说，比我矮一点。
-我这才听懂。我说，姑娘，你先在这儿坐着，我在海风论坛上认得几个跑夜班的，给你问一声。她问我坐多久。我说这我怎么知道。她就指着柜台里最便宜的灯泡，说那我买个这个。
+“人家说送到了，就是送到这儿了。”她把手机搁在玻璃上，两根手指横着往两边拉。小小一片玻璃，叫她拉得只剩下四个大字。
+我问：“你要找的东西多大？”
+她说：“比我矮一点。”
+我这才听懂。“姑娘，你先在这儿坐着。我在海风论坛上认得几个跑夜班的，给你问一声。”
+她问：“我坐多久？”
+“这我怎么知道。”
+她就指着柜台里最便宜的灯泡说：“那我买个这个。”
 她以为不买东西不能在店里坐。
 我把灯泡拿出来拧上试灯板。亮了。拧下来装进纸盒。她把钱付了，坐得笔直，手放在两个膝盖上，等我给她个消息。
 # 砂糖橘回我之前
 我做了一件很不体面的事。
-我当着她的面，又给那个电话打了一回。我觉得小孩儿说不清楚，大人说一遍就行。我开了免提，报上店名、街名、门牌，问他们手持机跟人分开走，怎么能凭机器回来的时候叫人家来我这儿找人。
-那头问，您和走失人员什么关系？
-我说买卖关系。
-那头又问，方便请家属本人接听吗？
-她把电话接过去，很熟练地从头说起。前天送的，绿门，三十九块九，家里人还没回来，钱不用退。说到钱不用退的时候她朝我笑了笑，好像跟我说，你看，这道题我会吧。
+我当着她的面，又给那个电话打了一回。我觉得小孩儿说不清楚，大人说一遍就行。我开了免提，报上店名、街名、门牌，问客服：“手持机跟人分开走，光知道机器什么时候回来，你们怎么就让孩子上我这儿找人？”
+客服问：“您和走失人员什么关系？”
+我说：“买卖关系。”
+客服又问：“方便请家属本人接听吗？”
+她把电话接过去，很熟练地从头说起：“前天送的，绿门，三十九块九，家里人还没回来，钱不用退。”说到“钱不用退”的时候她朝我笑了笑，好像在说：“你看，这道题我会吧？”
 她走后我才读到砂糖橘的回复。我把西站老木料仓的事写在一张名片背面，追到车站。候车亭底下有一只白纸盒，打开一看，灯泡好端端的。
 底下垫了张小票。她借我试灯的圆珠笔，在小票空白处留了句话。
 「叔叔，有人来问我，你说我刚走。别说我在这儿坐了这么久。」
-松籽　补一句。你那句话我记住了。谁来问我，我都照实说你刚走。灯泡拧在店外那块招牌上，头一晚算我替你用。
+# 松籽又补了一句
+你那句话我记住了。谁来问我，我都照实说你刚走。灯泡拧在店外那块招牌上，头一晚算我替你用。
 `)
 
-reading('weighhouse',0,0,'值班纪事','港务处 · 南堤值班通讯','2028.10.18','交班会摘录　记录人 叶岚','请把鱼市口从第一行擦掉','潮声特刊 港线 班车 南堤通行公告 磅房 叶岚 盐灯房 称重记录 旧港 鱼市口 封条 夜车 事项 公司历史',`
-下午三点五十二分，鱼市口卖冰的把一袋小黄鱼搁在传达室，说是送给老袁的赔礼。老袁问什么赔礼。卖冰的说早上我在广播里骂你那两句。老袁让他把鱼拎走，说你那会儿忘关话筒了，我这会儿忘了开冰箱。
-等卖冰的骑上车，老袁从窗户伸出半截身子喊，你再上来骂我一回吧，又要变。
+reading('weighhouse',0,0,'值班纪事','港务处 · 南堤值班通讯','2028.10.18','叶岚 · 南堤值班员｜交班会摘录','请把鱼市口从第一行擦掉','交班会摘录　记录人 叶岚 潮声特刊 港线 班车 南堤通行公告 磅房 叶岚 盐灯房 称重记录 旧港 鱼市口 封条 夜车 事项 公司历史',`
+下午三点五十二分，鱼市口卖冰的把一袋小黄鱼搁在传达室，说是送给老袁的赔礼。
+老袁问：“什么赔礼？”
+卖冰的说：“早上我在广播里骂你那两句。”
+老袁让他把鱼拎走。“你那会儿忘关话筒了，我这会儿忘了开冰箱。”
+等卖冰的骑上车，老袁从窗户伸出半截身子喊：“你再上来骂我一回吧，路又要变了！”
 # 十月十七日　下午四时
 南堤值班室收到换向通知。内道改为单向，上午发下去的南堤通行公告就地作废。黄纸贴在白纸上头，风从底下吹，一松手就能看见底下那一行鱼市口。
-值班长在电话里让各处读一遍。第一处读黄纸。第二处读白纸。第三处说小叶啊，你把电话搁近点，我给你听听外边的动静，你看我能出去贴吗。
-我问老袁，是按报过到的算，还是按读对的算。老袁说把我那块黑板拿出来。
-那块黑板原本归卖冰的，供写当天各船鱼价。收摊后借我们给司机报路况。老袁把鱼市口从第一行擦掉，粉笔递我，叫我写盐灯房。还没写完，收货的人就来问，小黄鱼今天怎么一斤卖到盐灯房去了。
+值班长在电话里让各处读一遍。第一处读黄纸。第二处读白纸。第三处说：“小叶啊，你把电话搁近点，我给你听听外边的动静，你看我能出去贴吗？”
+我问老袁：“是按报过到的算，还是按读对的算？”
+老袁说：“把我那块黑板拿出来。”
+那块黑板原本归卖冰的，供写当天各船鱼价。收摊后借我们给司机报路况。老袁把鱼市口从第一行擦掉，粉笔递我，叫我写盐灯房。还没写完，收货的人就来问：“小黄鱼今天怎么一斤卖到盐灯房去了？”
 我们干脆抬着板子，沿着停车的地方从头走到尾。卡车司机们冲着玻璃比画，一个指头，两个指头，歪一个大拇指。歪大拇指的是跑白堤的，问他能不能从外侧绕。老袁也歪了歪大拇指，算是批了。
 # 晚八时零六分　盐灯房
 我接到磅房的电话。热敏纸放久了，打出来一片灰。上一个班在机子旁边贴着一句话，字浅就拿硬币刮一刮。磅房那位真信，把一张进场单刮得跟没中奖的彩票似的。他问能不能把出场的数字抄过去，再减掉刚装上去的那袋东西。
-老袁把听筒拿过去，问他，你手上有几个秤？
-一个。
-那你拿什么称的那个袋子？
-电话那头很安静。过了一阵，有个人小声说，他自己先站上去，又抱着袋子站了一回。
-老袁说，行，你这办法好。明年我们省下修地磅的钱，给你买双结实鞋。说完把听筒往我手里一送，叫我教他填残单。看得清的照填，能看出比哪个数大的就写大于，底下签上自己的名字。别处的称重记录总还有几张好纸，等车回去了再对。
-他念了一遍，我照着念回去。「港线，进盐灯房，装袋以前，车重大于 2,518 公斤。」他在那头嗯了一声，过了一会儿又追着问，小叶，你把“大于”写上了吧？
+老袁把听筒拿过去，问磅房的小伙子：“你手上有几台秤？”
+“一台。”
+老袁又问：“那你拿什么称的那个袋子？”
+电话那头很安静。过了一阵，小伙子才小声说：“我自己先站上去，又抱着袋子站了一回。”
+老袁说：“行，你这办法好。明年我们省下修地磅的钱，给你买双结实鞋。”说完把听筒往我手里一送，叫我教他填残单。看得清的照填，能看出比哪个数大的就写大于，底下签上自己的名字。别处的称重记录总还有几张好纸，等车回去了再对。
+小伙子念了一遍，我照着念回去。「港线，进盐灯房，装袋以前，车重大于 2,518 公斤。」他在那头嗯了一声，过了一会儿又追着问：“小叶，你把‘大于’写上了吧？”
 交班时我给大伙儿念这句，念到那个“大”字，磅房的小伙子在最后一排举了一下手。我把后半句念完，他才把手放下。
 # 夜班结束
-司机回来交港线班车的封条存根，袋子叫西站抱走了。他坐在墙根吃饭，吃了半天问我，能不能帮着找一件东西的主人。从座位底下捡的，铁皮，红花，两头有点锈，一按还咯噔响。
-老袁说那叫缝纫盒的盖子，我家那口子床底下就有一只。你给我吧，我替她换上。
-司机说，人家万一回来找呢？
-老袁把筷子伸到他饭盒里夹走一块肉。人家万一回来找，你倒是写上去啊。
+司机回来交港线班车的封条存根，袋子叫西站抱走了。他坐在墙根吃饭，吃了半天问我：“能不能帮着找一件东西的主人？从座位底下捡的，铁皮，红花，两头有点锈，一按还咯噔响。”
+老袁说：“那叫缝纫盒的盖子，我家那口子床底下就有一只。你给我吧，我替她换上。”
+司机说：“人家万一回来找呢？”
+老袁把筷子伸到他饭盒里夹走一块肉。“人家万一回来找，你倒是写上去啊。”
 本班移交。黄纸余九张，黑板一块，粉笔头半盒。小黄鱼一袋，由传达室代收。失物已附在港线班车的停靠记录末尾。
 次日早班意见　谁把鱼放进放印泥的抽屉里了？
 `)
 
-reading('tideGate',0,0,'连载小说','临港日报 · 潮声副刊','2024.05.05','顾葵　《借潮》上篇　｜　架空小说','借潮 · 万岁爷今日十七','潮声特刊 借潮 顾葵 临港日报 连载 小说 故事 盐灯房 旧门 复写纸 潮声副刊 书籍',`
+reading('tideGate',0,0,'连载小说','临港日报 · 潮声副刊','2024.05.05','顾葵著｜《借潮》上篇 · 架空小说','借潮 · 万岁爷今日十七','顾葵　《借潮》上篇　｜　架空小说 潮声特刊 借潮 顾葵 临港日报 连载 小说 故事 盐灯房 旧门 复写纸 潮声副刊 书籍',`
 虞衡驾崩那一日，满朝文武里头数他自己最满意。
 太子厚道，次子知兵，两个女儿一个理盐，一个督漕。让他们分开办公，逢年过节在一张桌子上吃顿饭，谁也别借谁的钱。这样好的家业，便是临死前在儿子们面前再宽厚一回，也糟蹋不到哪里去。
 他唤人取笔，想把欠了十七年没给老二的那个王爵补上。喉咙里呼噜一响，断了气。
 再睁眼，有人往他嘴里塞一只鸡腿。
-「吃吧，陛下。出了这座城，下回吃上热的就不知道是哪天了。」
-虞衡怒极。朕四十岁上就没了槽牙，你拿这等硬物来哄谁？一口咬下去，骨头断得干干净净。他用舌尖从左数到右，又从右数到左。足足三十二颗，今儿值了。
+喂他的小宦官说：“吃吧，陛下。出了这座城，下回吃上热的就不知道是哪天了。”
+虞衡怒极，心想，朕四十岁上就没了槽牙，你拿这等硬物来哄谁？一口咬下去，骨头断得干干净净。他用舌尖从左数到右，又从右数到左。足足三十二颗，今儿值了。
 # 一座城
 他从铜镜里看见了长孙阿岐的脸。今年该十七了，比上回抱在膝头擦鼻涕时好看些。又从窗外看见一面白幡，上书「奉太祖皇帝遗命，迎二大王入京」。
 原来那一笔到底没写成。老二等不及，自己给自己补上了。
 虞衡用了一顿饭的工夫听懂了眼前的事。他死了十一年。太子死了两个月。儿女们果然各理一摊，盐船过漕口得交两回钱，漕粮要换盐得向王府借印。今早二儿子到了江北，两个女儿在江南争一所仓房。传国的宝印在他手边，底下垫着一封写好的降表。
-喂他鸡腿的小宦官叫初九。初九说，城里只剩下三百户了，陛下答应过，把这三百户人家送到南岸，就领着咱们出去磕头。
-「城西三坊，光打铁的就有三百家。」
-初九说，陛下今天肯说话了？说着就哭。虞衡受不住人当面哭，叫他把管户口的拖来。
+那小宦官叫初九。他说：“城里只剩下三百户了，陛下答应过，把这三百户人家送到南岸，就领着咱们出去磕头。”
+虞衡开了口。“城西三坊，光打铁的就有三百家。”
+“陛下今天肯说话了？”初九说着就哭。虞衡受不住人当面哭，叫他把管户口的拖来。
 来的是个抱孩子的老妇。孩子一见了他，笑嘻嘻地伸手讨鸡腿。老妇把一本薄册子呈上，说城里确乎只剩三百户。虞衡翻到自家起事的那条巷子。从前巷头到巷尾都是给他养马的兄弟，如今满纸只得一个冯字。
-「冯家另外十六户呢？」
-「房子前年让江水带走了。」
-「人呢？」
-「在殿外候旨。」
+虞衡问：“冯家另外十六户呢？”
+老妇答道：“房子前年让江水带走了。”
+“人呢？”
+“在殿外候旨。”
 # 太祖旧制
 老妇将孩子换到右手，腾出左手恭恭敬敬地指给他看。渡江给船，凭户给粮。户以门为据，门毁则除。底下朱笔批了四个大字，永为定例。
 虞衡认得这个永字。左边那一点洇开了，当时小女儿爬上桌来抢他的笔。他还记得自己为什么这样批。打天下那几年，有人拿一张嘴报了八十户，领走了他整整两船米。
-他问老妇，若拆了隔壁的门，扛来给他看，算不算？
-老妇说，陛下昨日也是这样问的。
+虞衡问老妇：“若拆了隔壁的门，扛来给朕看，算不算？”
+老妇说：“陛下昨日也是这样问的。”
 殿门洞开。庭院里挤挤挨挨全是门板，红的黑的，有一扇绿漆新鲜，还糊着囍字。板子后头站着男女老小，一个个将手从门缝里伸进来，唯恐皇帝看不见人。
 虞衡愣了好半天。原来这孙子也有些办法。
-「那朕昨日还说了什么？」
+虞衡问：“那朕昨日还说了什么？”
 初九抬起衣袖给他擦掉嘴角的一点油。
-「您说，求老祖宗显显灵，叫他老人家亲自来点这一回户。」
+“您说，求老祖宗显显灵，叫他老人家亲自来点这一回户。”初九答道。
 # 本期付排时
 作者来信说，院里的门是她在双井里看戏时见到的旧门，借了八扇做布景。那本薄册子，取材于盐灯房借展的水损户簿。副刊的样报留在守灯人那儿，去看展的读者可以取一份。
 `)
 
-reading('deadAir',1,0,'广播实录','临港交通台 · 雨季重播室','2026.06.14','导播 余苇　当晚播出单附记','两岸同时报时','潮声特刊 交通台 广播 总台报时 临时取件点 叫号屏 叫号规则 北桥 暴雨 汽水厂 港机礼堂 蛋糕 余苇 新闻 档案',`
-我们把这段节目重播了一次。有位出租车师傅打电话来，说去年他把车靠在北桥引路上，雨大得连前车的尾灯也看不见，收音机里忽然有人冲他喊了一声「爸」。他记得当时车里没乘客，吓得把雨刮拨到了最快一挡。今天听重播，怎么没这声了？
+reading('deadAir',1,0,'广播实录','临港交通台 · 雨季重播室','2026.06.14','余苇 · 电台导播｜当晚播出单附记','两岸同时报时','导播 余苇　当晚播出单附记 潮声特刊 交通台 广播 总台报时 临时取件点 叫号屏 叫号规则 北桥 暴雨 汽水厂 港机礼堂 蛋糕 余苇 新闻 档案',`
+我们把这段节目重播了一次。有位出租车师傅打电话来，说去年他把车靠在北桥引路上，雨大得连前车的尾灯也看不见，收音机里忽然有人冲他喊了一声「爸」。他记得当时车里没乘客，吓得把雨刮拨到了最快一挡。他问我：“今天听重播，怎么没这声了？”
 师傅，您等我把两卷录音分清楚。
 # 六月十四日　十七时四十六分
-「轮渡停航。南隧道入口停止放行。需要过江的听众朋友，请走北桥。下面请听……」
-下面本来请听本市优秀青年企业家谈开店。那位青年企业家堵在北桥引路上，打进热线来问自己几点才能过江。我说您别挂，我把您接进来，您就跟大伙谈谈北桥。
-他说小余，蛋糕在化。
+路况广播　“轮渡停航。南隧道入口停止放行。需要过江的听众朋友，请走北桥。下面请听……”
+下面本来请听本市优秀青年企业家谈开店。那位青年企业家堵在北桥引路上，打进热线来问自己几点才能过江。我说：“您别挂，我把您接进来，您就跟大伙谈谈北桥。”
+他说：“小余，蛋糕在化。”
 我认识他，开蛋糕店的。车里一共九个蛋糕，他把写字的那一面朝上，一字排开。第一个蹭到盖子上的字是寿，第二个是乐。他问我能不能报几个名字，跟人家寿星说一声，店里愿意赔，今天别等了。我看了一眼台历，今天也是我女儿生日。
 # 路况插播
 港务处的小伙子递来一张纸，我差点把「最快」念成「大约」。他按住我的手，让我看底下两行小字。
 「从港机礼堂到汽水厂，走北桥，单程最快也要 26 分钟。反过来走也是一样。两头下车走到交接桌的时间，已经算在里头。」
-纸的背面是两串电话号码。我问，小伙子，这么着急找谁？他说两个都是他家的，怕我拿去念了，特意把那一面朝下搁。
+纸的背面是两串电话号码。我问：“小伙子，这么着急找谁？”他解释说两个都是他家的，怕我拿去念了，特意把那一面朝下搁。
 # 十八时二十九分
-「请各交接点注意，下一次短音是十八时三十分整。」
+有线通话台　“请各交接点注意，下一次短音是十八时三十分整。”
 我坐着转椅在两张桌子中间来回滑。一边是给市民听的路况广播，另一边是临时借给港务处用的有线通话台，给六处临时取件点报时。两边都开着录音。右边耳机里是人跟我说话，左边耳机里是我自己在几秒钟以前说过的话。外头有人推门，要我把两只脚从椅子上拿下来。
-礼堂里负责抄表的姑娘问，到底是按下按钮的时候写，还是等那个人过来领了东西再写。港务处那位翻出一张叫号规则，照着念了两句。她说行了行了，台上有人举着牌子走，我还当要等他走回来呢。
-厂里那边问，我们这儿才二十几号，他们怎么六十多了，是不是我的屏慢了。
-来借线路的那位说，你们各排各的队，怎么还赛起来了。
+礼堂里负责抄表的姑娘问：“到底是按下按钮的时候写，还是等那个人过来领了东西再写？”
+港务处那位翻出一张叫号规则，照着念了两句。姑娘说：“行了行了，台上有人举着牌子走，我还当要等他走回来呢。”
+汽水厂那边问：“我们这儿才二十几号，他们怎么六十多了，是不是我的屏慢了？”
+港务处的小伙子说：“你们各排各的队，怎么还赛起来了？”
 # 十八时三十八分
-左耳里有人问白色面包车能不能靠边，右耳里有人笑。笑声很响，我把两边音量一起拧小了些。港机礼堂那头说，举牌子的老先生把纸板翻了个面，背后是下个月的相亲启事。汽水厂那头赶紧问，多大岁数的，要什么条件。
+左耳里有人问白色面包车能不能靠边，右耳里有人笑。笑声很响，我把两边音量一起拧小了些。港机礼堂那头说，举牌子的老先生把纸板翻了个面，背后是下个月的相亲启事。汽水厂那头赶紧问：“多大岁数的，要什么条件？”
 这两路通话有一段叠在一起。事后有人想从笑声里听出邻居家闺女当时在哪一头。我戴耳机听过好几次，实在辨不出来。两个地方当时各亮着几号，倒是能从各处交回来的叫号记录里查到。
 # 十八时五十一分
 蛋糕店那辆车过了桥。司机在对岸停车检查时发现有个纸盒没写收货地址，只有一个小姑娘的名字。他又拨进直播间，念了一遍名字。我一听，是我给女儿订的。奶油流进了纸盒里，寿字不见了，乐字也不见了。卡片倒还好好的。
-「爸，算了吧，你回来吧。」
+“爸，算了吧，你回来吧。”
 我女儿来台里给我送晚饭，正赶上我把电话接到直播间。她凑到话筒前喊了这么一句。电波里赶得及跑出去的，只有开头那声爸。她爸在店里给人裱花，今天亲自出来送最后一车。我一直没告诉听众，那位优秀青年企业家是我前夫。
 去年保存节目时，左边那卷带子掐掉了最后半秒。右边的通话台话筒一直开着，屋子里的声音全收了进去。今天我把两卷都听完，给女儿拨了个电话，问她愿不愿意补上。
-她说那得连着后头一块放。
-「爸，算了吧，你回来吧。我没许愿呢。等你跟妈妈都到了，我许个狠的。」
+女儿说：“那得连着后头一块放。”
+我又把带子倒回去。这次听见了她的整句话。
+“爸，算了吧，你回来吧。我没许愿呢。等你跟妈妈都到了，我许个狠的。”
 次年播出单变更　今晚的《谈开店》顺延九十秒。
 `)
 
-reading('steepTea',1,0,'口述史','临港工人文化宫 · 同住一栋楼','2026.02.22','秦师傅口述　录音节选经本人校订','我太早就认得他了','潮声特刊 老秦 陈平 水房 西站 车辆进出记录 退件袋 半杯茶 童年 门卫 邻居 寻人 口述 故事',`
-你让我想他最后一回穿的什么衣服，我一闭眼，准是光着膀子，浑身都是痱子粉。这你能往本子上写吗？
+reading('steepTea',1,0,'口述史','临港工人文化宫 · 同住一栋楼','2026.02.22','老秦 · 西站门卫｜秦师傅口述，录音经本人校订','我太早就认得他了','秦师傅口述　录音节选经本人校订 潮声特刊 老秦 陈平 水房 西站 车辆进出记录 退件袋 半杯茶 童年 门卫 邻居 寻人 口述 故事',`
+你让我想想最后一回见陈平，他穿的什么衣服，我一闭眼，准是光着膀子，浑身都是痱子粉。这你能往本子上写吗？
 我俩小时候住上下铺。别笑，是这么一回事。他家睡觉那间紧挨着我家睡觉那间，当中隔一层楼板。他躺上铺，我躺下铺。到夏天天热，他拿个玻璃弹子往地上一放，喀啦啦，从床底下滚到脸盆架。我听见了，拿晾衣裳的叉子往天花板上捅两下。等他妈的拖鞋走远了，我们俩在楼梯口碰头。
 去哪儿？吃夜面去。谁有钱谁请。两个人都没钱，就坐在门口，替老板剥一大盆蒜。
 后来我家搬到他们家隔壁，反倒不大一块出去了。那时他个子蹿得比我高，我看着烦。
 # 你们要找的那天
 我在西站管进出。桌上有一部电话，两串钥匙，一把很大的电扇，光摇头，叶子不转。有车来我得站起来，看看里面坐着的是谁。有时候人就在跟前，你一天下来招呼打得太多，回头问你，你未必敢说。
 那天我敢说。我在水房见了陈平。门口的事你找管那一班的人，车辆进出记录里有他们签的名。我只讲水房。
-我去倒茶，他拿了我的杯子，倒半杯，放我跟前。我说你给我喂药呢。他没理我。桌上那个电话响，他伸手够电话，另一只手还提着热水瓶，瓶塞咬在嘴里。他把瓶塞吐给我，我没接住。那东西在地上滚，喀啦啦，一直滚到脸盆架底下。
+我去倒茶，他拿了我的杯子，倒半杯，放我跟前。我说：“你给我喂药呢？”他没理我。桌上那个电话响，他伸手够电话，另一只手还提着热水瓶，瓶塞咬在嘴里。他把瓶塞吐给我，我没接住。那东西在地上滚，喀啦啦，一直滚到脸盆架底下。
 你听听。我刚说到哪儿了？脸盆架。
-那场雨前两年，水房就拆了脸盆架。现在那儿是三把拖把，一只塑料桶。我记得清清楚楚他妈的竹脸盆架，底下一条腿拿鞋跟垫的。在我们家楼上。
+那场雨前两年，水房就拆了脸盆架。现在那儿是三把拖把，一只塑料桶。我记得清清楚楚的那副竹脸盆架，是陈平他妈的。底下一条腿拿鞋跟垫着，搁在我们家楼上。
 这段你留着，别嫌我啰唆。
 # 第一张纸
-来问话的年轻人，第一回进门给我倒了满杯的茶。他问我钟挂哪儿，我指给他看。他问我怎么看见的，我说我要交班了，电话一响我就看钟，四点五十七分。他问我接完电话陈平拿了点什么，我说两只新的袋子。他问什么袋子，我说我没看见印字那一面。那年轻人没接着问，出去了一会儿，拿回来一张西站水房的袋子领用记录，放在桌上，反扣着。
-我倒有点恼了。你都拿来了还不让我看，考我呢？
-他说，秦师傅，您先在刚才说过的话下边签个字。签了咱们再翻。您看了这张纸，明天想起来的可就又多一样。
+来问话的年轻人，第一回进门给我倒了满杯的茶。他问我钟挂哪儿，我指给他看。
+“您怎么记得那么准？”
+我说：“我要交班了，电话一响我就看钟，四点五十七分。”
+他问：“接完电话陈平拿了点什么？”
+“两只新的袋子。”
+“什么袋子？”
+我说：“我没看见印字那一面。”
+那年轻人没接着问，出去了一会儿，拿回来一张西站水房的袋子领用记录，放在桌上，反扣着。
+我倒有点恼了，心想，你都拿来了还不让我看，考我呢？
+他说：“秦师傅，您先在刚才说过的话下边签个字。签了咱们再翻。您看了这张纸，明天想起来的可就又多一样。”
 我当时心说这小子真会糟践人。
-过两天我给他送了两瓶汽水。他坐在台阶上，问我还要改哪里。我说半杯茶那段，有个瓶塞，有个脸盆架，你写了没有？
-他说没写。您那天压根儿没提过。
+过两天我给他送了两瓶汽水。他坐在台阶上，问我还要改哪里。我说：“半杯茶那段，有个瓶塞，有个脸盆架，你写了没有？”
+他说：“没写。您那天压根儿没提过。”
 # 文化宫放录音那晚
 前排坐了几个从前一栋楼的老邻居。听到剥蒜那一段，有个人举手，说夜面摊是她家开的，陈平从小不吃蒜，剥了也拿给隔壁桌。
-她问我，你记不记得，他上小学那会儿说，长大了要开个什么店？
+她问我：“你记不记得，他上小学那会儿说，长大了要开个什么店？”
 我记得。十来个大人围着我，等我开口。我想起他妈那双拖鞋，竹架子，鞋跟，想起他样样都拣便宜的点，偏要给女儿买店里最贵的荷包蛋。
-我说，你先往纸上写，咱俩一块儿翻。
+我说：“你先往纸上写，咱俩一块儿翻。”
 `)
 
-reading('runOff',1,0,'非虚构','岸线周刊 · 夜工','2025.07.04','周遥　与春江里复印店店主对谈后记','请印一百张他低头的样子','潮声特刊 寻人告示 许春梅 春江里 打印店 复印店 陈平 寻人 车门 地图停在十九点十二分 旧港车辆调查记录 报道 新闻',`
-头一张印出来，许春梅说，麻烦你，把我从他旁边剪掉。
+reading('runOff',1,0,'非虚构','岸线周刊 · 夜工','2025.07.04','周遥 · 采访记者｜与春江里复印店店主对谈后记','请印一百张他低头的样子','周遥　与春江里复印店店主对谈后记 潮声特刊 寻人告示 许春梅 春江里 打印店 复印店 陈平 寻人 车门 地图停在十九点十二分 旧港车辆调查记录 报道 新闻',`
+头一张印出来，许春梅对唐志海说：“麻烦你，把我从他旁边剪掉。”
 那张照片是她自己挑的。男人在街沿上修一辆白色面包车的门，低着头，手里有一把东西，女人蹲在他身边，举着一盏白天也开着的手电筒。车窗上还映着一个拿手机拍他们的人，个子矮，得两手往上举。
-复印店老板唐志海问，要留多宽？她把自己的手掌按在照片上。手掌挪开，玻璃上有一道很长的水痕。她又把手按回去，说我不跟着他，人家好认一点。
+复印店老板唐志海问：“要留多宽？”她把自己的手掌按在照片上。手掌挪开，玻璃上有一道很长的水痕。她又把手按回去，说：“我不跟着他，人家好认一点。”
 唐志海干了十九年。办结婚证的来他这里印户口页，办离婚的还来，抱着小孩的多半得劳动他太太扶一把。碰上做寻人告示的，他先抽一张纸压在手肘底下，写上时间。谁家找到了人，回头来跟他打个招呼，他就在纸上写个「回」。年底裁成小条，垫在柜台一角。
-六月十四日夜里，这张纸他到现在还没裁。
+六月十四日夜里压在他手肘底下的那张纸，到现在还没裁。
 # 六月十四日　夜里十点半
 那时雨已经下了好几个钟头。许春梅和两个穿西站雨衣的男人围在电脑跟前，一个人念，一个人打字，另一个人捧着手机，等站里把最后的位置发过来。
-「春江里三十一号。」捧手机的说。
+“春江里三十一号。”捧手机的那人念道。
 唐志海停下了手。他这间铺子是春江里二十九号。隔壁三十一号，一楼是个水族馆。老板娘带着外孙和女儿去汽水厂避雨了。她女儿在海风论坛上叫砂糖橘，常给街坊捎图书馆的书。水族馆停了电，临走时拿两只大脚盆养着最值钱的几条鱼，托他每过半个钟头去看一回。
 三个人一听，一齐冲出去。唐志海拿上手电，绕过门口晾着的两排塑料雨披，跟着到了隔壁。
-「我的天，」他说，「你没见过四个人趴在一个脚盆边上看鱼。」
-水族馆老板的电话接通了。他说是，今天晚上，家里人收了。有人问什么时候，他把女儿转给他的签收短信从头念了一遍。有人叫他再把时间念一遍。许春梅先从地上站起来，扶了下腰。她说接着印吧，去下一家问。
+“我的天，”唐志海对我说，“你没见过四个人趴在一个脚盆边上看鱼。”
+水族馆老板的电话接通了。老板说：“是，今天晚上，家里人收了。”有人问什么时候，他把女儿转给他的签收短信从头念了一遍。有人叫他再把时间念一遍。许春梅先从地上站起来，扶了下腰。“接着印吧，”她说，“去下一家问。”
 那天唐志海把「最后出现地点」打成了自己这条街的名字。他也听见了电话里的每一个字。
 # 六月十七日　上午
-有位穿西站雨衣的人拿了新稿子来。他们在旧港找到了车，要把找车的几行撤掉。唐志海问，右边车门不好开那一句呢？来人说，车都找到了，留着做什么？
+有位穿西站雨衣的人拿了新稿子来。他们在旧港找到了车，要把找车的几行撤掉。唐志海问：“右边车门不好开那一句呢？”
+来人说：“车都找到了，留着做什么？”
 老板试着删掉。空出来的地方恰好能把联系电话放大一号。他把两版摆在桌上，来人挑了大字那张。
 我在家属那儿看到的寻人告示底稿上还有这句话。旧港车辆调查记录写得更细，松的是外把手。唐志海记得这一行，因为单单这一行，他跟人多收过一回排版钱。
 # 七月三日　下午
 采访结束，唐志海带我到隔壁买了两条小鱼。他跟水族馆老板现在有点生分，两个人之间的买卖得经老板娘转一道手。
-老板娘问我，报纸上能不能别写他们家收货的事。她说六月里她跟女儿从汽水厂回来，发现卷帘门下面塞了十几张一模一样的传单。每回有客人进来，丈夫都得从头讲一遍他那晚究竟在哪儿。
-唐志海从柜台底下取了个装订夹，叫她挑一张自己喜欢的色纸。他答应给他们家印一张大字告示，贴在鱼缸边上。他问，印什么好？
-老板娘挑了张淡蓝的，说你就写，请勿敲打玻璃。
+老板娘问我：“报纸上能不能别写我们家收货的事？”她说六月里她跟女儿从汽水厂回来，发现卷帘门下面塞了十几张一模一样的传单。每回有客人进来，丈夫都得从头讲一遍他那晚究竟在哪儿。
+唐志海从柜台底下取了个装订夹，叫她挑一张自己喜欢的色纸。他答应给他们家印一张大字告示，贴在鱼缸边上。他问：“印什么好？”
+老板娘挑了张淡蓝的，说：“你就写，请勿敲打玻璃。”
 `)
 
-reading('tideBell',1,0,'连载小说','临港日报 · 潮声副刊','2024.05.12','顾葵　《借潮》中篇　｜　架空小说','借潮 · 一夜九捷','潮声特刊 借潮 顾葵 连载 小说 故事 潮声副刊 海员宫 港机礼堂 潮汐线 红幕 船长 书籍',`
+reading('tideBell',1,0,'连载小说','临港日报 · 潮声副刊','2024.05.12','顾葵著｜《借潮》中篇 · 架空小说','借潮 · 一夜九捷','顾葵　《借潮》中篇　｜　架空小说 潮声特刊 借潮 顾葵 连载 小说 故事 潮声副刊 海员宫 港机礼堂 潮汐线 红幕 船长 书籍',`
 初九瞧见皇帝把那条鸡腿骨头从袖子里取出来，知道今夜走不成了。
 虞衡拿骨头蘸了墨，在白绢上划了三道。第一道是江，第二道是出海的汊口，第三道歪歪扭扭，一直画到自己的裤子上。老太监膝行过来替他擦。他一低头，认出这是当年跟他骑一匹骡子逃过荒的小许。
 小许如今比他年长五十岁，跪着也比他高。
-「去找一条能坐十个人的船来。」
-小许道，奴婢晓得，陛下已吩咐过多次了。九条大船给百姓，一条小的留给宫里。只是那小船上先上去了一头驴，劝它不肯下来。
-虞衡想了一想，说算了，那畜生比你们几个有用。
+虞衡吩咐小许：“去找一条能坐十个人的船来。”
+小许道：“奴婢晓得，陛下已吩咐过多次了。九条大船给百姓，一条小的留给宫里。只是那小船上先上去了一头驴，劝它不肯下来。”
+虞衡想了一想，说：“算了，那畜生比你们几个有用。”
 # 捷报
-二更天，北岸送来一封家书。二儿子亲笔所写，称江上风急，叔父不忍见侄儿受苦，已遣船来迎。末尾还有极小的一行字，你若仍想学骑马，叔父教你。
-虞衡看了竟有些喜欢。老二从前写封信，五个字里倒有三个字须得他猜，如今这行小楷结体匀停，得费多少功夫。阿岐六岁那年也是老二领上马的，孩子吓得尿了一鞍，叔叔还说好，有这泡尿浇着，来年能长一匹小马。
+二更天，北岸送来一封家书。二儿子亲笔所写，称江上风急，叔父不忍见侄儿受苦，已遣船来迎。末尾还有极小的一行字：“你若仍想学骑马，叔父教你。”
+虞衡看了竟有些喜欢。老二从前写封信，五个字里倒有三个字须得他猜，如今这行小楷结体匀停，得费多少功夫。阿岐六岁那年也是老二领上马的，孩子吓得尿了一鞍，他叔叔还说：“好，有这泡尿浇着，来年能长一匹小马。”
 随家书送来的另有一张军报。三处渡头已经尽归北岸，守渡的江将军降了。绢图上三枚鲜红的印记，从西往东，一枚比一枚扎眼。
-小许问，要不要把刚抬出去的门板再抬回来。
+小许问：“要不要把刚抬出去的门板再抬回来？”
 虞衡叫他去请报捷的人进来吃饭。来人一掀帘子，众人都往后退了一步。是江将军本人，靴子里养着两尾活虾。
-「臣来请罪。臣把三处渡头都丢了。」
-虞衡问，怎么丢的？
-「西渡是申初丢的。中渡臣赶到时，守渡人说申初就丢了。东渡离中渡四十里，臣骑死了一匹马，赶到东渡，守渡人也说是申初丢的。」
-虞衡把鸡骨头往砚台上一搁。「那你降了几回？」
+江将军道：“臣来请罪。臣把三处渡头都丢了。”
+虞衡问：“怎么丢的？”
+江将军答道：“西渡是申初丢的。中渡臣赶到时，守渡人说申初就丢了。东渡离中渡四十里，臣骑死了一匹马，赶到东渡，守渡人也说是申初丢的。”
+虞衡把鸡骨头往砚台上一搁。“那你降了几回？”
 江将军面皮紫涨，眼看便要哭出来。
 # 好大一笔赏钱
 三处渡头各有一座报潮的钟楼。太祖年轻时嫌沿江各县报功慢，定了个法度，谁家先把敌将的降旗送到楼下，谁家领头功。怕有人争，各楼都得在打钟时记下时辰。
 老二在上游买了三匹白绢，写了三面江字旗。三座钟楼的书吏各记下一份头功，写下江将军亲至。北岸兵卒趁着锣鼓响，各自占了空出来的渡口。
-虞衡骂道，哪个浑人定的规矩？
+虞衡骂道：“哪个浑人定的规矩？”
 小许低头。初九年纪小，不懂得低头，拿手朝供桌上那幅画像指了指。
-「好。」虞衡说，「这笔钱花得好。」
-「这江上有九座报潮楼，若是各送去一个天子，王叔赏得过来么？」
+“好。”虞衡说，“这笔钱花得好。”
+他又问：“这江上有九座报潮楼，若是各送去一个天子，王叔赏得过来么？”
 他将自己的降表裁成九截。每截盖上一个印，着人系在九条大船的桅杆上。再取下供桌上的画像，包了放在驴背上。驴有了差事，倒肯走了。
 三更天，九处烽火齐明。北岸同时接到了九封捷报，都说已经接着了小皇帝。二大王大喜，吩咐把人领上来。
 第一船下来的是冯家的铁匠。第二船下来的是铁匠的丈母娘。等到第三船靠岸，老太太早已大大方方坐在了王府给皇帝预备的那张椅子上。她膝头抱着那个讨鸡腿的娃娃。
-她问二大王，你们这里，学骑马收不收钱？
+老太太问二大王：“你们这里，学骑马收不收钱？”
 # 副刊信箱
-读者问，海员宫那口旧钟是不是剧团的？顾葵答，钟归礼堂，锤子归我。我们排《潮汐线》时想拿它给船长报时，一敲，街对面轮渡售票处就有人跑来上班。后来只好收起锤子，让船长自己喊。
+读者问：“海员宫那口旧钟是不是剧团的？”
+顾葵答：“钟归礼堂，锤子归我。我们排《潮汐线》时想拿它给船长报时，一敲，街对面轮渡售票处就有人跑来上班。后来只好收起锤子，让船长自己喊。”
 `)
 
-reading('silenceAtTable',2,0,'会议实录','海汐速递 · 西站站务公开栏','2028.09.30','午间评审会节录　列席记录 夏宁','掌声留到最后','潮声特刊 年度员工 全勤奖 评选办法 食堂合影 西站 颁奖 公司历史 评奖 会议 事项 邵站长 夏宁 人事部',`
-主持人　今天时间紧，请把掌声留到最后。门口那几位往前坐，前两排也可以坐。别靠那把椅子，腿松了。麻烦食堂把后面的蒸箱关一下。
-食堂　关了晚上没馒头。
-主持人　那就别关。
+reading('silenceAtTable',2,0,'会议实录','海汐速递 · 西站站务公开栏','2028.09.30','夏宁 · 会议记录人｜午间评审会节录','掌声留到最后','午间评审会节录　列席记录 夏宁 潮声特刊 年度员工 全勤奖 评选办法 食堂合影 西站 颁奖 公司历史 评奖 会议 事项 邵站长 夏宁 人事部',`
+主持人　“今天时间紧，请把掌声留到最后。门口那几位往前坐，前两排也可以坐。别靠那把椅子，腿松了。麻烦食堂把后面的蒸箱关一下。”
+食堂　“关了晚上没馒头。”
+主持人　“那就别关。”
 # 议题一　今年还发不发搪瓷杯
-采购今年订了玻璃杯。成本比往年低，隔着玻璃能看见茶叶泡开，深受办公室同事欢迎。港线代表问，把玻璃杯往车上一搁，遇到个坑，杯子和牙撞起来，坏了哪一个公司管赔？
-邵站长说，两种都订。写稿子的同志请把这段也记上，别弄得我们一年开一回会，净干些给人发奖的事。
+采购今年订了玻璃杯。成本比往年低，隔着玻璃能看见茶叶泡开，深受办公室同事欢迎。港线代表问：“把玻璃杯往车上一搁，遇到个坑，杯子和牙撞起来，坏了哪一个公司管赔？”
+邵站长说：“两种都订。写稿子的同志请把这段也记上，别弄得我们一年开一回会，净干些给人发奖的事。”
 在场的人拍了一次手。
 # 议题二　年度员工
-人事部念到第三个名字的时候，站长把眼镜摘了下来。我们这些认识他的人都知道，他上台讲话以前一定要擦眼镜。果然，他没擦，倒把眼镜往衣兜里一搁，站了起来。
-「陈平这名字，」他说，「去年我就问过。」
-人事部回答，去年答复过，在会上。今年的评选办法贴在食堂南门，统计截止那天，凡是排了班的日子，他底下都有送达的件。哪天有漏，请站长给她个日子，她可以立刻回楼上查。
-站长站了一会儿，说，你给我一个他来的日子吧。
+人事部念到第三个名字的时候，站长把眼镜摘了下来。我们这些认识他的人都知道，他上台讲话以前一定要擦眼镜。这回他却没擦，把眼镜往衣兜里一搁，站了起来。
+“陈平这名字，”邵站长说，“去年我就问过。”
+人事部的同事回答：“去年就在会上答复过您了。今年的评选办法贴在食堂南门。到统计截止那天，凡是排了班的日子，他名下都有送达的件。您觉得哪天有漏，给我个日子，我这就上楼查。”
+站长站了一会儿，说：“你给我一个他来的日子吧。”
 我打字打到这里，听见蒸箱停了。食堂师傅后来告诉我，时间到了，它自己停的。
-财务说他能提供每个月的件数。保安说通行证是跟车的，换班时把钥匙交了，后一班接着走。工会说家里还有人在临港，年货年年有人拿，至于是谁拿的，第一年发的是整箱苹果，后来改成购物券了。
-主持人问，今天能不能把这一项暂缓。
-后排有人说，行啊。请问缓到哪一天？
-# 以下一段按发言人要求保留原话
-「我前年有一天去拔牙，托师傅把我那条街的件送了。月底他把钱拿给我，我没好意思要，他放我杯子底下。我那天全勤照拿。你们要是查，连我也查上。可你们问我师傅哪天替我送的，我记得。我连那天拔的牙都能指给你看。三年，你们这么多人，倒是指一天给我们看看。」
+财务　每个月的件数我这儿都有。
+保安　通行证是跟车的。换班时把钥匙交了，后一班接着走。
+工会　他家里还有人在临港，年货年年有人拿。至于是谁拿的……第一年发的是整箱苹果，后来改成购物券了。
+主持人　“今天能不能把这一项暂缓？”
+后排有人问：“行啊。请问缓到哪一天？”
+# 一位送件员的发言，照录原话
+“我前年有一天去拔牙，托师傅把我那条街的件送了。月底他把钱拿给我，我没好意思要，他放我杯子底下。我那天全勤照拿。你们要是查，连我也查上。可你们问我师傅哪天替我送的，我记得。我连那天拔的牙都能指给你看。三年，你们这么多人，倒是指一天给我们看看。”
 〔未报名。发言人会后到记录席核过这一段，说写“拔牙那个”就行。〕
 # 会议决定
 西站按现行办法报送候选名单。人事部另行核对到岗情况。个人照片由各班组补交，未有本人照片的，用食堂合影占位，送印前须确认姓名与站位。
 会议结束。主持人依照开头的约定，请大家鼓掌。正赶上开饭，一百多个人一齐从桌子底下拿出饭盒。我听了三遍录音，没法把鼓掌的声音从中间分出来。
-午后增记　林舟跑来问我，能不能把照片上他左边那截白袖口裁了。扣子掉在记录席下面了，拍的时候只好一只手攥着。我陪他找了一圈，蒸笼底下、桌脚底下，全是饭粒。照片摆在我膝盖上，他指给我看。「我夹在何叔跟站长中间，你把我这边裁了，他俩怎么办？」
+午后增记　林舟跑来问我：“能不能把照片上我左边那截白袖口裁了？扣子掉在记录席下面了，拍的时候只好一只手攥着。”
+我陪他找了一圈，蒸笼底下、桌脚底下，全是饭粒。照片摆在我膝盖上，林舟又犯了难。“我夹在何叔跟站长中间，你把我这边裁了，他俩怎么办？”
 他回去送件以后，我把会议本一合，一颗白扣子从装订缝里跳了出来。
-玻璃杯已到。港线代表领走两只。问他为什么，他说我爹今年眼睛不好，想看一回茶叶开花。
+玻璃杯已到。港线代表领走两只。我问他为什么，他说：“我爹今年眼睛不好，想看一回茶叶开花。”
 `)
 
-reading('lastFerry',2,1,'回忆录','白堤船厂职工文集','2026.12.23','何有福　《下了船还得过日子》节选','我给自己开过一张介绍信','潮声特刊 何有福 船厂 旧船票 义修 红柄起子 白堤 修门 蒲记 送米 失业 公司历史 自传 书籍',`
+reading('lastFerry',2,1,'回忆录','白堤船厂职工文集','2026.12.23','何有福 · 原船厂木工｜《下了船还得过日子》节选','我给自己开过一张介绍信','何有福　《下了船还得过日子》节选 潮声特刊 何有福 船厂 旧船票 义修 红柄起子 白堤 修门 蒲记 送米 失业 公司历史 自传 书籍',`
 我离开船厂那年，厂里最后留了一位管公章的女同志。大家都走了，她走不得。她一走，厂里人到新单位去报到，就没有人肯证明他们在旧单位干过什么。
-她找我打过两次铁皮柜的钥匙。第一次她怕丢，第二次她真丢了。那一回我到楼上去给她送，满屋档案柜都叫人抬走了，地上一块白一块黄，像是刚退了水。她趴在窗台上给自己写介绍信。兹介绍我厂职工某某同志，前往你处联系安置事宜，请接洽为盼。
-我问她，介绍你到哪里去？
-她说先空着。你要不要也来一张？
-我活了这么大，头一回见人介绍自己，觉得挺丢面子。我说我在这条江两岸还用得着人介绍？小到拖轮的窗户，大到客轮那两扇推拉门，谁上了船不摸一把我何有福的手艺。
+她找我打过两次铁皮柜的钥匙。第一次她怕丢，第二次她真丢了。那一回我到楼上去给她送，满屋档案柜都叫人抬走了，地上一块白一块黄，像是刚退了水。她趴在窗台上给自己写介绍信。“兹介绍我厂职工某某同志，前往你处联系安置事宜，请接洽为盼。”
+我问她：“介绍你到哪里去？”
+她说：“先空着。你要不要也来一张？”
+我活了这么大，头一回见人介绍自己，觉得挺丢面子。我说：“我在这条江两岸还用得着人介绍？小到拖轮的窗户，大到客轮那两扇推拉门，谁上了船不摸一把我何有福的手艺。”
 # 过江去
-后来我揣着一把红柄起子，在码头上来回坐了半天船。看见哪里松了，顺手给人家紧一紧。头一趟人家给我倒杯水，第二趟请我吃个包子，第三趟那个卖票的小姑娘把我请到驾驶室后头，问何师傅，您家里是不是出了什么事？
-我说没出事。我想问问你们还缺不缺个木工。
-她指着窗外。码头上正围一块新牌子，开通大桥的日期已经填好了，轮渡一天只剩早晚两班。她说我还想问问您那边招不招人呢。
+后来我揣着一把红柄起子，在码头上来回坐了半天船。看见哪里松了，顺手给人家紧一紧。头一趟人家给我倒杯水，第二趟请我吃个包子，第三趟那个卖票的小姑娘把我请到驾驶室后头，问我：“何师傅，您家里是不是出了什么事？”
+我说：“没出事。我想问问你们还缺不缺个木工。”
+她指着窗外。码头上正围一块新牌子，开通大桥的日期已经填好了，轮渡一天只剩早晚两班。她说：“我还想问问您那边招不招人呢。”
 我把那几张旧船票揣回去。纸好，隔着衣裳泡在洗衣盆里，洗完了晾干，还能看出上头有只白鹭。
-我回家把自己的介绍信写好了。收信人一栏，写「凡有门窗桌椅之家」。底下留我家电话。那位女同志手里的章早交上去了，我就摁了个左手大拇指，挺红，跟盖章差不多。拿到蒲记修理铺，蒲师傅说你这个好，我贴门口。贴了三天，来两个人，一个问房子多少钱卖，一个问老人家是不是走失了。
+我回家把自己的介绍信写好了。收信人一栏，写「凡有门窗桌椅之家」。底下留我家电话。那位女同志手里的章早交上去了，我就摁了个左手大拇指，挺红，跟盖章差不多。拿到蒲记修理铺，蒲师傅说：“你这个好，我贴门口。”贴了三天，来两个人，一个问房子多少钱卖，一个问老人家是不是走失了。
 # 一趟送米的活
 上个月白堤那户人家给我打电话，叫我把给她修好的门修回去。我老婆听着了，坐在床沿上笑，笑到要我给她拍背。
 我也想笑。等到了人家门口，隔着纱窗，看见有个老头把饭碗端到鞋柜上吃，筷子搁在一双小姑娘穿的红皮鞋上。我就没笑了。
-我问他，你闺女穿这么点大的鞋？
-他说，别的都收起来了。她要看见我把饭搁鞋柜上，就得把鞋柜给我扔了。留这双在，她舍不得。
-我给他找出旧门铃，按一下，不响。去蒲记拿了点东西，跟小徒弟回来，弄响了。老人嫌太脆。我在铃碗底下垫了半张船票，一按，声儿发闷，活像有人在楼梯口咳嗽。老人说这个好，就这个。拿走的两张我已经垫在合页下头，剩下的两片叠起来有只鹭鸶的脚，我搁他家窗台上了。
-那天起子也落在那儿。第二天我去取，鞋柜还在，上头多了张玻璃板，底下压着我的介绍信。陈淑兰说，蒲记那张揭下来了，咱们胡同里就数我家门口人多。
-屋里还有位老太太，见我撩开门帘，大声喊，老何，介绍你个活！淑兰叫我过来吃馄饨，我说你这窗缝该补补了，台风一来就唱戏。
+我问他：“你闺女穿这么点大的鞋？”
+老人说：“别的都收起来了。她要看见我把饭搁鞋柜上，就得把鞋柜给我扔了。留这双在，她舍不得。”
+我给他找出旧门铃，按一下，不响。去蒲记拿了点东西，跟小徒弟回来，弄响了。老人嫌太脆。我在铃碗底下垫了半张船票，一按，声儿发闷，活像有人在楼梯口咳嗽。老人说：“这个好，就这个。”拿走的两张我已经垫在合页下头，剩下的两片叠起来有只鹭鸶的脚，我搁他家窗台上了。
+那天起子也落在那儿。第二天我去取，鞋柜还在，上头多了张玻璃板，底下压着我的介绍信。陈淑兰说：“蒲记那张揭下来了，咱们胡同里就数我家门口人多。”
+屋里还有位老太太，见我撩开门帘，大声喊：“老何，介绍你个活！淑兰叫我过来吃馄饨，我说你这窗缝该补补了，台风一来就唱戏。”
 诸位，我在江边吃了三十几年饭。想不到给我介绍下一份差事的，是我们厂总务科最后一位管公章的女同志。
 `)
 
-reading('replyAll',2,2,'内部通信','海汐速递 · 西站值班邮箱','2028.10.18','经各发件人同意收入员工通讯　夏宁整理','回复所有人','潮声特刊 回复所有人 方远 夏宁 派送账号 值班长回信 白堤回访 屏幕朝外 代送 个人账号 手持机 林舟 投诉 站务 公司历史 邮件',`
+reading('replyAll',2,2,'内部通信','海汐速递 · 西站值班邮箱','2028.10.18','西站多人往来邮件｜夏宁经发件人同意整理','回复所有人','经各发件人同意收入员工通讯　夏宁整理 潮声特刊 回复所有人 方远 夏宁 派送账号 值班长回信 白堤回访 屏幕朝外 代送 个人账号 手持机 林舟 投诉 站务 公司历史 邮件',`
 # 夏宁　发给方远
-我在排下个月的公司报。昨天白堤那位杜先生来电话，问我，感谢信里的人写错了，能不能把原信还他。我说没问题。轮到我自己这张纸，就不知道该还给谁了。
+我在排下个月的公司报。昨天白堤那位杜先生来电话，问我：“感谢信里的人写错了，能不能把原信还我？”我说：“没问题。”轮到我自己这张纸，就不知道该还给谁了。
 版样已经发给你。再下去一行有个小方框，等你们把事实核清楚，我就把更正放在那儿。印刷厂说最多放四十六个字，连标点。
 下边这句行不行？
 「本报上期介绍的三件好事，分别由何有福、林舟、许春梅完成。特此说明。」
@@ -1966,18 +2052,18 @@ reading('replyAll',2,2,'内部通信','海汐速递 · 西站值班邮箱','2028
 原来写的陈平。你别笑，我把更正写到第五遍，原来写错的那个名字让我改没了。
 # 方远　转发给值班长
 还有一点，你们给的派送账号核对记录能不能借给编辑部看？纸上有收件人地址的地方我会遮住。夏宁想弄明白，为什么三次写的都是同一个人。她说以前送站报，手推车是谁推的，谁就在门口签字，有时值班室替人签一次，算一回人情。你们这边似乎还隔着一层。
-# 值班长　回复所有人
+# 值班长刘师傅　回复所有人
 我把白堤回访那三段也放进去了。小方，你把早上那封值班长回信往下翻，底下有个附件，你漏转了。
 药房和米袋那两段都齐。粥铺那段，邻铺老板特地又打过来一回，我把她的话抄在这儿。
-「我怕剪到她手，叫她先把机器给我。她说等一下，把屏转过来让我瞧。我认得那四个字，确认送达。她自己按了，才肯松手。后来我给她剪的是蓝线，手上的那根，腕带没剪坏。这个你们也替我写上，免得站里扣她的钱。」
-我把机器那笔也查了。机器是两台。拿哪台干活就得先登录，原先登录的谁，交到收件人手上那一步还得看是谁按的。各位把两张纸摊在一起，自己念念，别又发明一种说法，讲我们站里专门养着一个人，坐办公室里替全街的人按键。
-至于问我，怎么从前一直没人说。我说过。往年发下来叫我核的是件数。我报少一件，第二天一早就有人坐我桌上。你们有谁见过人来跟我说，老刘，你把我干的好事多写了一件？
+「我怕剪到她手，叫她先把机器给我。她说‘等一下’，把屏转过来让我瞧。我认得那四个字，‘确认送达’。她自己按了，才肯松手。后来我给她剪的是蓝线，手上的那根，腕带没剪坏。这个你们也替我写上，免得站里扣她的钱。」
+再说说我查的那两台手持机。用哪台都得先登录。登录记录能告诉我用的是谁的账号。货交到收件人手上的时候，按下去的那只手是谁的，还得另查。各位把两张纸摊在一起，自己念念，别又发明一种说法，讲我们站里专门养着一个人，坐办公室里替全街的人按键。
+你们问我从前怎么一直没人说。我说过。往年发下来叫我核的是件数。我报少一件，第二天一早就有人坐我桌上。你们有谁见过人来跟我说“老刘，你把我干的好事多写了一件”？
 # 林舟　回复所有人
 刘师傅，我来过。
-去年白堤药房给站里送锦旗，您叫我从箱子里翻一个没锈的钉子。我站在凳子上，问您能不能把它挂在夜校。我还说那两个字叫人看见怪不好意思。您说锦旗只要往墙上一挂，就只剩四个大字，底下送给谁的，站在地上谁看得清。
+去年白堤药房给站里送锦旗，您叫我从箱子里翻一个没锈的钉子。我站在凳子上，问您能不能把它挂在夜校。我还说那两个字叫人看见怪不好意思。您说：“锦旗只要往墙上一挂，就只剩四个大字，底下送给谁的，站在地上谁看得清？”
 我知道您那天挺忙的。第二天您还给我拿了两根钉子回去钉书架。
 我先前以为这封信只发给您一个人了。刚才从楼上下来，门口好几个人问我夜校还缺不缺钉子。
-# 值班长　回复所有人
+# 值班长刘师傅回复所有人
 林舟说得对。他来过。
 # 印前清样　校对退回
 「本报误将三次送件都记在陈平一人名下。送件人分别为何有福、林舟、许春梅。」
@@ -1985,55 +2071,58 @@ reading('replyAll',2,2,'内部通信','海汐速递 · 西站值班邮箱','2028
 夏宁手写　这一版先别付印。把原来那三个人的地址再遮一遍。灯底下看得见。
 `)
 
-reading('secondTrip',2,3,'特写','岸线周刊 · 一人一船','2027.01.07','周遥　旧港冬访','本船不搭客','潮声特刊 旧港船户 寻人 许春梅 第二趟油钱 饼干盒 派送费 饭票本 旧港 船费 陈平 船名 新闻 故事',`
+reading('secondTrip',2,3,'特写','岸线周刊 · 一人一船','2027.01.07','周遥 · 采访记者｜旧港冬访','本船不搭客','周遥　旧港冬访 潮声特刊 旧港船户 寻人 许春梅 第二趟油钱 饼干盒 派送费 饭票本 旧港 船费 陈平 船名 新闻 故事',`
 入冬以后，谭家那艘船总比别人的船晚半小时生火。谭嫂在家里熬一锅白粥，掺进前一天剩下的虾干，装满三个暖水瓶。两个带上船，一个搁在门口给刚下夜班的儿子。她丈夫要是先起来，把水烧开了，白粥就会少熬一刻钟。谭嫂嫌这样熬出来的粥米粒归米粒，水归水，跟他们刚结婚那几年过的日子差不多。
 去年十二月有个很冷的早晨，她起来时丈夫已经把粥熬好了，还多摆了副碗筷。门口坐着一个她见过几次的女人，拿着一卷透明胶，正在给一张照片裹边。
-「她问我，海水从哪边进。我说你封上这头，它就打另一头进。」
+谭嫂跟我学那天的对话。“许春梅问我，‘海水从哪边进？’我说，‘你封上这头，它就打另一头进。’”
 # 第一趟
 临港人管这片水面叫老港池。岸上看过去，一条挨着一条的船，船头有名字。到了水上，船尾冲着你，名字全看不见。头一回许春梅坐谭家的船出去，举了一上午照片。回到岸边有人问哪几条船上的人见过她，她一个名字也说不出。
-谭师傅不肯收钱。他出门原本就要去给儿子送一只落在家里的保温杯，拐个弯，多烧不了多少油。许春梅走后，儿子从里间掀帘子出来，说爸，我听着呢。谭师傅说你听着就听着，你明天赶紧给我找个夜班上去。
-第二次，女人带来了铅笔，问他肯不肯从港池这头起，一条也别落下。
-谭师傅问，找着又怎么样？
-这个问题常有人问。许春梅平常有个很快的答法，她说找到再讲。那天不知怎么，也许是热粥让她在门口多坐了十分钟，她说，我想叫他自己回去一趟，跟女儿讲一声，那天究竟忙什么去了。
+谭师傅不肯收钱。他跟许春梅说：“我原本就要去给儿子送保温杯，他落在家里了。拐个弯，多烧不了多少油。”
+许春梅走后，儿子从里间掀帘子出来。“爸，我听着呢。”
+谭师傅说：“你听着就听着。你明天赶紧给我找个夜班上去。”
+第二次，许春梅带来了铅笔，问他肯不肯从港池这头起，一条也别落下。
+谭师傅问：“找着又怎么样？”
+这个问题常有人问。许春梅平常答得很快：“找到再讲。”那天不知怎么，也许是热粥让她在门口多坐了十分钟，她说：“我想叫他自己回去一趟，跟女儿讲一声，那天究竟忙什么去了。”
 # 第二趟
-谭嫂也上了船。她读船名，许春梅在相片背后抄。碰见同名的，就多写一样东西，蓝篷布，红漆，晾了三条小孩子的棉裤。有艘船今年过了户，名字漆掉半截，一个大大的福字露在外头。谭嫂喊，福什么？
-船上有人答，福气用完了，剩半个福，别问了。
+谭嫂也上了船。她读船名，许春梅在相片背后抄。碰见同名的，就多写一样东西，蓝篷布，红漆，晾了三条小孩子的棉裤。有艘船今年过了户，名字漆掉半截，一个大大的福字露在外头。谭嫂喊：“福什么？”
+船上有人答：“福气用完了，剩半个福，别问了。”
 这是她们那天唯一一次同时笑出声。
-回来时风转了。许春梅想把照片再举一回，迎面那条船上的老人先举起了手。他捏着一张折成四折的纸。船贴得近了，谭嫂才看清，纸上印的也是陈平。老人从修船厂的告示栏上揭下来的，背面记着一个电话号码。他说替你们问了，大家都说到春江里去了，你们怎么还往水里找？
-许春梅问，谁说到春江里去了？
+回来时风转了。许春梅想把照片再举一回，迎面那条船上的老人先举起了手。他捏着一张折成四折的纸。船贴得近了，谭嫂才看清，纸上印的也是陈平。老人从修船厂的告示栏上揭下来的，背面记着一个电话号码。老人说：“替你们问了，大家都说到春江里去了，你们怎么还往水里找？”
+许春梅问：“谁说到春江里去了？”
 老人把纸翻给她看。她低下头，把那张纸上一角翘起来的透明胶按了回去。
 # 十二月十一日的收据
-西站食堂派来的人说，麻烦开张条，写明是第二趟油钱。谭师傅不同意。他说你们回去报账，第一趟又没条子，怎么说得清？
-来人往桌上倒出一堆零钱，硬币滚到地板缝里。他趴在地上抠了半天，说谭师傅，这钱得跟人家小孩吃饭的钱分开记。同一个饼干盒里拿出来的，回去少一分都得我说明白。
+西站食堂派来的人说：“麻烦开张条，写明是第二趟油钱。”
+谭师傅不同意。“你们回去报账，第一趟又没条子，怎么说得清？”
+来人往桌上倒出一堆零钱，硬币滚到地板缝里。他趴在地上抠了半天，说：“谭师傅，这钱得跟人家小孩吃饭的钱分开记。同一个饼干盒里拿出来的，回去少一分都得我说明白。”
 谭师傅照写了。谭嫂把灶头上最后一点热粥刮给他吃。
-走的时候我发现驾驶室窗外有块小木牌，字朝里，问他写的什么。他翻过来给我看。本船不搭客。
-岸上讲不清要去哪里的人太多，谭师傅说，挂着这个，省得我老婆天天跟人家解释。
-谭嫂在船尾洗碗。她说他哪回真不肯搭了，就晓得把牌子翻过去了。
+走的时候我发现驾驶室窗外有块小木牌，字朝里，就问谭师傅写了什么。他翻过来给我看。「本船不搭客」。
+“岸上讲不清要去哪里的人太多，”谭师傅说，“挂着这个，省得我老婆天天跟人家解释。”
+谭嫂在船尾洗碗。她说：“他哪回真不肯搭了，就晓得把牌子翻过去了。”
 `)
 
-reading('tideName',2,4,'连载小说','临港日报 · 潮声副刊','2024.05.19','顾葵　《借潮》下篇　｜　架空小说','借潮 · 太祖皇帝欠一文钱','潮声特刊 借潮 顾葵 连载 小说 故事 潮声副刊 冯家 渡口 顶班 海员宫 旧船票 何有福 书籍',`
+reading('tideName',2,4,'连载小说','临港日报 · 潮声副刊','2024.05.19','顾葵著｜《借潮》下篇 · 架空小说','借潮 · 太祖皇帝欠一文钱','顾葵　《借潮》下篇　｜　架空小说 潮声特刊 借潮 顾葵 连载 小说 故事 潮声副刊 冯家 渡口 顶班 海员宫 旧船票 何有福 书籍',`
 直到最后一条渡船撑离了南岸，虞衡方才明白，他那不肖子预备给侄儿住的宅子有多大。
 江边新起了绵延十里的芦棚，锅灶俱全，棚下设有产房、药铺，连牲口也有专人伺候。二大王年轻时学过三年营造。虞衡嫌他胸无大志，亲手将他画的几卷街市图塞进了炉膛。如今那卷图好端端地铺在江滩上，隔着水，也认得当中那座歪歪扭扭的戏楼。
 他心里生了一点做父亲的得意，又忙把这点得意藏好。儿子抢孙子的家业，当老子的岂能得意。
 初九牵着驴等他。驴背上那幅太祖御容淋了一夜的雨，半边胡子已经流到胸口去了。
-「咱们还有多少钱？」
-「奴婢有三文。陛下昨日里跟我借了一文，买了个烧饼，余下这两文，过江刚好够使。」
-虞衡说，朕原来还欠你一文钱。
+虞衡问初九：“咱们还有多少钱？”
+初九说：“奴婢有三文。陛下昨日里跟我借了一文，买了个烧饼，余下这两文，过江刚好够使。”
+虞衡说：“朕原来还欠你一文钱。”
 # 船上有几个人
 渡口还蹲着七个船夫。九条大船往返了几回，北岸已开饭，南岸这七个人却推着一张皱巴巴的纸，争一份渡钱。
 纸上只有一个名字，冯来保。照着账簿念，冯来保这个月白天摇橹，晚上点灯，逢五逢十还替衙门递一趟文书。一人挣了三份钱，结账的时候管钱的只肯给一份。那七个人一见虞衡衣裳好，料是个读书人，请他评一评理。
-「冯来保人呢？」
+虞衡问：“冯来保人呢？”
 七个人一齐指向岸上。岸上果然有个老头，端端正正坐在一扇绿门上。门往东一寸，他也跟着往东一寸。水已漫到脚脖子了。
-老头耳朵背。初九对着他耳朵喊了三遍，他才明白。说摇橹是我大儿媳妇，点灯是女婿，递文书的一向是我自己。我会走路，朝廷还没发话不许我走路。
-七个人又吵起来。老大说昨儿是他摇的橹，老二说去年腊月里大嫂生孩子，难道是抱着孩子去摇的橹？初九拿笔挨个记，写了满满一页。虞衡从头听到尾，越听越熟悉。
+老头耳朵背。初九对着他耳朵喊了三遍，他才明白。“摇橹的是我大儿媳妇，点灯是女婿，递文书的一向是我自己。我会走路，朝廷还没发话不许我走路。”
+七个人又吵起来。老大说：“昨儿是我摇的橹。”老二说：“去年腊月里大嫂生孩子，难道是抱着孩子去摇的橹？”初九拿笔挨个记，写了满满一页。虞衡从头听到尾，越听越熟悉。
 他起家的时候，城里只有一条官渡。冯来保拿自家的船给他运粮，一共忙了四十九天。庆功那天，他许了冯家一份世袭的差使。老人家活一天，就吃一天官粮，谁敢说个不字？
 他还亲自给冯来保敬过一碗酒。
-「你们怎么不早说是我……是太祖爷许的！」
-老头听清了这句，冷笑道，太祖爷那年许我的是，往后你们家就有一个人可以不必去撑船了。
+虞衡脱口而出：“你们怎么不早说是我……是太祖爷许的！”
+老头听清了这句，冷笑道：“太祖爷那年许我的是，‘往后你们家就有一个人可以不必去撑船了。’”
 # 日出
-二大王亲自来接人的时候，看见侄儿光着脚坐在泥里，拿一根鸡骨头在地上打算盘。叔侄两个好些年没见，第一句话竟是，你身上有钱没有。
-二大王掏出荷包。虞衡拣一文钱，放进初九手里。又将冯家那张纸递过去，说这七个人的工钱，还有老人家的那一份，劳烦叔父都给结清。
-二大王说，行。玉玺给我。
+二大王亲自来接人的时候，看见侄儿光着脚坐在泥里，拿一根鸡骨头在地上打算盘。叔侄两个好些年没见，侄儿开口第一句竟是：“你身上有钱没有？”
+二大王掏出荷包。虞衡拣一文钱，放进初九手里。又将冯家那张纸递过去，说：“这七个人的工钱，还有老人家的那一份，劳烦叔父都给结清。”
+二大王说：“行。玉玺给我。”
 小许当场就哭了。初九急着去掏荷包，想把那一文钱还回来。
 虞衡伸手入怀，摸到孙子胸前一张折得极小的纸条。上头只有歪歪扭扭几行字。是阿岐给自己壮胆写的，怕临到跟前忘词。
 一，城中人悉数过江。二，旧欠工食发清。三，请叔父立字。四，若还有工夫，问问那匹小马长大没有。
@@ -2042,7 +2131,7 @@ reading('tideName',2,4,'连载小说','临港日报 · 潮声副刊','2024.05.19
 他往后一靠，头一次心甘情愿地闭上了眼睛。
 阿岐睁开眼，看见叔父一张大脸离自己不过三寸，手已伸到跟前，掌心朝上。身后江水滔滔，一城的百姓在对岸吃早饭。
 他怕得很。比昨日还怕。
-「叔父，」他说，「劳烦立个字据。」
+“叔父，”阿岐说，“劳烦立个字据。”
 # 收笔
 顾葵附记　故事讲完，海员宫的小朋友投票，最想知道的事是那匹小马怎么样了。来帮道具组修门的何有福贡献两张旧船票，折了一匹马，塞进初九的荷包里。下个月要用这只荷包演别的戏，拆线的时候，请留神找一找。
 `)
@@ -2113,7 +2202,7 @@ returned(4,'floodNote',T,'10.17 / 夜','旧港积水 · 转送车通行补记','
 `南路下穿段积水，临时停止通行。北堤外环和西侧高架开放，分设北边、西边两处联络点。车队以当晚交班为准。
 本页仅载昨晚路况。港线运货班车经南堤闸道，另行调度。`)
 returned(4,'familyLine','家属转交','10.18 / 留号','姨妈留给联络员的话','家属留号 回电 联系方式 接应点 失联 寻人 许春梅 手机',
-`她今天要是能讲话，麻烦问问她记不记得我家的电话。您别把我的号码先念给她，等她说了再跟纸上的对一对。她要是愿意，再请她给我们回个电话。
+`我是小满的姨妈，找许春梅。她今天要是能讲话，麻烦问问她记不记得我家的电话。您别把我的号码先念给她，等她说了再跟纸上的对一对。她要是愿意，再请她给我们回个电话。
 孩子跟我在一起，别直接联系学校。名字我写在折进去的那一面。`)
 returned(5,'answered','家属转交','10.18 / 通话后','家属回电 · 电动车别拖走','回电 平安 北边 接通 姨妈 许春梅 确认身份 摔伤 手机 排水沟 电动车 母女 两把梳子',
 `姨妈｜北边的联络员回了电话。她自己把我家号码说全了，跟我留下的一样。她同意接通。我们后来也见到她了。
@@ -2136,7 +2225,7 @@ returned(6,'lining','家属转交','无日期','缝纫盒内衬 · 老刘的纸�
 `最后那几单是我们送的。
 我们以为，他已经去接孩子了。
 
-方远记　纸折得小，别在旧盒子的内衬下。许春梅说是找到车的那天老刘给她的。她点过头，小满才把两根别针解开。小满说，纸条的折痕别弄平。`)
+方远记　纸折得小，别在旧盒子的内衬下。许春梅说是找到车的那天老刘给她的。她点过头，小满才把两根别针解开。小满说：“纸条的折痕别弄平。”`)
 returned(6,'liuReply','西站回访','10.18 / 家属在场','老刘回话 · 谁经手了六件','老刘 刘庆和 交接单 蓝联 谁亲耳听到 纸条 交班纸 经手 陈平 接孩子',
 `刘庆和｜那两句我认。蓝联接手栏也是我写的。你问我六件经没经手，我把货分出去，那就叫经手。你要问最后一件是谁递给收件人的，我得回去问。
 方远｜那食堂里那张交班纸呢？
@@ -2147,105 +2236,134 @@ returned(6,'amendment','西站回访','10.18 / 校对','交给家属前 · 两�
 另一处圈住了「他收到了第二条消息」。原来的撤回申请只记到客服这一头。小满用指甲把这句下面的纸刮起了毛。`)
 
 // 书报与经同意转交的长篇口述。正文可搜、可摘录，不能入证据室。
-reading('paperBack',3,0,'口述史','临港图书室','2027.04','修书人 吴素华｜访谈整理 陈青','纸背朝哪边','水损 反字 反过来的字 盐灯房 蓝联 湿纸 装订 顺序',
-`问　您刚才在院子里把书放倒了。
-吴素华　我怕你们把它当扇子扇。孩子进来参观，一人抓一把书脊，哗啦啦，跟试一把新钞票一样。那本已经断了线，扇完就得买一地的菜夹子。
-我头一次买那么多夹子，是给盐灯房干活。柜门开到一半，底下挤出一条黑线。我趴到地上闻，酱油味。看门的大爷说你别说了，我饭还没吃。这一排，开头按车夹好，卸货联、交接联都有。搬去走廊上，拿三轮车的内胎拴了八道绳。天黑前只干了一半。下夜班的来帮忙，干透一张拿走一张。第二天一订，封面是自己的，肚子里装了几家人的饭。
-问　后来能分回来吗？
-吴素华　都分回来？我又没在西站发过货。我只能认两张纸哪面挨过哪面。你看我借来的这两页。前一页的背面吃了后一页正面的墨，揭开来，背上那行是反的。把它提起来对着窗，就能从正面读通。再看看字断在什么地方。有一页纸横着折过，墨在折尖上洇开，两头反而断了。两道白口正好碰上，才敢说它俩挨过。
-光看钉眼不好说。有人爱把蓝联翻个面晾，边角都翘起来，再订一回，旧眼新眼斜着打架。我遇见过一个做衣裳的，拿指头蹭一蹭，跟我说，这颗钉从里头往外扎，纸翻个身才对。她连字都没看。
-问　那您还留那三轮车内胎干吗？
-吴素华　后来有个小伙子来认领那本车册。他说有一张收条，给他一起夹回去了没有。我问他上面写什么，他说不知道，只记得拿小刀划线，把桌面划破一点。他把指甲贴在桌上划给我听。我就想，再有下次，哪怕绳子搭到江对岸，也得让纸挨着原来的伴儿干。`)
-reading('twoNails',3,0,'公司史','海汐速递 · 站报合订本','2024.12','林舟','借我两颗钉子','林舟 老刘 刘庆和 接手人 灰色手推车 西站 职工小报',
+reading('paperBack',3,0,'口述史','临港图书室','2027.04','吴素华 · 修书人｜陈青采访整理','纸背朝哪边','修书人 吴素华｜访谈整理 陈青 水损 反字 反过来的字 盐灯房 蓝联 湿纸 装订 顺序',
+`陈青　“您刚才在院子里把书放倒了。”
+吴素华　“我怕你们把它当扇子扇。孩子进来参观，一人抓一把书脊，哗啦啦，跟试一把新钞票一样。那本已经断了线，扇完就得买一地的菜夹子。”
+吴素华　“我头一次买那么多夹子，是给盐灯房干活。柜门开到一半，底下挤出一条黑线。我趴到地上闻，酱油味。看门的大爷说：‘你别说了，我饭还没吃。’这一排，开头按车夹好，卸货联、交接联都有。搬去走廊上，拿三轮车的内胎拴了八道绳。天黑前只干了一半。下夜班的来帮忙，干透一张拿走一张。第二天一订，封面是自己的，肚子里装了几家人的饭。”
+陈青　“后来能分回来吗？”
+吴素华　“都分回来？我又没在西站发过货。我只能认两张纸哪面挨过哪面。你看我借来的这两页。前一页的背面吃了后一页正面的墨，揭开来，背上那行是反的。把它提起来对着窗，就能从正面读通。再看看字断在什么地方。有一页纸横着折过，墨在折尖上洇开，两头反而断了。两道白口正好碰上，才敢说它俩挨过。”
+吴素华　“光看钉眼不好说。有人爱把蓝联翻个面晾，边角都翘起来，再订一回，旧眼新眼斜着打架。我遇见过一个做衣裳的，拿指头蹭一蹭，跟我说：‘这颗钉从里头往外扎，纸翻个身才对。’她连字都没看。”
+陈青　“那您还留那三轮车内胎干吗？”
+吴素华　“后来有个小伙子来认领那本车册。他问：‘有一张收条，给我一起夹回去了没有？’我问他上面写了什么。他记不起字，只记得拿小刀划线，把桌面划破了一点。他把指甲贴在桌上划给我听。我就想，再有下次，哪怕绳子搭到江对岸，也得让纸挨着原来的伴儿干。”`)
+reading('twoNails',3,0,'公司史','海汐速递 · 站报合订本','2024.12','林舟 · 夜校木工班学员','借我两颗钉子','林舟 林舟 老刘 刘庆和 接手人 灰色手推车 西站 职工小报',
 `我头一回跟人到西站帮忙，师傅把我分到门口钉车牌。每辆手推车都写了名字，什么红梅，黑豹，周润发。到我跟前的是一辆灰色手推车，原先贴名字的地方有两颗钉子，钉帽磨得锃亮。上头搁着一只热水壶，一个秃了毛的刷子。
-有人从我身后说，借我两颗钉子。
-我说，您把牌子拿来我给您钉。他说我就要两颗，借，一会儿还你。他把钉子揣在制服上兜，拎着热水壶走了。十分钟以后他又来，还是这句话。那天我发出去一小把钉子，收工的时候剩两颗，自己的车牌没钉成。
-我到值班室想问这笔账写在哪儿。交班的姐姐手一指，写接手人的名字。满墙人名我都不认得，我说，就那位借东西的老刘。姐姐说你到门背后看，门背后有一张本月的表，值班长刘庆和，职务下头写着负责卸货和分送。旁边还贴着一张小小的病假单，是他替人从医院拿回来的，名字那一格用烟盒纸糊着。
+有人从我身后说：“借我两颗钉子。”
+我说：“您把牌子拿来，我给您钉。”
+“我就要两颗。借，一会儿还你。”
+他把钉子揣在制服上兜，拎着热水壶走了。十分钟以后他又来，还是这句话。那天我发出去一小把钉子，收工的时候剩两颗，自己的车牌没钉成。
+我到值班室想问这笔账写在哪儿。交班的姐姐手一指：“写接手人的名字。”
+满墙人名我都不认得。我说：“就那位借东西的老刘。”
+“你到门背后看。”
+门背后有一张本月的表。值班长刘庆和，职务下头写着负责卸货和分送。旁边还贴着一张小小的病假单，是他替人从医院拿回来的，名字那一格用烟盒纸糊着。
 我刚学会写那个庆字，他进来了。卷尺一弹，在门上量了个高度，把最后两颗也借走了。他要钉的是一长溜木条，木条上吊着一排杯子。那阵子西站扩建，水房拐过一道墙，有的人胳膊粗，手伸不进窄格子，天天碰掉别人的杯盖。老刘把每个人叫来，垂着胳膊往前一探，够得着的高度就是他的钉子。
-那天的钉子我记在工具本上，数了三回，总差一颗。姐姐后来提醒我，别忘了把挂工具本的那一颗也算进去。
-后来我在西站接过一回货，蓝色交接联刷刷往下撕，师傅忽然把我的笔握住，说上头原来跑这条线的名字印好了，你要替他接这一车，手得往下一格走。
-离开水房时我摸了摸木条。靠边还有两颗空钉子。他说借你的还没还，哪天调走，记得来取。`)
-reading('mouth',3,1,'回忆录','《西站洗衣房》节选','2027.11','王巧妹','袋口朝着谁','洗袋房 橘线 退回原处 空袋 西站退件袋 洗衣房',
-`识得我的人，三十年后还要把衬衫领翻出来给我看，说王师傅，你补的这点小方布，比衣裳还经穿。其实我一辈子没给站里补过一件衣裳。隔着一道竹帘子，补衣裳的是我姐姐。我俩相差一岁，从后头看，连弯腰的地方都差不多。
-我管的东西是袋子。有一阵，谁都能来洗。街道送值夜的棉花被，食堂提一篮子袖套，卖鱼的用一只干干净净的白布袋来装盐，拿回去抖了抖，说你这里头怎么有股油墨味。小伙子边晒边听收音机，一场球听下来，两头的绳子都叫他晒串了。
+那天的钉子我记在工具本上，数了三回，总差一颗。交班的姐姐后来提醒我：“别忘了把挂工具本的那一颗也算进去。”
+后来我在西站接过一回货，蓝色交接联刷刷往下撕，师傅忽然把我的笔握住，说：“原来跑这条线的人，名字已经印在上头了。你要替他接这一车，手得往下一格走。”
+离开水房时我摸了摸木条。靠边还有两颗空钉子。老刘说：“借你的还没还，哪天调走，记得来取。”`)
+reading('mouth',3,1,'回忆录','《西站洗衣房》节选','2027.11','王巧妹 · 洗袋房工人','袋口朝着谁','王巧妹 洗袋房 橘线 退回原处 空袋 西站退件袋 洗衣房',
+`识得我的人，三十年后还要把衬衫领翻出来给我看，说：“王师傅，你补的这点小方布，比衣裳还经穿。”其实我一辈子没给站里补过一件衣裳。隔着一道竹帘子，补衣裳的是我姐姐。我俩相差一岁，从后头看，连弯腰的地方都差不多。
+我管的东西是袋子。有一阵，谁都能来洗。街道送值夜的棉花被，食堂提一篮子袖套，卖鱼的用一只干干净净的白布袋来装盐，拿回去抖了抖，问：“你这里头怎么有股油墨味？”小伙子边晒边听收音机，一场球听下来，两头的绳子都叫他晒串了。
 我想个法子，搁一把小凳，谁的袋子往谁那边摆，袋口朝着谁，谁拿走。下雨天全堆到屋檐底下，这个法子就不灵了。后来捡姐姐箱子底下的色线，绕着袋口走几针，洗完了仍旧分得出来。红布头是菜场，蓝辫子往街道，缝橘线的回西站。我们自己那间库房，油漆刷了三道，门还是橘的。
-我姐姐有时也来帮我赶工。她缝的线一针挨一针，像把手绢绣了花。柜上验收的人一看，问我，你今天戴眼镜啦？
-有一年六月，双井里来了个年轻老师，捂着包书的油布，跟我说我得亲眼看着你们翻。这只退件袋里放过孩子的东西，缺了一张夹在家长联系簿里的合照。她下午把两本册子都抖了一遍。说那张上头有个小孩正好闭眼，家里不喜欢，换了别的，后来又想要。
+我姐姐有时也来帮我赶工。她缝的线一针挨一针，像把手绢绣了花。柜上验收的人一看，问我：“你今天戴眼镜啦？”
+有一年六月，双井里来了个年轻老师，捂着包书的油布，跟我说：“我得亲眼看着你们翻。”这只退件袋里放过孩子的东西，缺了一张夹在家长联系簿里的合照。她下午把两本册子都抖了一遍。她说那张上头有个小孩正好闭眼，家里不喜欢，换了别的，后来又想要。
 我翻给她看，四个角，两道边，最后把绳头上的死扣也拆了。一小片亮晶晶的东西粘在袋口上。她把那东西捏在手里，往太阳底下一照，说是鱼鳞。
-傍晚我把缝好橘线的那一只交回去，老师已经走了。她落下一把伞。我给伞柄也缠了一点线。我姐姐问，什么颜色。我说，一把伞，你说该叫哪头朝着人呢。`)
-reading('ticketBath',3,2,'地方志','旧港街巷志 · 增补本','2028.10','收票员 范吉祥 口述','一张澡票洗两回','浴室历史 澡堂 半圆窗 布仓 男部 旧港浴室 旧照片',
+傍晚我把缝好橘线的那一只交回去，老师已经走了。她落下一把伞。我给伞柄也缠了一点线。我姐姐问：“什么颜色？”
+我拿着伞犯了难。“一把伞，你说该叫哪头朝着人呢？”`)
+reading('ticketBath',3,2,'地方志','旧港街巷志 · 增补本','2028.10','范吉祥 · 旧港浴室收票员','一张澡票洗两回','收票员 范吉祥 口述 浴室历史 澡堂 半圆窗 布仓 男部 旧港浴室 旧照片',
 `一张澡票，下来两回热水，你问我划不划算？你先别掏钱。小孩第一次进澡堂，要坐在长凳上把两只脚都荡一荡。有的从左边进去，哭个没完，我把票还给他爹，叫他绕过墙到右边找妈。明天他又跟着爹来，票上缺的那一角就当是小孩自己咬掉的。
 我收了三十年票，最早坐门口，后头坐在一面镜子旁。镜子照见柜台上那只钟，师傅教我们，从镜子里看钟，先看十二点，再看六点，剩下的你自己猜。搬家的时候镜子太大，下不了楼，谁也没要。
 有人来买过四十张旧票，给小孩当算术本。你们手上这一张，翻过来还有道没做完的减法。那个歪歪扭扭的九，尾巴一直够到票根。
 # 画在澡票上的路
 这里原来有两座房子，中间通江。你背对着江上岸，大门右手进去是女部，左手拐过去先看见一只秤，再往里是男部。等人家换完衣服出来，秤一回，回来再秤一回，洗了几斤一清二楚。后来把秤收了，那里多出一排小孩子的矮凳子，凳脚底下包了布，拖起来没声。
-照片收上来，有人说，两座房子都一般大，你凭什么认出哪座是哪座？我说你站到后巷，脸朝江，有半圆窗的那边才是男部。那扇窗换过三回玻璃。最后一回抬玻璃的人进得来，玻璃进不来，只好先卸了框子，拿绳子从外边吊上去。旧框锯成几段，钉在后门石阶的墙上当扶手。到今年去看，扶手早朽没了，只剩眼儿。
-女部停水以后租给布行，布仓门底下每晚透一道细光。夜里收票的那些年，我妻子带女儿来接我，先站在那里等。她说看你们的灯一盏盏暗下去，像有人把澡票上的小格子一个个撕掉。
+照片收上来，有人问：“两座房子都一般大，你凭什么认出哪座是哪座？”
+我说：“你站到后巷，脸朝江，有半圆窗的那边才是男部。”那扇窗换过三回玻璃。最后一回抬玻璃的人进得来，玻璃进不来，只好先卸了框子，拿绳子从外边吊上去。旧框锯成几段，钉在后门石阶的墙上当扶手。到今年去看，扶手早朽没了，只剩眼儿。
+女部停水以后租给布行，布仓门底下每晚透一道细光。夜里收票的那些年，我妻子带女儿来接我，先站在那里等。我妻子说：“看你们的灯一盏盏暗下去，像有人把澡票上的小格子一个个撕掉。”
 附图说明　票背蓝笔画的三个圈，是我女儿等我下班时画的。她说是三块肥皂。`)
-reading('orangePeg',3,2,'读者来信','临港日报 · 家书','2028.09.21','胡月娥','橘子下面挂谁的毛巾','双井里幼儿班 毛巾钩 胡阿姨 借教室 接孩子 临时疏散点 更衣室',
-`编辑同志，报上那张双井里四栋的照片，是我给孩子们画的水果。您写「住户在墙上画画，帮助邻居辨认楼层」，我们哪有那份心思。那时候幼儿班刚开，买得起一根长条木，买不起二十张小照片。园长说你以前摆过水果摊，你来画。
-画完当天就有人哭。别人分到了两只樱桃，他只有一只橘子，算下来吃亏了。我在橘子底下补一块绿叶子，他说绿叶子我又不能吃。吃了三天午饭，终于肯把自己的毛巾挂上去。
+reading('orangePeg',3,2,'读者来信','临港日报 · 家书','2028.09.21','胡月娥 · 双井里幼儿班来信','橘子下面挂谁的毛巾','胡月娥 双井里幼儿班 毛巾钩 胡阿姨 借教室 接孩子 临时疏散点 更衣室',
+`编辑同志，报上那张双井里四栋的照片，是我给孩子们画的水果。您写「住户在墙上画画，帮助邻居辨认楼层」，我们哪有那份心思。那时候幼儿班刚开，买得起一根长条木，买不起二十张小照片。园长说：“你以前摆过水果摊，你来画。”
+画完当天就有人哭。别人分到了两只樱桃，他只有一只橘子，算下来吃亏了。我在橘子底下补一块绿叶子，他说：“绿叶子我又不能吃。”吃了三天午饭，终于肯把自己的毛巾挂上去。
 六月十四日，水从一楼厕所漫进来。街道说先带孩子去高处。楼道口一块白板，家长来接孩子，要有人守着。我去守的。走之前我把那根木条摘下来了。来一个接走一个，我就在他认得的水果底下划一道。有人一口气要带走四个，站在水里给另外三家打电话。到最后还剩一个橘子，绿叶子都泡卷了。
 # 补给你们的图
 幼儿班借了旧港浴室男部更衣间。出水池往外走，第一排铁皮柜前头铺两张芦席，孩子就在这里睡。那间锅炉房进出要下台阶，来借地方的人都不肯往那儿去。女部那年已经堆着几家布行的货。白天老师带小孩认水果，天黑以后换志愿者给转移来的人装热水。点名册和家长联系簿怕被当成废纸，拿一只厚袋装好交给了值夜的人。
-最后一个孩子的外婆从江边上来，提一只空网兜。我问菜呢？她说听说这里要转移，空着两只手好多抱一个。她在改址条底下站了好一会儿，突然问，橘子底下那道线是你画的吗？
-我说是啊。
+最后一个孩子的外婆从江边上来，提一只空网兜。我问：“菜呢？”
+外婆说：“听说这里要转移，空着两只手好多抱一个。”
+她在改址条底下站了好一会儿，突然问：“橘子底下那道线是你画的吗？”
+我说：“是啊。”
 她又走回去看了一遍。前头孩子的爸爸已经来接过一趟，她在家里见到人了。她又特意撑着伞绕了一大圈，只想看看，有没有人记得把她家那个划掉。
 请你们把原图寄回来。我还得照着原来的样子，给一个当了爸爸的人补两只樱桃。`)
-reading('wallCabinet',3,3,'口述史','家庭邮箱 · 经本人同意摘录','10.18','守灯人｜小满姨妈记录','墙上还有一只柜子','盐灯房 清退 柜子拆迁 守灯人 许春梅 第三次 翻拍 缝纫盒',
+reading('wallCabinet',3,3,'口述史','家庭邮箱 · 经本人同意摘录','10.18','守灯人 · 盐灯房看门人｜小满姨妈记录','墙上还有一只柜子','守灯人｜小满姨妈记录 盐灯房 清退 柜子拆迁 守灯人 许春梅 第三次 翻拍 缝纫盒',
 `你们捎来的那把螺丝刀，还给小秦。他说短的好使，我说长的好使，昨天拆柜子拿两把都试了，里头一颗螺丝都没有，全是木楔子。
-我在海风论坛里跟她说，星期天，你要来赶早。她就真赶了第一班。那时候封条没拆，干等着，她蹲在门口替我把袖子开了线的地方缝上。你看，两种颜色，她说这叫藏针，正面看不出来。我说你不是还得送货？她说白堤那头有人接，赶得回来。
-下午冯添坐廊下吃一只梨，铁门响，我出去，见她推一摞空筐进来。那身雨衣太大，打了结的两只袖子搁在车把上。她把手持机连着筐都交到小冯手里，说等车的事拜托了，接着喊我，别动那个抽屉。
+我在海风论坛里给许春梅留过言：“星期天，你要来赶早。”她就真赶了第一班。那时候封条没拆，干等着，她蹲在门口替我把袖子开了线的地方缝上。你看，两种颜色，她说这叫藏针，正面看不出来。
+我问：“你不是还得送货？”
+她说：“白堤那头有人接，赶得回来。”
+下午冯添坐廊下吃一只梨，铁门响，我出去，见她推一摞空筐进来。那身雨衣太大，打了结的两只袖子搁在车把上。她把手持机连着筐都交到小冯手里，说：“等车的事拜托了。”接着又冲我喊：“别动那个抽屉！”
 她把黄雨衣展开铺到地上。叫我整个抽出来搁到雨衣上头。柜底垫了块薄板，板一松，纸从缝里往外出。她伸手护住了边，像从缝纫机底下退一块特别薄的料子。我们两个跪着看那行蓝字，谁想站起来都得先扶一下对方。图书室的姑娘照着调纸登记补了时间，五点二十。她上回光看人名，今儿翻面，那个空袋在背后等她呢。
-她问旧港浴室男部还开不开。我说你得沿着江绕，正门进不去。她的铁盒扣不牢，放到我这儿，盖子叫风一掀刮到廊下去了。她往门外一站，回头嘱咐我，把别针朝里，别叫孩子摸着。
+她问：“旧港浴室男部还开不开？”
+我说：“你得沿着江绕，正门进不去。”
+她的铁盒扣不牢，放到我这儿，盖子叫风一掀刮到廊下去了。她往门外一站，回头嘱咐我：“把别针朝里，别叫孩子摸着。”
 走前还问过我姓什么。我守了这么多年，大家喊的都是守灯人。她问我是哪个字，要给我寄一副棉袖套。你们回去别跟她提。袖口下边她补的那一小块，我还舍不得盖起来。
-昨晚柜子拆了。今天端了盆水，往墙上一抹，原先叫柜子挡着的那块白得叫人眼疼。来接房的跟我说这墙也要拆。我说行，那你等我把四个角擦完。`)
-reading('waitTruck',3,3,'内部通信','西站 · 交接点回访','10.18','冯添致方远','替人等一班车','候车人 冯添 港线 手持机 盐灯房 空筐 盒盖 补传 交班',
-`方哥，你问我昨天几点吃上晚饭，这我能说准。整八点半，虾仁馄饨，汤全叫面皮子吸了。你问我许师傅几点来，我连分钟都想不起来。廊下的钟五点响过，我正拿小刀给梨削皮，她说，你还敢在这儿吃，上头掉木屑。好些人叫她许师傅，我一直叫她裁缝。头一回见面没穿工作服，拿一条裤子上门去改，那条裤子我到现在还在穿。
-那只空筐角上裂开一条口，我想搁最上头。她说搁底下，裂口冲里，省得人一伸手勾住。我照做了。手持机的腕带搭扣松，垂下来，两头磕着筐，一路哒哒响。你们发我的空筐交回那张照片上，筐还全摞在蓝棚的外墙边。她从六码头推过来的时候我已经在盐灯房了，路上谁动过，我真不知道。
-从她把机器交给我到班车来，我人没挪窝。傍晚拿马扎去堵门，有个盖子卡在筐沿上，我怕割手，就翻过去扣进裂筐里。她先前在屋里喊过一声，谁见我的铁皮盖了？那会儿我忙着往马扎上加垫子，没搭理。
-车来得晚。司机打进场单回来，我把机器放进他摊开的银灰色袋子，按住袋口，让他腾出手来把封条拉紧。底联上写的 296，我照着念了两遍，他说你怕我记性不好？我说我怕我自己记性不好。谁知道今天连我削的什么梨都有人问。
-我跟司机说，有人托我捎个话，回站先把机器插上电。他在单子上画了个插头，两根脚，一条弯弯曲曲的尾巴。我一看就乐了，说怎么跟你签自己的名字一个样。
+昨晚柜子拆了。今天端了盆水，往墙上一抹，原先叫柜子挡着的那块白得叫人眼疼。来接房的跟我说这墙也要拆。我说：“行，那你等我把四个角擦完。”`)
+reading('waitTruck',3,3,'内部通信','西站 · 交接点回访','10.18','冯添来信｜收信人 方远','替人等一班车','冯添致方远 候车人 冯添 港线 手持机 盐灯房 空筐 盒盖 补传 交班',
+`方哥，你问我昨天几点吃上晚饭，这我能说准。整八点半，虾仁馄饨，汤全叫面皮子吸了。你问我许师傅几点来，我连分钟都想不起来。廊下的钟五点响过，我正拿小刀给梨削皮，她说：“你还敢在这儿吃，上头掉木屑。”好些人叫她许师傅，我一直叫她裁缝。头一回见面没穿工作服，拿一条裤子上门去改，那条裤子我到现在还在穿。
+那只空筐角上裂开一条口，我想搁最上头。许师傅说：“搁底下，裂口冲里，省得人一伸手勾住。”我照做了。手持机的腕带搭扣松，垂下来，两头磕着筐，一路哒哒响。你们发我的空筐交回那张照片上，筐还全摞在蓝棚的外墙边。她从六码头推过来的时候我已经在盐灯房了，路上谁动过，我真不知道。
+从她把机器交给我到班车来，我人没挪窝。傍晚拿马扎去堵门，有个盖子卡在筐沿上，我怕割手，就翻过去扣进裂筐里。她先前在屋里喊过一声：“谁见我的铁皮盖了？”那会儿我忙着往马扎上加垫子，没搭理。
+车来得晚。司机打进场单回来，我把机器放进他摊开的银灰色袋子，按住袋口，让他腾出手来把封条拉紧。底联上写的 296，我照着念了两遍，司机问：“你怕我记性不好？”
+我说：“我怕我自己记性不好。”谁知道今天连我削的什么梨都有人问。
+我跟司机说：“有人托我捎个话，回站先把机器插上电。”他在单子上画了个插头，两根脚，一条弯弯曲曲的尾巴。我一看就乐了，说：“怎么跟你签自己的名字一个样？”
 你转给她家里人，车上那点响声是我把盖子搁进去的。她人早走了。别让姑娘再站到南栈去。一辆车上下来六只筐，等到末了一只，她得蹲下去看看最下头还有没有。昨儿我没想到这个。`)
-reading('shutterLight',3,4,'值班纪事','布行夜班簿 · 经同意节录','10.18','陶跃','把灯留到卷门落下','布仓 伙计 卷帘门 石阶 浴室后巷 光 陶跃 手机 排水沟',
-`老板娘说我每晚多费她三分钟电。老仓的开关在门里头，拉闸，锁门，跑过巷子，衣裳就湿了半边。我爱等卷帘门落到膝盖，再拿晾衣杆往回戳一下。那三分钟能把一天落在地下的东西捡起来。别针头，花边，粉笔，有一回捡到老板自个儿的一颗金牙。她说这我怎么不记得。我说您把去年的账本拿来，金牙底下还有一笔奖金没结。
+reading('shutterLight',3,4,'值班纪事','布行夜班簿 · 经同意节录','10.18','陶跃 · 布仓伙计','把灯留到卷门落下','陶跃 布仓 伙计 卷帘门 石阶 浴室后巷 光 陶跃 手机 排水沟',
+`老板娘说我每晚多费她三分钟电。老仓的开关在门里头，拉闸，锁门，跑过巷子，衣裳就湿了半边。我爱等卷帘门落到膝盖，再拿晾衣杆往回戳一下。那三分钟能把一天落在地下的东西捡起来。别针头，花边，粉笔，有一回捡到老板自个儿的一颗金牙。老板娘说：“这我怎么不记得？”
+我说：“您把去年的账本拿来，金牙底下还有一笔奖金没结。”
 昨晚把门卷到膝盖这儿，我看见门底下多了一道光。我们家的灯黄得跟陈茶似的，那一点白，照在对过半圆窗底下，直往天上晃了两下，不动了。下雨天常有人从巷子抄近路，举着手机照脚下，光会往前走。我把晾衣杆伸出去左右一扫，没人骂我。
-把门顶上去，就看见一只手搁在石阶第二级边上。我喊老板娘拿伞，她从楼梯上下来，说你还有心思借伞给人。我说快一点。她一眼看见了，鞋也没穿就跑过去。那位大姐有一边袖子卷得很高，露出一道浅印子。问她叫什么，她张了张嘴，雨点子砸在伞上，谁都没听清。
+把门顶上去，就看见一只手搁在石阶第二级边上。我喊老板娘拿伞，她从楼梯上下来，说：“你还有心思借伞给人？”
+我喊：“快一点！”
+她一眼看见了，鞋也没穿就跑过去。那位大姐有一边袖子卷得很高，露出一道浅印子。问她叫什么，她张了张嘴，雨点子砸在伞上，谁都没听清。
 手电的光又闪了一下，从石阶右边漏下去，落进排水沟里。我提了只旧茶罐去舀，舀出半罐泥，底下已经不亮了。老板娘蹲在她身边，我跑到巷口值守棚叫人。后来车头朝哪边，我给指错过一回，拿这段去问司机。
-跑回来时我才看见，老板娘一直拿脚跟抵着那扇卷帘门。后来她说，我怕你顾不上往回照路，和她摔在一个地方。
-这个月初我借了一台好相机拍后巷征集照。图书室从好多张里挑了一张没人的，说这张看得见江。老板娘说可惜啊，那天我在门后头，才熨好一件蓝褂子。她叫我下回再去洗照片，多洗一张，贴在开关边上。
-我问那三分钟怎么算。她说今天你先开着。`)
-reading('northDriver',3,4,'广播实录','旧港互助台 · 交班录音','10.17 / 夜','夜班调度 阿金','司机没说的下半句','北边 南路 车队 绕行 救助 接应点 旧港积水 北堤 司机 送医',
-`主持人　晚班还没下班的师傅，前头报路，后头再聊吃饭。积水图刚换过，谁还拿着下午那张，请把南路用手盖住。旧港浴室那趟车，刚才听见你说上西边，后头没了。
-司机　我说上西边的是修泵的。我窗户落不下来，隔着玻璃跟人家比画，叫他们上西边去。我走北堤。后巷布仓出来的这一位，交给北边接应点往医院送。你记上，省得明天找人，问到修泵的头上。
-主持人　人家追着问，能不能再说一遍车上人的名字？
-司机　没听清，不能说。有家里人来，就叫他留个电话，上头对过了请本人回。我老丈人上一次赶集走错了车，有个人把他名字拿到喇叭上念，半个菜场跑来领，都是想搭便车的。后来老头一坐上大巴就把布包搁到屁股底下，说再不许谁把我那牌子摘下来。
-主持人　布仓的人说车明明往南打了个弯。
-司机　我得掉头。你从那条后巷出来，车身长一点的，哪回能一把往左打？要是不信，明天白天你自己来，我把方向盘给你。
-食堂　阿金，前面再说两句，锅刚坐上去。你让他们走北边的都带个勺，那边发的是粥。
-主持人　这位是我们今天晚上最急着插进来的一辆车。人家开的是一只锅。北边还有什么要的？
-司机　有没有一双干袜子？刚才下来推那个小车，我这两脚能养鱼了。
-食堂　多大脚？
-司机　我现在是两只脚不一样大。
-录音员注　原带接下来有六分钟空白。信号恢复时，他们已经在说路口有位老人拿两只脸盆烤袜子，火烤起来熏得人睁不开眼。阿金让他把湿袜子先往远处搁一搁，说，这回烧糊了我真找不着第三双了。`)
-reading('twoCombs',3,5,'随笔','方远的本子 · 母女同意转述','10.18','方远','小卖部跑了三趟','两把梳子 拖鞋 小满 许春梅 为什么投诉 撒谎 撤回 见面 担心 鱼摊',
-`头一趟买了双拖鞋。第二趟把拖鞋换大一号。第三趟从我们跟前经过，说忘了买梳子。我嘴快，说我有，口袋都掏开了。她突然冲我喊，我就想再去一趟！
-我忙把手缩回来。电梯门开着，她看也不看，转去爬楼梯。她姨妈说，随她。一个人站在楼梯间，没人在背后叫她快一点，叫她想好头一句说什么。
-回来买了两把。一把绿的给妈妈，一把黄的留给自己。妈妈还在跟姨妈争电动车到底停在哪个车棚里。小满把那只缝纫盒抱到床边。许师傅往旁边腾了腾地方，留出那么大一块，她女儿只坐了一点边。
-小满问，春江里的鱼摊，咱们明年还要去吗？
-她妈妈说，你要不去，我就自己去。你爸也会把两条街的东西放我车上，说等会儿转回来拿。老刘替他分出去，他也能回来。那张盖章的表一直写到七点十二。我要问个明白，他是不是听见了你在等，转头又去送货。你小时候我还骂过你，说你是不是下楼玩去了，爸爸来了，没接着你。
-小满说，我记得。我有件事也得说。那个包裹头一天就收到了。我先打去问还送不送，接电话的说了好些地方，一个也没说到我爸。他讲过有人投诉，饭吃到一半也要把筷子搁下来回电话。我就说没收到。后来隔壁阿姨说能带我走，我又打过去，说不用来了。
-她把两把梳子插在一起。他本来可以在西站吃饭的。我一说没收到，他就得出来。你带我去问他们，我多想有个人说，那天他就在这儿忙，没走开过。
-她又把梳子往里摁了摁，齿尖都弯了。她妈伸手托住她手腕。过了好一会儿，小满问，你嫌我梳子买贵了？
-妈妈说，我摸摸你手还凉不凉。
-记到这里我去门外接了杯水。轮到我想进去的第一句话了。`)
-reading('takeQuotes',3,6,'内部通信','西站 · 更正稿附页','10.18','方远','把引号拿掉','我们以为 亲口说 亲耳听见 老刘 纸条 证言 引号 最后那几单',
+跑回来时我才看见，老板娘一直拿脚跟抵着那扇卷帘门。后来老板娘告诉我：“我怕你顾不上往回照路，和她摔在一个地方。”
+这个月初我借了一台好相机拍后巷征集照。图书室从好多张里挑了一张没人的，说：“这张看得见江。”老板娘说：“可惜啊，那天我在门后头，才熨好一件蓝褂子。”她叫我下回再去洗照片，多洗一张，贴在开关边上。
+我问：“那三分钟怎么算？”
+她说：“今天你先开着。”`)
+reading('northDriver',3,4,'广播实录','旧港互助台 · 交班录音','10.17 / 夜','阿金 · 夜班调度｜司机与食堂连线','司机没说的下半句','夜班调度 阿金 北边 南路 车队 绕行 救助 接应点 旧港积水 北堤 司机 送医',
+`阿金　“晚班还没下班的师傅，前头报路，后头再聊吃饭。积水图刚换过，谁还拿着下午那张，请把南路用手盖住。旧港浴室那趟车，刚才听见你说上西边，后头没了。”
+司机　“我说上西边的是修泵的。我窗户落不下来，隔着玻璃跟人家比画，叫他们上西边去。我走北堤。后巷布仓出来的这一位，交给北边接应点往医院送。你记上，省得明天找人，问到修泵的头上。”
+阿金　“人家追着问，能不能再说一遍车上人的名字？”
+司机　“没听清，不能说。有家里人来，就叫他留个电话，上头对过了请本人回。我老丈人上一次赶集走错了车，有个人把他名字拿到喇叭上念，半个菜场跑来领，都是想搭便车的。后来老头一坐上大巴就把布包搁到屁股底下，说：‘再不许谁把我那牌子摘下来。’”
+阿金　“布仓的人说车明明往南打了个弯。”
+司机　“我得掉头。你从那条后巷出来，车身长一点的，哪回能一把往左打？要是不信，明天白天你自己来，我把方向盘给你。”
+食堂　“阿金，前面再说两句，锅刚坐上去。你让他们走北边的都带个勺，那边发的是粥。”
+阿金　“这位是我们今天晚上最急着插进来的一辆车。人家开的是一只锅。北边还有什么要的？”
+司机　“有没有一双干袜子？刚才下来推那个小车，我这两脚能养鱼了。”
+食堂　“多大脚？”
+司机　“我现在是两只脚不一样大。”
+录音员注　原带接下来有六分钟空白。信号恢复时，他们已经在说路口有位老人拿两只脸盆烤袜子，火烤起来熏得人睁不开眼。阿金让他把湿袜子先往远处搁一搁，说：“这回烧糊了我真找不着第三双了。”`)
+reading('twoCombs',3,5,'随笔','方远的本子 · 母女同意转述','10.18','方远 · 病房见闻｜经母女二人同意记录','小卖部跑了三趟','方远 两把梳子 拖鞋 小满 许春梅 为什么投诉 撒谎 撤回 见面 担心 鱼摊',
+`到医院以后，小满往楼下的小卖部跑了三趟。头一趟买了双拖鞋。第二趟把拖鞋换大一号。第三趟从我们跟前经过，说忘了买梳子。
+我嘴快，说：“我有。”口袋都掏开了。
+小满突然冲我喊：“我就想再去一趟！”
+我忙把手缩回来。电梯门开着，她看也不看，转去爬楼梯。她姨妈说：“随她。一个人站在楼梯间，没人在背后叫她快一点。让她想想，头一句说什么。”
+小满回来时拿着两把梳子。一把绿的给妈妈，一把黄的留给自己。妈妈还在跟姨妈争电动车到底停在哪个车棚里。小满把那只缝纫盒抱到床边。许师傅往旁边腾了腾地方，留出那么大一块，她女儿只坐了一点边。
+小满问：“春江里的鱼摊，咱们明年还要去吗？”
+许春梅说：“你要不去，我就自己去。你爸也会把两条街的东西放我车上，说‘等会儿转回来拿’。老刘替他分出去，他也能回来。那张盖章的表一直写到七点十二。我要问个明白，他是不是听见了你在等，转头又去送货。你小时候我还骂过你，问你是不是下楼玩去了，爸爸来了，没接着你。”
+小满说：“我记得。我有件事也得说。那个包裹头一天就收到了。我先打去问还送不送，接电话的说了好些地方，一个也没说到我爸。爸以前跟我讲过，有人投诉，饭吃到一半也要把筷子搁下来回电话。我就说没收到。后来隔壁阿姨说能带我走，我又打过去，说不用来了。”
+小满把两把梳子插在一起。“他本来可以在西站吃饭的。我一说没收到，他就得出来。你带我去问他们，我多想有个人说，那天他就在这儿忙，没走开过。”
+她又把梳子往里摁了摁，齿尖都弯了。她妈伸手托住她手腕。过了好一会儿，小满问：“你嫌我梳子买贵了？”
+妈妈说：“我摸摸你手还凉不凉。”
+记到这里，我去门外接了杯水。再回病房，头一句说什么？这回轮到我想了。`)
+reading('takeQuotes',3,6,'内部通信','西站 · 更正稿附页','10.18','方远给小秦的校对留言','把引号拿掉','方远 我们以为 亲口说 亲耳听见 老刘 纸条 证言 引号 最后那几单',
 `小秦，你校的时候替我看一下，第三行左边那一粒墨点，是我的笔漏了。你别又给它补上半边，凑成一对引号。
-我第一次在西站写寻人消息，领导说写得好。写得短，省钱。报社按字收，我把车子的颜色删了，把人名留下，把谁告诉我的也删了。后来有个人拿放大镜在报纸上找那辆车，问我们，你们说他从站里开出去，谁看见了？我翻了半天才找着那句原话，门口的机器响过一声。那几个省下来的字，后来花多少版面也没能给他补回去。
-今天又折在这上头。刘庆和叫我给他念念我写的东西。我说，第一句，最后那几单是我们送的。他说对。我说，第二句，陈平说他已经去接孩子了。电话里咔的一声，我以为他撂了。过一会儿他问，你打字方便吗？方便就把前面四个字再给我打回去。
-我去翻了缝纫盒内衬里那张纸。头一道折子正好压在「们」和「以」中间，乍一眼像两个字各领一句。老刘说，你照原样念。我说，我们以为。他说，对了，句子里头有我。你刚才念的那一句，嘴倒长到人家脸上去了。
-我问他，您见到几只手来接？他说，你们明天要问几双手，我得先回去想想。他还问我孩子现在多高了，比食堂卖饭那个窗口高了没有。问这句话的时候，他离电话远了一点，像在拿手比。
-我把老刘回话写在纸条下面，两张都交给许师傅。她指着草稿里另一个圈，撤回申请这一处，也请你先空着。她没叫我把「收到」改成「没收到」。我把两张纸都拿回来，发现底下压着一根黄塑料梳齿。
+我第一次在西站写寻人消息，领导说：“写得好。写得短，省钱。”报社按字收，我把车子的颜色删了，把人名留下，把谁告诉我的也删了。后来有个人拿放大镜在报纸上找那辆车，问我们：“你们说他从站里开出去，谁看见了？”
+我翻了半天才找着那句原话。“门口的机器响过一声。”那几个省下来的字，后来花多少版面也没能给他补回去。
+今天又折在这上头。刘庆和叫我把草稿念给他听。
+我念：“第一句，最后那几单是我们送的。”
+老刘说：“对。”
+我接着念：“第二句，陈平说他已经去接孩子了。”
+电话里咔的一声，我以为他撂了。过了一会儿，老刘问：“你打字方便吗？方便就把前面四个字再给我打回去。”
+我去翻了缝纫盒内衬里那张纸。头一道折子正好压在「们」和「以」中间，乍一眼像两个字各领一句。
+老刘说：“你照原样念。”
+我念：“我们以为。”
+“对了，句子里头有我。”老刘说，“你刚才念的那一句，嘴倒长到人家脸上去了。”
+我问他：“您见到几只手来接？”
+他说：“你们明天要问几双手，我得先回去想想。”他还问我孩子现在多高了，比食堂卖饭那个窗口高了没有。问这句话的时候，他离电话远了一点，像在拿手比。
+我把老刘回话写在纸条下面，两张都交给许师傅。许春梅指着草稿里另一个圈说：“撤回申请这一处，也请你先空着。”她没叫我把「收到」改成「没收到」。我把两张纸都拿回来，发现底下压着一根黄塑料梳齿。
 你从值班室过来的时候，带个小信封。我不想再把人家的东西夹进文件里了。`)
 
 // 每行依次为出处、玩家能从中读到的词、由此找到的长文。
@@ -2452,7 +2570,7 @@ function resumeCase(){
 function caseQuotes(t){
  const ids=new Set([...linkedReading(t),...evidenceGroups(t).flat(),...paperTrails[t.name].map(row=>row[0])])
  const quotes=s.clips.flatMap((c,i)=>ids.has(c.id)?[
-  `<blockquote><p>${esc(c.text)}</p>${btn('quoteSource:'+i,esc(si(c.id).title)+' ↗','inline')}</blockquote>`
+  `<blockquote><p>${esc(c.text)}</p>${btn('quoteSource:'+i,sourceTitle(si(c.id))+' ↗','inline')}</blockquote>`
  ]:[])
  if(!quotes.length)return ''
  return `<details class="caseQuotes"><summary>我的相关摘录　${quotes.length}</summary>${quotes.join('')}</details>`
@@ -2621,10 +2739,10 @@ function finishAnnual(){
  returnUnlocked=true;remember(returnUnlockKey,true)
  clearInterval(clock);view='end';mixVolumes();stamp=0;modal.close()
  root.innerHTML=`<main class="splash end chapterEnd"><header>${mark()}<div>${controls()}</div></header><section class="reveal">
- ${label('西站食堂　/　合影已退回')}<h2>「那把椅子，留着吧。」</h2>
+ ${label('西站食堂　/　合影已退回　/　陈小满')}<h2>「那把椅子，留着吧。」</h2>
  <p>方远把照片翻了过去。背面写着何有福、林舟、邵站长。<br>正面，一个圈也没有。</p>
- <p>「他们替他送件，替他给小满交饭钱，<br>还拿他挣的钱，坐船出去找他。」</p>
- <div class="lastSlip">食堂交班纸　·　二〇二五年六月十四日<b>夜里剩下的我们分。</b>「那天夜里，他们以为陈平去哪儿了？」</div>
+ <p>方远低声说：“他们替他送件，替他给小满交饭钱，<br>还拿他挣的钱，坐船出去找他。”</p>
+ <div class="lastSlip">食堂交班纸　·　二〇二五年六月十四日<b>夜里剩下的我们分。</b>那天夜里，他们以为陈平去哪儿了？</div>
  <p>老秦发来一条语音。「昨天，许春梅也来问过那张交接单。」</p>
  <div class="endbuttons">${btn('nextReturn','进入第三章 '+ico('go'),'primary')}${btn('review','回看案卷')}${btn('stats','试玩记录')}${btn('title','章节选择')}</div>
  </section><footer>第二章　/　年度员工　完<span>下一章　/　退回原处</span></footer></main>`
@@ -2707,9 +2825,9 @@ const returnLetters=[
  ['她以为退到了家里','对着窗户，蓝纸上能读出「双井里」和「退回原处」。许师傅把这两处圈了三年。今天把下一页搁在旁边，才发现两处中间还隔着好些字。\n街道替人代收过两册纸，洗袋房也留了底。','代收的两册纸'],
  ['浴室怎么会有小孩的东西','小满的姨妈说，双井里一楼以前有个幼儿班。她刚找回来一张接孩子的改址条。许师傅昨天也问过看门人，澡堂还有没有人管。','改址条'],
  ['有一只盒盖跟车走了','守灯人拿来一盆水，想把拆柜子的墙洗干净。我们跟他一块儿等图书室把调纸登记送来。\n你帮我把昨晚的事排一下。司机坚持在车上捡到她的盒盖，她是怎么把它落上去的？','调纸登记'],
- ['请留一个能回拨的号码','我到浴室门口了。街道问我们，找的是昨晚后巷里那个人吗？没见着人，谁也不敢认。姨妈把号码写好了，让我替她问清该留在哪边。\n布仓姓陶的小伙子投过一张后巷征集照。他在门里头，你得从他的方向往外看。','后巷征集照'],
- ['她叫我找车','电话真的来了。小满站在圆窗前，没说话，慢慢蹲了下去。她妈开口就叫她找车。\n她们已经见面了。小满下楼买东西，跑了三趟。她准我把听到的话记给你。再看一眼当年的投诉和撤回，好吗？','家属回电'],
- ['两根别针','旧缝纫盒就搁在床头柜上。小满问能不能拆。许师傅看了看我们，说，你们先别走，她有些话当着人肯问。\n我把缝纫盒内衬里的纸条抄下来了，老刘也回了话。','缝纫盒内衬'],
+ ['请留一个能回拨的号码','我到浴室门口了。街道的人问我们：“你们找的是昨晚后巷里那个人吗？”没见着人，谁也不敢认。姨妈把号码写好了，让我替她问清该留在哪边。\n布仓姓陶的小伙子投过一张后巷征集照。他在门里头，你得从他的方向往外看。','后巷征集照'],
+ ['她叫我找车','电话真的来了。小满站在圆窗前，没说话，慢慢蹲了下去。许师傅开口就惦记着那辆电动车。\n她们已经见面了。小满下楼买东西，跑了三趟。母女俩都点了头，我才把听到的话记给你。再看一眼当年的投诉和撤回，好吗？','家属回电'],
+ ['两根别针','旧缝纫盒就搁在床头柜上。小满问能不能拆。许师傅看了看我们，说：“你们先别走。有些话，当着你们的面，小满才肯问。”\n我把缝纫盒内衬里的纸条抄下来了，老刘也回了话。','缝纫盒内衬'],
  ['把纸条还给她吧','我刚才在草稿上添了两个引号。许春梅拿指头点了一下，我把它们擦掉了。你要问的话，我带到了。']
 ]
 function returnMail(){
@@ -2759,8 +2877,8 @@ function returnCase(error='',h=0){
  const last=i===returnTasks.length-1
  const after=last?btn('ending','把纸条还给小满 '+ico('go'),'mailgo'):
   btn('returnPage:'+(i+1),'继续 · '+returnTasks[i+1].name+' '+ico('go'),'mailgo')+btn('mail:home'+(i+1),'读新邮件','inline')
- const call=`<section class="homeCall"><small>家属回电　 /　 已接通</small><p>「小满，你先把电话给你姨。你跟你姨说一声，我那辆电动车别叫人拖走了。」</p>
- <p>小满把电话递了过去。她背靠着盐灯房的圆窗，一点点蹲了下来。</p><p>「她叫我找车。」</p><p>姨妈又把电话递回来。小满没接。</p><strong>「让她自己找！」</strong></section>`
+ const call=`<section class="homeCall"><small>家属回电　 /　 已接通</small><p>电话里传来许春梅的声音。“小满，你先把电话给你姨。你跟你姨说一声，我那辆电动车别叫人拖走了。”</p>
+ <p>小满把电话递给姨妈，背靠着盐灯房的圆窗，一点点蹲了下来。</p><p>“她叫我找车。”小满说。</p><p>姨妈又把电话递回来。小满没接，冲着话筒喊了一声。</p><strong>“让她自己找！”</strong></section>`
  sheet.innerHTML=`<div class="casebody annual returning group${i}"><div class="casehead"><strong>退回原处　/　家属委托</strong><small>${count} / ${returnTasks.length}</small></div>
  <div class="casepages">${groupList().map((a,j)=>btn('section:'+j,(s.ok[j]?'✓ ':'')+a.name,j===i?'chosen':'')).join('')}</div>
  <div class="sheetrow"><h2>${t.ask}</h2><div class="quoteSlot">${caseQuotes(t)}</div>
@@ -2832,8 +2950,8 @@ function finishReturn(){
  if(!s.done){s.done=true;ping('returned letter')}
  clearInterval(clock);view='end';mixVolumes();stamp=0;modal.close()
  root.innerHTML=`<main class="splash end chapterEnd returnEnd"><header>${mark()}<div>${controls()}</div></header>
- <section class="reveal">${label('十月十八日　 /　 床头柜旁')}<h2>「他自己说过吗？」</h2>
- <p>许春梅把两把咬在一起的梳子抬高了一头，轻轻一错。<br>梳齿分开了。她把绿的递给小满。</p>
+ <section class="reveal">${label('十月十八日　 /　 床头柜旁　 /　 许春梅')}<h2>「他自己说过吗？」</h2>
+ <p>许春梅把两把咬在一起的梳子抬高了一头，轻轻一错。<br>梳齿分开了。她把绿的递给小满，又转过来问我们。</p>
  <p>「他去接孩子，是他自己说的，还是刘师傅他们猜的？<br>能找到一个听见他亲口说的人吗？」</p>
  <div class="lastSlip">16:57　西站水房　　　17:18　女儿投诉<b>这二十一分钟，他去了哪里？</b></div>
  <div class="endbuttons">${btn('review','回看案卷','primary')}${btn('stats','试玩记录')}${btn('title','章节选择')}</div></section>
@@ -2852,8 +2970,11 @@ function readingPreview(d,q){
  }
  return esc(paragraphs[0].slice(0,72))+(paragraphs[0].length>72?'…':'')
 }
+function sourceTitle(d){
+ return esc(d.voice?d.title+' · '+d.voice:d.title)
+}
 function readingResult(d,q){
- return btn('open:'+d.id,ico('file')+`<span><b>${esc(d.title)}</b><small>${esc(d.genre)}　·　${esc(d.src)}　/　${d.date}</small><span class="excerpt">${readingPreview(d,q)}</span></span><em>${used(d.id)?'已阅':'长文'}</em>`,'result readingHit')
+ return btn('open:'+d.id,ico('file')+`<span><b>${esc(d.title)}</b><small><span class="resultVoice">${esc(d.voice)}</span>　·　${esc(d.genre)}　·　${esc(d.src)}　/　${d.date}</small><span class="excerpt">${readingPreview(d,q)}</span></span><em>${used(d.id)?'已阅':'长文'}</em>`,'result readingHit')
 }
 function readingShelf(){
  const sections=[
@@ -2870,15 +2991,16 @@ function readingPage(d){
  const mode=d.genre==='连载小说'?'serialPage':['会议实录','广播实录','内部通信','值班纪事'].includes(d.genre)?'dispatchPage':['书摘','回忆录','地方志'].includes(d.genre)?'bookPage':
    ['办事通知','公司史'].includes(d.genre)?'bulletinPage':
    ['校刊','期刊','随笔','论坛长帖','读者来信','口述史'].includes(d.genre)?'journalPage':'pressPage'
+ const [,credit]=d.byline.split('｜')
  const content=d.text.split('\n').map(line=>{
   if(line.startsWith('# '))return '<h3>'+esc(line.slice(2))+'</h3>'
-  const pair=line.match(/^(问|苏敏|主持人|陈伯|姚素琴|我爸|司机|食堂)　(.+)/)
-  if(pair)return '<p class="interview"><b>'+pair[1]+'</b>'+esc(pair[2])+'</p>'
+  const pair=line.match(/^([^　]{1,6})　(“.+”)$/)
+  if(pair)return '<p class="interview"><b>'+esc(pair[1])+'</b><span>'+esc(pair[2])+'</span></p>'
   return '<p>'+esc(line)+'</p>'
  }).join('')
  return `<article class="doc longPage ${mode}" data-doc="${d.id}">
  <div class="edition"><strong>${esc(d.src)}</strong><span>${esc(d.genre)}</span></div>
- <h2>${esc(d.title)}</h2><div class="credit">${esc(d.byline)}　 ·　 ${d.date}</div>
+ <h2>${esc(d.title)}</h2><div class="credit"><strong>${esc(d.voice)}</strong>${credit?`<span>${esc(credit)}</span>`:''}<time>${d.date}</time></div>
  <div class="longCopy">${content}</div><div class="colophon">${d.genre==='连载小说'?btn('topic:借潮','查看《借潮》已刊篇目','inline'):esc(d.src)}　 /　 ${esc(d.genre)}</div>
  </article>`
 }
@@ -2972,7 +3094,7 @@ function title(){hideSelect();stopTour();clearInterval(clock);
  <p>${chapter===3?'「那一张我看过了。<br>　能把前后两张也留给我吗？」':chapter===2?'「陈平的全勤奖，又没人来领。<br>　能帮我在合影里圈出他吗？」':chapter?'「他们说，爸爸那天坐上了末班车。<br>　我想知道，他在哪一站下的车。」':'「照片是我家。<br>　可那栋楼，前年就拆了。」'}</p>
  <div class="chaptertabs">${chapterTabs()}</div><div class="start">${btn('play',(s?s.done?'查看结案记录':'继续调查':(chapter===3?'进入第三章':chapter===2?'进入第二章':chapter?'进入第一章':'开始调查'))+ico('go'),'primary')}${s?btn('reset','重新开始','quiet'):btn('guide','操作说明','quiet')}</div>
  ${s?`<small>已查阅 ${s.seen.length} 份　·　${s.done?(chapter===3?'第三章结束':chapter===2?'第二章结束':chapter?'第一章结束':'序章结束'):'调查中　·　已核实 '+s.ok.filter(Boolean).length+' / '+sections.length}　${btn('guide','操作说明','logLink')} ${btn('stats','试玩记录','logLink')}</small>`:''}</div>
- <footer><span>${chapter===3?"盐灯房":chapter===2?"西站人事部":chapter?"来电尾号 2036":"工单 2839"}　 /　 2028.10.18</span>${walkthroughLink()}<span>${developerBuild?'开发版':'西站值班室'}　 v0.16.3</span></footer></main>`;makeRain()
+ <footer><span>${chapter===3?"许春梅的留言":chapter===2?"西站人事部":chapter?"陈小满的来电":"投诉来电 2839"}　 /　 2028.10.18</span>${walkthroughLink()}<span>${developerBuild?'开发版':'西站值班室'}　 v0.16.4</span></footer></main>`;makeRain()
 }
 function pop(html,cl=''){
  modal.className=cl;modal.innerHTML=`${btn('close',ico('close'),'x square','关闭')}${html}`;if(!modal.open)modal.showModal();modal.scrollTop=0
@@ -3056,10 +3178,10 @@ function ending(){
  if(!s.ok.every(Boolean))return;
  if(!s.done)ping('call');s.done=true;save();unlockChapter();remember(lastKey,true);clearInterval(clock);view='end';mixVolumes();stamp=0;modal.close();
  root.innerHTML=`<main class="splash end"><header>${mark()}<div>${controls()}</div></header><section class="reveal">
- ${label('回电　 /　 投诉工单 2839')}<h2>「原来她找到了。」</h2>
+ ${label('陈小满的回电　 /　 投诉工单 2839')}<h2>「原来她找到了。」</h2>
  <p>「我爸叫陈平。三年前，他就没回家。」</p>
- <p>电话那头传来翻纸的声音。</p>
- <p>「您既然能查到这儿，能不能再帮我看看。<br>　昨晚打进来的那个电话号码，往前翻三年。」</p>
+ <p>电话那头传来翻纸的声音。小满又开了口。</p>
+ <p>「您既然能查到这儿，能不能再帮我看看？<br>　昨晚打进来的那个电话号码，往前翻三年。」</p>
  <div class="words">「那年也有一单。」</div><div class="endbuttons">${btn('nextChapter','进入第一章 '+ico('go'),'primary')}${btn('review','回看序章')}${btn('stats','试玩记录')}${btn('title','返回主页')}</div>
  </section><footer>序章　/　绿门之后<span>第一章　异常轨迹</span></footer></main>`
 }
@@ -3071,10 +3193,10 @@ function exportTest(all){
   const slot=loadSlot(key)
   if(!slot?.ok)continue
   const {hits,tries,elapsed,events,done}=slot
-  chapters.push({build:'0.16.3',chapter,done,completed:slot.ok.filter(Boolean).length,hits,tries,elapsed,events})
+  chapters.push({build:'0.16.4',chapter,done,completed:slot.ok.filter(Boolean).length,hits,tries,elapsed,events})
  }
  const link=document.createElement('a')
- const content=all?{build:'0.16.3',chapters}:chapters[0]
+ const content=all?{build:'0.16.4',chapters}:chapters[0]
  link.href=URL.createObjectURL(new Blob([JSON.stringify(content,null,2)],{type:'application/json'}))
  link.download=all?'Undelivered-playtest.json':['GreenDoor-test.json','RainRoute-test.json','Annual-test.json','Return-test.json'][Number(chapter)]
  link.click()
@@ -3223,7 +3345,9 @@ function documentPage(d){
   let k=line.indexOf('｜');
   if(k>0&&k<18){
    let handle=line.slice(0,k),color=handle.charCodeAt(0)%6;
-   return `<div class="utter ${handle.includes('来电人')?'caller':''}"><div class="avatar av${color}">${handle.includes('来电人')?'来':esc(handle.replace(/^[0-9:　]+/,'')[0]||'◦')}</div><div><b>${esc(handle)}</b><span>${formatRefs(line.slice(k+1))}</span></div></div>`
+   const body=line.slice(k+1)
+   const words=type==='phone'?'“'+body.replaceAll('“','‘').replaceAll('”','’')+'”':body
+   return `<div class="utter ${handle.includes('来电人')?'caller':''}"><div class="avatar av${color}">${handle.includes('来电人')?'来':esc(handle.replace(/^[0-9:　]+/,'')[0]||'◦')}</div><div><b>${esc(handle)}</b><span>${formatRefs(words)}</span></div></div>`
   }
   const parts=line.split(/　{2,}/g);if((parts.length>=3||['badge','ash','willow','allocation'].includes(d.id)&&parts.length===2)&&!line.includes('。'))return `<div class="formLine" style="--count:${parts.length}">${parts.map(p=>`<span>${formatRefs(p)}</span>`).join('')}</div>`;
   return `<p>${formatRefs(line)}</p>`
@@ -3441,7 +3565,7 @@ function notesView(){
  const scrollTop=area('notes').querySelector('.jot')?.scrollTop||0
  area('notes').innerHTML=`<div class="jot"><div class="notetop"><b>随手记</b><small>${canSave?'自动保存 · 本机':'仅限本窗口'}</small></div>
  <textarea aria-label="我的笔记" id="notetext" maxlength="8000" placeholder="在这里记录推测、时间和待查的词……">${esc(s.note)}</textarea><h3>原文摘录　${s.clips.length}</h3>${s.clips.length?'':'<p class="clipHelp">在原件或网页上划选一句话，点「摘录」。这里会保留原文和出处。</p>'}
- ${s.clips.map((v,i)=>`<div class="quotation">${esc(v.text)}<div class="row">${btn('quoteSource:'+i,esc(si(v.id).title)+' ↗','inline')}${btn('unclip:'+i,ico('close'),'square','移除摘录')}</div></div>`).join('')||'<p>划选一段原文，点击「摘录」保存。点出处可以重读原件。</p>'}
+ ${s.clips.map((v,i)=>`<div class="quotation">${esc(v.text)}<div class="row">${btn('quoteSource:'+i,sourceTitle(si(v.id))+' ↗','inline')}${btn('unclip:'+i,ico('close'),'square','移除摘录')}</div></div>`).join('')||'<p>划选一段原文，点击「摘录」保存。点出处可以重读原件。</p>'}
  ${s.ok.some(Boolean)?'<h3>已核实</h3>':''}${sections.filter((t,i)=>s.ok[i]).map(t=>`<p>✓ ${t.fact}</p>`).join('')}</div>`;
  const note=$('#notetext')
  note.parentElement.scrollTop=scrollTop
@@ -3919,7 +4043,16 @@ function backToText({id,mail,word,block}){
  const scope=mail?$('.mailPaper'):area(inFile(si(id))?'vault':'web')?.querySelector('[data-doc]')
  if(!scope)return
  const blocks=[...scope.querySelectorAll('p,.utter,.formLine,h2,h3,.tearoff')]
- const el=blocks[block]?.textContent.includes(word)?blocks[block]:blocks.find(p=>p.textContent.includes(word))
+ let el=blocks[block]?.textContent.includes(word)?blocks[block]:blocks.find(p=>p.textContent.includes(word))
+ // 旧摘录可能跨过本次新增的引号或换段。只在原文中找唯一匹配，保留摘录原样。
+ if(!el&&word){
+  const needle=canon(word),lines=blocks.map(p=>canon(p.textContent))
+  const joined=lines.join(''),start=joined.indexOf(needle)
+  if(needle&&start>=0&&start===joined.lastIndexOf(needle)){
+   let end=0
+   el=blocks[lines.findIndex(line=>(end+=line.length)>start)]
+  }
+ }
  if(el){
   el.scrollIntoView({block:'center'})
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches)el.animate([{background:'#ffc36996'},{background:'transparent'}],{duration:2300})
@@ -4055,7 +4188,7 @@ function recap(tab='recent'){
  }else if(tab==='facts'){
   body=sections.filter((_,j)=>s.ok[j]).map(t=>`<div class="recapFact"><b>${ico('check')} ${t.name}</b><p>${esc(t.fact)}</p>${reviewLinks(t)}</div>`).join('')||'<p class="recapEmpty">在案件复原中核实一组判断后，结论会记在这里。</p>'
  }else{
-  body=s.clips.map((c,j)=>`<div class="recapQuote"><p>${esc(c.text)}</p>${btn('quoteSource:'+j,esc(si(c.id).title)+' ↗','inline')}</div>`).join('')||'<p class="recapEmpty">划选资料中的文字，点「摘录」就能留下原话。长文摘录也能在这里回看。</p>'
+  body=s.clips.map((c,j)=>`<div class="recapQuote"><p>${esc(c.text)}</p>${btn('quoteSource:'+j,sourceTitle(si(c.id))+' ↗','inline')}</div>`).join('')||'<p class="recapEmpty">划选资料中的文字，点「摘录」就能留下原话。长文摘录也能在这里回看。</p>'
  }
  pop(`<div class="recapHeader"><small>${chapterNames[Number(chapter)]}　 /　已核实 ${solved} 组</small><h2>调查回顾</h2></div>
  <div class="recapLeft">
@@ -4067,7 +4200,7 @@ function recap(tab='recent'){
  const input=$('#recapWord')
  if(input)input.oninput=()=>{
   const q=canon(input.value)
-  const visible=ids.filter(id=>{const d=si(id);return canon(d.title+d.src+d.date+d.text).includes(q)})
+  const visible=ids.filter(id=>{const d=si(id);return canon(d.title+d.src+d.date+(d.byline||'')+d.text).includes(q)})
   $('#visitedRows').innerHTML=visible.map(recapLink).join('')||'<p class="recapEmpty">已读内容里没有找到。可返回临港检索查找其他资料。</p>'
  }
 }
@@ -4233,7 +4366,7 @@ function chapterMail(){
  const replies=[
  ['还有一通撤回','小满说她打完电话后，隔壁阿姨来敲门了。她又打了一次，想告诉他不用来。她一直不知道第二次有没有人听见。'],
  ['我在院子里','我过来拍了拍那辆车，轮子下面全是砖。后排的椅背上有人用圆珠笔画了一条长长的路线，绕了一圈，终点写着「家」。'],
- ['那张图还贴在值班室','当年找人，我们拿着这张图沿每个地址敲门。那些人说东西收到了，我们就接着往下找。没有人问，是在哪儿收到的。那晚我守着收音机，一直听见交通台给两岸报时。'],
+ ['那张图还贴在值班室','当年找人，我们拿着这张图沿每个地址敲门。那些人说东西收到了，我们就接着往下找。那时谁也没多问一句：“在哪儿收到的？”那晚我守着收音机，一直听见交通台给两岸报时。'],
  ['先别替任何人签字','你标出的两张照片，我请人分开保存了。老秦说当年那份《半杯茶》抄短了，送了我一本他自己校过的口述。图里看不到脸。我们现在能确定拍照的人不止一个，可谁也别急着替他们写名字。'],
  ['空袋子','我问老秦还记不记得电话里那个人的名字。他说记不得了。过了一会儿，又问我：「她是不是还在找中间那一张？」']
  ];
@@ -4248,7 +4381,7 @@ function finishRain(){
  clearInterval(clock);stopTour();view='end';mixVolumes();stamp=0;modal.close();root.innerHTML=`<main class="splash end chapterEnd"><header>${mark()}<div>${controls()}</div></header><section class="reveal">
  ${label('2028.10.18　 /　 目击记录已更正')}<h2>「中间还有二十一分钟。」</h2>
  <p>「十六点五十七，老秦见过他。<br>　十七点十八，是我打的电话。」</p>
- <p>她在纸的两端各画了一条线。<br>「中间这段，还有谁见过他？」</p>
+ <p>小满在纸的两端各画了一条线。<br>「中间这段，还有谁见过他？」</p>
  <div class="lastSlip">西站人事部　·　新邮件<br><b>陈平的全勤奖，又没人来领。</b><br>颁奖照片还是缺一张。你能帮我在今年的合影里圈出他吗？</div>
  <div class="endbuttons">${btn('nextAnnual','进入第二章 '+ico('go'),'primary')}${btn('review','回看案卷')}${btn('stats','试玩记录')}${btn('title','章节选择')}</div>
  </section><footer>第一章　/　异常轨迹　完<span>第二章　年度员工</span></footer></main>`
