@@ -673,18 +673,11 @@ kbd{font:12px var(--mono);border:1px solid #7ea09880;border-radius:3px;padding:2
 .walkthrough:focus-visible,.walkthrough:hover{color:#fff6d8}
 @media(max-width:450px){.opening footer{padding-inline:4vw;font-size:10px}.opening footer .walkthrough{font-size:12px}}
 /* 序章回电。题干中的关键词沿用临港检索，答题框始终可用。 */
-.callQuestion .hintbox{margin:0 0 16px;line-height:1.75}
-.callQuestion .hintbox b{display:block;margin-bottom:3px;color:#24524d}
+.callQuestion .callTranscript{background:#ede9dd;padding:12px 16px;color:#374c45;border-left:3px solid #9c916c;margin:0 0 16px;line-height:1.75}
+.callQuestion .callTranscript b{display:block;margin-bottom:3px;color:#24524d}
 .callQuestion h2{margin-bottom:12px}
-.callSearches{display:grid;grid-template-columns:max-content 1fr;align-items:center;gap:7px 14px;margin-bottom:20px;font-size:14px;color:#42534e}
-.callSearch{justify-content:flex-start;gap:5px;padding:8px 10px;background:#e5eeec;color:#155859;font-weight:600}
-.callSearch .ico{width:15px;height:15px}
-.recapSearches{font-size:14px;line-height:1.8;margin:-8px 0 16px}
 @container(max-width:520px){
- .callQuestion .hintbox{margin-bottom:10px;padding:9px 12px}
- .callSearches{grid-template-columns:1fr;gap:2px;margin-bottom:10px}
- .callSearch{width:fit-content}
- .callSearches span{padding:0 0 5px 9px;font-size:13px}
+ .callQuestion .callTranscript{margin-bottom:10px;padding:9px 12px}
 }
 
 /* 检索只展示手头的问题，延伸阅读留在结案后。 */
@@ -707,8 +700,6 @@ kbd{font:12px var(--mono);border:1px solid #7ea09880;border-radius:3px;padding:2
 .from-case .inquiryTag{display:none}
 .inquiryTip.from-case p{margin:3px 0}
 .queryGoal{margin:12px 0;padding:9px 12px;justify-content:space-between;background:#eef2ec;border-left:3px solid #a67d4e}
-.leadLine .caseDirection:empty{display:none}
-.leadLine .caseDirection button{max-width:100%;text-align:left;overflow-wrap:anywhere}
 .queryGoal button{flex-shrink:0}
 .routeWait{max-width:420px;padding:45px 24px;margin:auto;color:#e1c995}
 .excerptOnly [data-more]{display:none}
@@ -931,7 +922,7 @@ add("employee",C,"10.17 / 18:13","客服回电 · 查不到员工编号","许春
 add("device",M,"10.14 / 06:00","靠窗充电位 · 手持机换班记录","靠窗机位 设备 机位 PDA 627 0627 领用 蒲记 胶带 两圈 更换 维修 手持机 个人手持设备 扫码机 巴枪 扫描枪 手持终端 靠窗充电位 靠窗充电位·PDA换班登记 靠窗充电位PDA换班登记 腕带扣 手带扣 手持设备 终端",
 `靠窗的充电位没有固定放哪一台机器。10 月 15 日至 17 日，常用的那台送回厂里检修，换了两台备用手持机轮流用。
 用过这个充电位的有两台　1627 和 2627。
-两台机器的号码都以 627 结尾。《维修收条》上只写了坏在哪里。《岸线周刊》登过一篇《蒲师傅不肯扔的那截胶带》，站里拿给新来的看过。
+两台机器的号码都以 627 结尾。换班时有人把两张维修收条夹反了。蒲师傅说他没留副本，只在一本旧礼金簿上记了两笔。
 快递员要先登录派送账号，扫快递单上的条码，再用软件拍照。西站分开记录谁领了机器、机器登录了哪个账号。只看充电位，认不出当时是谁在用。`)
 add("repair",M,"10.14 / 16:30","蒲记修理铺 · 手持机维修收条","蒲记 627 1627 2627 胶带 黑胶带 手带扣 左扣 靠窗机位 维修 修理 收条 手带断了 PDA维修 PDA修理 黑胶布 胶布 蒲记维修铺 左手带 黑色胶带 PDA 手持机维修 腕带 皮带扣 扣子 维修记录 扫码机维修 维修店 蒲记修理铺·寄修收条 蒲记修理铺寄修收条 腕带扣 手持设备 终端",
 `蒲师傅口述／补录
@@ -944,7 +935,7 @@ add("repair",M,"10.14 / 16:30","蒲记修理铺 · 手持机维修收条","蒲�
 1627　腕带扣丢了插销，已订货。
 2627　插销还在，扣眼松了。
 领件人签注　照蒲师傅那本礼金簿上的老办法，两台都临时固定好了。
-10 月 17 日补记　两台机器都没再送来修。谁领了哪台，得查西站的《手持机领用登记》。
+10 月 17 日补记　两台机器都没再送来修。西站来抄过两回机身号码，说《手持机领用登记》有一栏叫雨淋花了。
 
 小姑娘走到巷口又跑回来，问：“胶带淋雨会不会松？”我剪了两截，贴在她的伞柄上，说：“要是翘边了，就从这儿揭。”`)
 add("roll",M,"10.17 / 22:04","手持机领用登记 · 10 月 17 日","627 1627 2627 终端领用 卡号 离线任务 本地缓存 设备台账 原始照片 索引 PDA领用 PDA去向 黑胶带 PDA 设备领用 领用记录 手持机领用 手持机登记 领用登记 设备领用表 领用台账 终端领用台账 终端领用台账·当日记录 终端领用台账当日记录 手持设备 终端",
@@ -953,7 +944,7 @@ add("roll",M,"10.17 / 22:04","手持机领用登记 · 10 月 17 日","627 1627 
 2627　　　14　　　2 张
 1627　　　41　　　3 张
 1900　　　17　　　2 张
-沿岸断网时，快递员仍能扫码、拍照和点「确认送达」。机器会先存下记录，恢复联网后再上传。用手持机编号就能查当天的派送记录。`)
+沿岸断网时，快递员仍能扫码、拍照和点「确认送达」。机器会先存下记录，恢复联网后再上传。断网期间的派送记录仍按机身号码分开保存。`)
 add("card",D,"10.17 / 21:37","手持机 1627 · 断网期间的派送记录","41 卡41 卡号41 影像索引 离线任务号 离线任务 2137 入库 南栈 PDA 1627 补传记录 最后一张妥投照 最后一次妥投 1627最后一单 1627离线任务 PDA离线记录 断网记录 断网期间的派送记录 离线记录 设备记录 终端1627 手持机1627 1627号手持机 最后一张投递照片 离线任务41 离线任务41·终端1627 离线任务41终端1627 运务内网 手持设备 终端",
 `西站南栈　／　手持机 1627 随 208 号回收袋送回。连上站内网络后，西站系统于 21:37:04 收到以下记录。
 手持机时间　　　操作　　　运单号
@@ -962,7 +953,7 @@ add("card",D,"10.17 / 21:37","手持机 1627 · 断网期间的派送记录","41
 16:42:09　　　保存投递照片　　　8542
 16:43:12　　　点击确认送达　　　8542
 16:55:22　　　拍照清点空筐　　　—
-共三张照片。要看包裹送到了哪里，请用运单号查投递照片。`)
+共三张照片。清点用的附照随当班记录一同上传。`)
 add("photo",P,"10.17 / 原片","运单 8542 · 投递照片","8542 蓝棚 海阳 黄雨衣 银镯 码头 船 旧港 六码头 4816 PDA POD 投递照片 送达照片 投递证明 妥投照片 保存照片 终端1627 运单8542·POD原图 运单8542POD原图 现场影像 原片 原图 手持设备 终端",
 `手持机 1627　／　运单 8542
 扫码打开运单　16:31:09
@@ -1036,7 +1027,7 @@ add("old",F,"10.16 / 22:41","守灯人　·　有人认得这笔迹吗","守灯�
 守灯人｜你带个硬纸袋，别用塑料的，水汽捂住更坏。
 星期天｜我有个缝纫盒，里面放过很久的纸。盒盖扣不住，我拿绳子扎一下。`)
 add("morning",T,"10.17 / 08:00","南堤通行公告 · 第一版","闸道公告 过桥 通行 鱼市口 白堤站 港线 南堤公告 通行公告 第一版 闸道公告·第一版 闸道公告第一版",
-`原拟先经鱼市口，再进盐灯房。因潮位上涨，本页于 16 时撤销。夜间车次请查《南堤通行公告 · 第二版》。`)
+`原拟先经鱼市口，再进盐灯房。因潮位上涨，本页于 16 时撤销。夜间车次改按《南堤通行公告 · 第二版》执行。`)
 add("shop",F,"10.17 / 22:16","南栈路怎么走","南栈路 南栈 补传台 西站 洗相片 冲印 PDA 手持设备 终端",
 `松籽｜今天第三个人来问哪儿能让手持机联网传照片了。我这儿卖灯泡，连仓库账号都没有。
 砂糖橘｜她是不是把西站的南栈听成这条路了？南栈原来是木料仓，现在是收机器和给设备充电的地方。
@@ -1068,7 +1059,7 @@ add("stair",F,"2028.04.23","楼上漏水 · 第二天","停车棚 挂伞 粉伞 
 `星期天｜昨儿留字条的邻居，我看到了。粉伞挂在我家门口。女儿今早出门踩了个滑，旧门也又泡胀了。我自己换了管，不用叫人了。
 砂糖橘｜把伞放走廊另一头嘛。
 星期天｜钩子原来是她爸装的。他连拧螺丝都是左手，孔打歪了。拆了就装不回去了。
-砂糖橘｜那你搜一下「邻里换管」，物业给自己动手的人退材料费。你家门上那块旧牌可别摘了，报账用。`)
+砂糖橘｜我也自己换的。上个月「邻里换管」退了我二十几块材料费，公示的时候连住户的名字都登出来了。你家门上那块旧牌可别摘了，报账用。`)
 add("rebate",G,"2028.04.30","邻里换管 · 报销公示","邻里换管 自修 报销 漏水 材料费 海桐里 旧料牌 换水管 名单 17 47 57",
 `申请表由住户本人签字。每户限一份，本页以旧门铭牌代替住宅地址。
 牌号　　　户主姓名　　　核退金额
@@ -1079,6 +1070,7 @@ add("rebate",G,"2028.04.30","邻里换管 · 报销公示","邻里换管 自修 
 add("thread",F,"2028.10.16","守灯人收到的剪报","星期天 守灯人 寻物栏 工作服 阅报 右兜 蓝纸条 口袋 守灯人收到的旧报剪影 PDA 手持设备 终端 交接联",
 `守灯人｜你托我留的蓝色交接单，我先夹好了。剪报的照片也收到了。右上角那一抹粉红，是报纸上印的？
 星期天｜是我家绿门上挂的粉伞。女儿把剪报按在门上拍，刚把伞拨开，一松手又歪回来了。她爸当年钉的那个钩子，到现在还歪着。
+守灯人｜我认出来了。春天你发过楼上漏水的帖子，砂糖橘还劝你把伞挪开。
 守灯人｜「寻物栏」里这件工作服，我看像是灰的。
 星期天｜是深蓝的，照片褪色了。我女儿也说看不清。我说：“右兜上补的那块白布，总看得清吧？”她说：“那就再去问一次。”
 
@@ -1154,7 +1146,7 @@ add("bridgefile",D,"2025.06.14","西站夜班 · 投诉转交记录","夜班转�
 6218　　　0719　　　13
 6182　　　0917　　　31
 包裹已签收后又有人投诉，客服会按原工号找到当天负责派送的班组。转过去的是投诉，包裹没有重新送一次。
-西站把一起派送的一批包裹列在同一张清单上。用批次号查「晚班派送清单」。`)
+转交凭条与当日《晚班派送清单》合订，按批次分册。`)
 add("manifest",D,"2025.06.14","西站第 13 批 · 晚班派送清单","13 尾批13 第13批 0719 轨迹 回放 尾批 清单 1912 路线 陈平 派送 失踪 晚班派送清单 派送清单 西站派送清单 西站第13批 晚班清单 第13批派送清单 13批 13批次 西站尾批13·派送清单 西站尾批13派送清单 运务内网",
 `报表上的快递员　陈平　／　工号 0719　／　六张照片已收齐
 收到照片　　　运单号　　　快递单地址
@@ -1164,7 +1156,7 @@ add("manifest",D,"2025.06.14","西站第 13 批 · 晚班派送清单","13 尾�
 18:44　　2604　　 南仓街 22 号
 18:57　　3791　　 桥东里 12 户
 19:12　　9417　　 春江里 31 号
-照片单独存放，按运单号查看。路线图怎么画的，见《旧版路线图的画法》。最后一单旁边有人用铅笔补了三个字，「末班车」。
+附件　各单投递照片，按运单号分存。附图沿用《旧版路线图的画法》。最后一单旁边有人用铅笔补了三个字，「末班车」。
 值班手记　16:36 车辆回站，详见《车辆进出记录》。当晚的值班报告写着「19:12，春江里，司机仍在派送」。`)
 add("plot",M,"2025.04.11","旧版路线图的画法","折线21 折线2.1 轨迹图 定位 回放 GPS 定位补齐 地图 导出 收件地址 路线 时间戳 地图怎么画的 线路图 回放规则 定位记录 轨迹生成 轨迹回放规则 折线 旧版路线图 路线图 地图规则 路线图生成 轨迹回放 轨迹回放说明 路线图说明 折线2.1·旧版回放规范 折线2.1旧版回放规范 PDA 手持设备 终端",
 `旧版路线图怎么画
@@ -1228,7 +1220,7 @@ add("eduold",N,"2024.05.12","鲸鱼队赢了","校号04 校号40 04 40 灯塔 �
 编后　明年秩序册改版。球场不搬，学校编号变更请读《学校编号对照表》。`)
 add("buoy",T,"2025.06.11","轮渡救生圈 · 道具借用单","轮渡 轮渡救生圈 救生圈 白圈 圆圈 救生衣 船 舞台 红色幕布 红幕 帷幕 剧场 轮渡救生圈·旧物出库 轮渡救生圈旧物出库",
 `轮渡退役救生圈一只，麻绳在正上方打结。随同 24 把绿折椅借给海员宫排戏。物件互相捆牢，不得分场。
-原定 6 月 15 日归还。当周若遇暴雨，整套道具跟剧团走。改场消息请查剧名《潮汐线》。
+原定 6 月 15 日归还。当周若遇暴雨，整套道具跟剧团走。借用剧目《潮汐线》。
 六月十九日补记　归还时夹着一页手写的道具清单。顾葵把它抄进了「后台日记」，连那天被留下的船长也算了一件。`)
 add("playbill",N,"2025.06.12","海员宫的最后一场演出","潮汐线 海员宫 红幕 红色幕布 绿椅 舞台 折椅 轮渡 轮渡救生圈",
 `《潮汐线》首演将于周六晚在西岸海员宫举行。老船长带来的退役救生圈将挂在绛红色幕布前。
@@ -2954,13 +2946,13 @@ const introTerms={
  rename:'C座 C座303 C座303室 C座对应几栋 C座是几栋 C座是几号楼 C座现在是几栋 海桐里 新旧楼号 楼号 门牌 门牌勘误 楼号勘误 楼号对照 门牌更正 门牌办 现行门牌 施工楼号',
  night:'2036 尾号2036 夜班 客服 夜班客服 夜班通话 21:37 南栈 南栈路 灯泡店',
  device:'627 靠窗 靠窗充电位 靠窗的充电位 靠窗机位 充电架 充电位 换班记录 机身尾号 左侧腕带 左侧的腕带扣',
- repair:'蒲记 蒲师傅 蒲记修理铺 收条 维修 腕带 腕带扣 插销 小插销 维修收条 修理铺 627',
+ repair:'蒲记 蒲师傅 蒲记修理铺 收条 维修 腕带 腕带扣 插销 小插销 维修收条 修理铺 丢了插销 插销掉了 扣眼松了 627',
  bench:'蒲记 礼金簿 蒲师傅 黑胶带 胶带 腕带扣 插销 黑色胶带 黑胶带固定 黑胶布 胶布 腕带 胶带印 线轴 蒲记修理铺',
  roll:'手持机领用 终端领用 领用 领用登记 手持机编号 2627',
- card:'1627 手持机1627 PDA1627 机号1627 1627号 1627断网记录 断网 断网记录 离线任务 最后一单 保存投递照片 断网期间的派送记录',
+ card:'1627 手持机1627 PDA1627 机号1627 1627号 1627断网记录 1627派送记录 手持机编号1627 1627号手持机',
  photo:'8542 运单8542 8542原图',
  empty:'空筐 16:55 空筐照片 清点空筐',
- test:'补传 离线补传说明 断网 断网记录 保存时间 照片上传 照片时间 保存投递照片 确认送达',
+ test:'派送记录 离线任务 最后一单 最后一张投递照片 断网期间的派送记录 补传 离线补传说明 断网 断网记录 保存时间 照片上传 照片时间 保存投递照片 确认送达',
  bag:'208 208号 1627 回收袋 手持机回收袋 208袋 封条 封签 夜车 班车 夜班交接表 回收袋208',
  route:'港线 港线班车 夜车 班车 港线班车记录 封条 封签 296 三站 停靠站 站点 封袋记录 鱼市口 白堤站',
  road:'南堤 南堤通行公告 闸道公告 通行公告 单向 南堤公告 第二版 港线通行 交通管制 换向',
@@ -2971,7 +2963,7 @@ const introTerms={
  rebate:'邻里换管 换管 公示 报销公示 旧门蓝牌 户主 许春梅',
  sew:'夏装返修登记 夏装返修 返修登记 返修 工作服 工作服返修 西站夏装 右兜 白布 补丁 陈平 陈师傅',
  old:'守灯人 蓝色交接单 蓝纸 笔迹 寄存处',
- stair:'星期天 粉伞 漏水 砂糖橘 楼上漏水',
+ stair:'星期天 粉伞 漏水 砂糖橘 楼上漏水 楼上漏水的帖子 水管',
  clearance:'寄存处搬迁公告 寄存处 旧档寄存处 搬迁公告 旧报 剪报底稿 盐灯房',
  census:'寻物栏 工作服 寻物启事 右兜 白布 补丁 陈师傅'
 }
@@ -2981,46 +2973,19 @@ const citedTerms={
  全勤奖:['silenceAtTable'],门铃:['sounddoor'],银镯:['measure'],何有福:['lastFerry'],
  油钱:['secondTrip'],刘庆和:['blueLeaf'],半圆窗:['bathLease'],布行:['ticketBath'],
  老先生:['medicine'],投诉工单:['daughter'],随车底联:['custody'],
- 冯添:['custody'],'296':['bag'],隔壁阿姨:['cancel']
+ 冯添:['custody'],'296':['bag'],账号核对表:['audit'],叫号声:['badge'],清点簿:['receiptStub'],来电:['trace'],隔壁阿姨:['cancel']
 }
-const inquiryPaths=[
- [
-  ['绿门现在装在哪一户？','先查姑娘留下的投诉单，找出运单号。','2839'],
-  ['最后一次给包裹拍照，是几点？','方远找到了夜班那通电话。先听听姑娘在西站看见了什么。','2036'],
-  ['夜车在哪一站收走了机器？','把机器号和袋子上的封条对起来。','回收袋'],
-  ['姑娘的妈妈在找谁？','从守灯人收到的那张剪报认人。','守灯人收到的剪报']
- ],
- [
-  ['小满哪次来电算投诉？','回查三年前同一部座机打来的电话。','2036'],
-  ['末班车到底在哪儿？','查清单里的最后一件货，看看照片上的车窗。','晚班派送清单'],
-  ['六件货在哪儿交接？','看清单上的运单号，再核对现场照片。','晚班派送清单'],
-  ['两张照片能由同一人拍下吗？','先弄清屏幕上的号码在什么时候换。','叫号规则'],
-  ['谁最后见过陈平本人？','从家属当晚印的那张纸往回查。','寻人告示']
- ],
- [
-  ['合影里有哪些人？','看看站报登了谁的名字。','年度员工'],
-  ['白堤的三次送件，来的都是谁？','先看那位嫌门修得太好的住户。','修门'],
-  ['谁按下了确认送达？','比对三单的登录记录和现场回访。','账号核对'],
-  ['这笔钱用在了哪里？','先翻食堂的饭票本。','食堂对账'],
-  ['最早的交接发生在哪天？','看看那张粘在墙上的纸。','交班纸']
- ],
- [
-  ['三张纸原来挨在一起吗？','先看图书室转交给家属的照片。','中间那张'],
-  ['退回去的是什么？','分开查书和装书的袋子。','代收的两册纸'],
-  ['孩子们去了哪间教室？','从接孩子的家长留的纸条看起。','改址条'],
-  ['谁看见了她本人？','把看纸和等车的时间分开。','调纸登记'],
-  ['后巷里的人去了哪里？','从卷帘门里面往外看。','后巷征集照'],
-  ['母女俩各自在怕什么？','从她们接通的电话听起。','家属回电'],
-  ['哪些话能写进更正？','把纸条上的原话和转述放在一起。','缝纫盒内衬']
- ]
-]
+// 只有序章第一题演示如何从一篇材料找到下一份。
+function greenDoorLesson(){return inquiry?.c===0&&inquiry.at===0}
+function readingDirectory(term){return ['长文','全部长文','临港读物','报刊与书摘'].includes(term)}
 let inquiry=null
 function inquiryStep(ok,count){
  for(let i=0;i<count;i++)if(!ok[i])return i
  return count
 }
 function setInquiry(c,ok=[],seen=[]){
- const at=inquiryStep(ok,inquiryPaths[c].length),review=at===inquiryPaths[c].length
+ const count=[baseTasks,chapterTasks,annualTasks,returnTasks][c].length
+ const at=inquiryStep(ok,count),review=at===count
  const batches=inquiryGroups[c]
  const earlier=new Set(batches?.slice(0,at+1).flat())
  const prior=new Set(seen)
@@ -3033,7 +2998,7 @@ function setInquiry(c,ok=[],seen=[]){
   if(stage===at)current.add(d.id)
   return true
  })
- inquiry={c,at,current,review,earlier}
+ inquiry={c,at,current,review,earlier,seen}
 }
 const introIndex=Object.fromEntries(Object.entries(introTerms).map(([id,terms])=>[id,terms.split(' ').map(canon)]))
 const photoWords=['pod','pod照片','投递照片证明','原片','妥投照片','快递照片','派送照片','投递凭证','送达凭证','投递证明','投递照片','签收照片','妥投照','送达照片','照片','原图','现场照片','照片证明']
@@ -3052,7 +3017,10 @@ function inquirySearch(q){
   return normalizedDocs.filter(({d})=>d.pic!=null&&d.title.startsWith('运单 '+no+' ')).map(r=>r.d)
  }
  if(review)return catalogSearch(q)
- if(['长文','全部长文','临港读物','报刊与书摘','潮声特刊','借潮'].includes(term))
+ // 调查中的读物目录只回查本人打开过的文章。特定刊名、篇名照常检索。
+ if(readingDirectory(term)&&!greenDoorLesson())
+  return normalizedDocs.filter(({d})=>d.reading&&inquiry.seen.includes(d.id)).map(r=>r.d)
+ if(readingDirectory(term)||term==='潮声特刊'||term==='借潮')
   return normalizedDocs.filter(({d})=>current.has(d.id)&&d.reading&&
    (term==='潮声特刊'?d.alias.includes(term):term==='借潮'?d.title.includes(term):true)).map(r=>r.d)
  const parts=terms(q)
@@ -3062,6 +3030,8 @@ function inquirySearch(q){
  for(const row of normalizedDocs){
   const {d,head,tags}=row
   const main=current.has(d.id)
+  // 断网、照片保存都是共通操作。用机号定位当班记录，仍接受完整标题、旧称和原话。
+  if(c===0&&d.id==='card'&&/^(?:断网|断网记录|离线任务|最后一单|保存投递照片|保存时间|派送记录|断网期间的派送记录|最后一张投递照片)$/.test(term))continue
   const words=c===0&&introIndex[d.id]||tags
   // 完整标题、题名的一部分和编写时选定的索引词都可以直接命中。
   let score=0
@@ -3084,84 +3054,50 @@ function inquirySearch(q){
 }
 
 
-// 只接续已经看到的内容。线索可以跳着查；这些判断不参与答案验证。
 function nextInquiry(){
- const {c,at}=inquiry
- const [goal,intro,start]=inquiryPaths[c][at]
- const next=(text,q='',input='')=>({goal,text,q,input})
- if(c===0){
-  if(at===0){
-   if(used('allocation')&&used('rename'))return next('把蓝牌对应的房间和现在的楼号合起来，回去填地址。')
-   if(used('allocation'))return next('安装记录用的是施工楼号。哪一张表能换成现在的门牌？','新旧楼号对照表')
-   if(used('watchdoors')&&used('door'))return next('姚素琴说本子上有两栏。拿照片上的蓝牌对照安装位置。','旧门安装记录')
-   if(used('door'))return next('房子拆了，门怎么还在？姚素琴替邻居守过这些门。','替六十户人家看门')
-   if(used('order'))return next('快递单还留着老地址。再打开同一运单下的照片，认一认这扇门。','绿门照片')
-   if(used('call'))return next('客服念过运单号。放大照片，看看门上钉着什么。','3065')
-   if(used('watchdoors'))return next('姚素琴给门钉过蓝牌。先认出姑娘家那一块。','绿门照片')
-  }
-  if(at===1){
-   if(used('card')||used('photo'))return next('只取包裹照片保存的时刻。空筐和联网时间另算。')
-   if(used('bench')&&used('repair'))return next('对照蒲师傅的示范和收条。搜你认出的那台手持机的四位机号，查它的断网记录。','','输入机号')
-   if(used('bench'))return next('记住蒲师傅拿线轴做的示范。收条里哪种毛病只能缠胶带？','维修收条')
-   if(used('repair')||used('device')||s.id==='door')return next('照片上能看见黑胶带。蒲师傅为什么给两台机器用了不同的修法？','黑胶带')
-   if(used('night'))return next('夜班客服说两次用的是同一台。回看绿门照片下的设备备注。','绿门照片')
-  }
-  if(at===2){
-   if(!used('bag'))return next(intro,start)
-   if(!used('route'))return next('在交接表里找到这台机器。记下封条，再搜同一行的线路名。','','输入线路名')
-   if(!used('weight'))return next('先按封条从小到大确定第几站，再看看车到各站时有多重。','称重记录')
-   if(!used('weighhouse'))return next('进场单泡坏了。值班员在交班会上念过读数，留心她反复确认的两个字。','叶岚')
-   if(!used('road'))return next('这辆车进站时还是空车吗？再看下午生效的单行规定。','南堤通行公告')
-   return next('把称重、通行先后和封条的位置放在一起，就能确定装车地点。')
-  }
-  if(at===3){
-   if(!used('thread'))return next(intro,start)
-   if(!used('rebate'))return next('绿门上的粉伞又出现了。用那块蓝牌查户主。','邻里换管')
-   if(!used('sew'))return next('工作服上哪儿补过白布？把剪报和登记册对一对。','夏装返修登记')
-   return next('把回帖人的网名、户主和工作服主人的姓名填回去。')
-  }
- }else{
-  const link=inquiry.current.has(s.id)&&followReading[s.id]
-  if(link&&!used(link[1])&&search(link[0]).some(d=>d.id===link[1]))
-   return next(readingPairs[s.id].question,link[0])
-  if(c===1&&at===1&&used('manifest')&&!used('pod5'))return next('清单上最后一件，拍到了什么？','9417')
-  if(c===1&&at===1&&used('pod5')&&!used('ad'))return next('车窗上的广告是哪家店的？用店名查旧报纸。','','输入店名')
-  if(c===1&&at===2&&used('manifest')&&!pictures.some(used))return next('用清单上的运单号调照片。留心照片里反复出现的物件。','','输入运单号')
-  for(const [from,term,id] of paperTrails[sections[at].name]||[]){
-   if(used(from)&&!used(id)&&search(term).some(d=>d.id===id))return next('刚读过的《'+si(from).title+'》里提到这条线索。',term)
-  }
-  if(!search(start).some(d=>used(d.id)))return next(intro,start)
-  return next('回到题目对照手头的线索。有了判断就可以直接核对。')
- }
- return next(intro,start)
+ if(!greenDoorLesson())return null
+ const next=(text,q='')=>({text,q})
+ if(used('allocation')&&used('rename'))return next('把蓝牌对应的房间和现在的楼号合起来，回去填地址。')
+ if(used('allocation'))return next('安装记录用的是施工楼号。哪一张表能换成现在的门牌？','新旧楼号对照表')
+ if(used('watchdoors')&&used('door'))return next('姚素琴说本子上有两栏。拿照片上的蓝牌对照安装位置。','旧门安装记录')
+ if(used('door'))return next('房子拆了，门怎么还在？姚素琴替邻居守过这些门。','替六十户人家看门')
+ if(used('order'))return next('快递单还留着老地址。再打开同一运单下的照片，认一认这扇门。','绿门照片')
+ if(used('call'))return next('客服念过运单号。放大照片，看看门上钉着什么。','3065')
+ if(used('watchdoors'))return next('姚素琴给门钉过蓝牌。先认出姑娘家那一块。','绿门照片')
+ return next('先查姑娘留下的投诉单，找出运单号。','2839')
 }
 function inquiryPrompt(place,list=[]){
  if(inquiry.review)return ''
  const searching=place==='results'
  if(searching&&list.length)return ''
- const {goal,text,q,input}=nextInquiry()
+ const step=nextInquiry()
+ const task=sections[inquiry.at]
+ if(!step){
+  if(place==='home')return `<section class="inquiryTip from-home">
+   <div class="inquiryTag">${ico('file')} 当前调查　·　${esc(task.name)}</div>
+   <strong>${esc(task.ask)}</strong></section>`
+  if(!searching||termNote(s.q))return ''
+  const empty=readingDirectory(canon(s.q))?'还没有读过的文章。':'没有找到相关资料。'
+  return `<div class="saveAside">${empty}${btn('keepQuery','留到待查','inline')}</div>`
+ }
+ const {text,q}=step
  const same=searching&&canon(s.q)===canon(q)
  const note=searching&&!list.length&&!termNote(s.q)
  const action=q&&!same?btn('topic:'+q,ico('search')+'查「'+esc(q)+'」','followClue')
-   :input?btn('quickFind',ico('search')+input,'followClue')
    :place==='case'?'':btn('resume','回到案件复原 '+ico('go'),'followClue')
  return `<section class="inquiryTip from-${place}">
  <div class="inquiryTag">${ico('file')} 当前调查　·　${esc(sections[inquiry.at].name)}</div>
- ${place!=='case'?`<strong>${esc(goal)}</strong>`:''}
+ ${place!=='case'?`<strong>绿门现在装在哪一户？</strong>`:''}
  <p>${esc(text)}</p>${action}
  ${note?`<div class="saveAside">这次没查到相关资料。${btn('keepQuery','留到待查','inline')}</div>`:''}</section>`
 }
-function caseSearch(){
- const {q}=nextInquiry()
- return q?btn('topic:'+q,ico('search')+'查「'+esc(q)+'」','inline'):''
-}
 function inquiryHome(){
  return `<div class="webhomebody"><div class="brandwall"><div><span>LINGANG　/　资料检索</span><h2>临港检索</h2>
- <p>一回查一件事，核实后再往下查。</p></div></div>
+ <p>临港市报刊、社区来信与西站档案</p></div></div>
  <div class="homenote">${inquiryPrompt('home')}
  <div class="handoff">${btn('resume',ico('file')+' 案件复原','inline')}
  ${s.id?btn('open:'+s.id,'上次查阅　'+esc(si(s.id).title),'inline'):btn('mail:brief','重读交接信','inline')}</div>
- <p>试试工单号、运单号、人名或篇名。划选原话可以接着查。想以后再看的词先放进「待查」。</p></div></div>`
+ <p>选中正文可以检索或摘录，想稍后再看的词可以放进「待查」。</p></div></div>`
 }
 
 // 阅读记录仅用于可选提示和回顾，不参与答题判定。
@@ -3176,10 +3112,20 @@ function reviewLinks(t){
 function hintPanel(t,h){
  if(!h)return ''
  const available=id=>normalizedDocs.some(r=>r.d.id===id)
- const missing=h===3&&!t.searches?suggestedSources(t,s.seen).map(g=>g.filter(available)).filter(g=>g.length):[]
+ const lesson=greenDoorLesson()
+ const missing=lesson&&h===3?suggestedSources(t,s.seen).map(g=>g.filter(available)).filter(g=>g.length):[]
  const lead=linkedReading(t)[0]
- if(h===3&&!t.searches&&lead&&available(lead)&&!used(lead))missing.unshift([lead])
- return `<div class="hintbox">${formatRefs(t.hints[h-1])}${missing.length?
+ if(lesson&&h===3&&lead&&available(lead)&&!used(lead))missing.unshift([lead])
+ const i=sections.indexOf(t)
+ // 只在玩家主动请求更具体的提示时，结合他们的上一份判断指出误读。
+ let note=''
+ if(h===2&&s.tries[i]&&!s.ok[i]&&!lesson){
+  const v=s.values[i]
+  note=inferenceFeedback(t,v,s.places)||t.wrong
+  if(t.call)note=callbackFeedback(v)
+  if(!chapter&&i===1&&validate(i,v)==='invalid')note=deliveryFeedback(v)
+ }
+ return `<div class="hintbox">${formatRefs(note||t.hints[h-1])}${missing.length?
  '<div class="hintSearch"><small>想再查一查？点击标题检索相关资料。</small>'+
  missing.map(group=>'<div>'+group.map(id=>btn('lead:'+id,ico('search')+esc(si(id).title),'inline')).join(' 或 ')+'</div>').join('')+'</div>':''}</div>`
 }
@@ -3222,6 +3168,9 @@ function pairOwner(id){
  return sections.findIndex(t=>linkedReading(t).includes(id))
 }
 function relatedPairs(task){
+ // 自动配对会替玩家判断哪两份材料相关。教学之后仅在本题核实后供复盘。
+ const i=sections.indexOf(task)
+ if(!s.ok[i]&&!(greenDoorLesson()&&i===0))return []
  const matches=matchedPairs(task,s.seen)
  const recent=matches.includes(s.id)?matches.indexOf(s.id):matches.findIndex(id=>readingPairs[id].source===s.id)
  if(recent>0)matches.unshift(...matches.splice(recent,1))
@@ -3283,7 +3232,7 @@ function showReadingPair(id){
 }
 function returnToPairTask(id){
  const i=pairOwner(id)
- if(i<0||!groupList()[i]||!matchedPairs(sections[i],s.seen).includes(id))return
+ if(i<0||!groupList()[i]||!relatedPairs(sections[i]).includes(id))return
  modal.close()
  if(section===i&&win('case')&&active==='case')return
  section=i;s.where=i;save();launch('case',true)
@@ -3337,26 +3286,21 @@ function inferenceFeedback(task,values,places=[]){
 
 let sections=[
  {name:'绿门',ask:'投诉里提到的那扇绿门，现在装在哪一户？',fields:['小区名','楼栋','室号'],accept:[['海桐里','海桐里社区','海桐里小区','海桐新村'],['9','09','九'],['303','三零三','三〇三','三百零三']],proof:['door','allocation','rename'],fact:'这扇旧门随住户搬到了海桐里 9 栋 303 室。照片拍的是新家，客服查到的却是旧地址。',hints:["放大绿门那张投递照片。门旁有伞，门板上还钉着什么？", "蓝牌上的字是给木工认门用的。搜搜那几个字，或者读读《拆楼以后，她替六十户人家看门》。", "查「四十七」或「旧门安装记录」。找到对应的安装位置后，再查「新旧楼号对照表」，室号照旧。"]},
- {name:'投递照片',ask:'拍过绿门的那台手持机，10 月 17 日最后一张投递照片属于哪一单？请填「保存投递照片」那一行的时间。',fields:['运单号','保存时间（只填到分钟）'],accept:[['wb8542','8542'],['1642']],proof:["door","repair","card",["photo","test","empty"]],fact:'蒲师傅只给丢了插销的机器缠黑胶带。收条上的 1627 正缺这根插销。运单 8542 的投递照片保存于 16:42:09，按分钟记作 16:42。之后拍的是空筐。照片里看不见拍照人的脸。',hints:["照片底下有一处临时修补的痕迹。两台机器的尾号相同，充电位置也相同。", "蒲记的《维修收条》写了哪里坏了。翻翻他那本礼金簿的故事，想想哪种毛病才用得上黑胶带。", "搜「礼金簿」读蒲师傅从线轴上解下蓝线的那段，和「维修收条」对照。按机号查断网记录，找最后一条「保存投递照片」，排除空筐清点。照抄时间即可，系统只核对小时和分钟。"]},
- {name:'夜车',ask:'拍下最后一张投递照片的手持机装在几号回收袋里？哪条线的班车从哪一站把它带回了西站？',fields:['回收袋号','线路名称','装车地点'],accept:[['bg0208','0208','208'],['港线','港线班车','港线短驳','港线短驳车','tr0009','0009','09','9','9号班车','晚9'],['盐灯房','旧盐务所','原盐务所','盐务所','盐灯房站','盐灯房交接岗']],proof:["bag","route","road","weight"],fact:'手持机 1627 装在 208 号回收袋里，从盐灯房搭港线夜车回了西站。21:37 是补传时间。姑娘没在车上见到妈妈，得问问盐灯房的人。',hints:["先沿着手持机找到回收袋。称重单有一行印花了，磅房里的人给谁打过电话？", "封条从小到大贴。读叶岚记下的那通电话，和班车出发时的重量比一比。注意《南堤通行公告》改过一次。", "搜「港线」「称重记录」「叶岚」。盐灯房进场时已经比空车重，排除第一站。用下午生效的《南堤通行公告》排除最后一站。"]}
+ {name:'投递照片',ask:'10 月 17 日，拍过绿门的那台手持机最后为哪一单拍了投递照片？这张照片几点几分保存在机上？',fields:['运单号','保存时间（只填到分钟）'],accept:[['wb8542','8542'],['1642']],proof:["door","repair","card",["photo","test","empty"]],fact:'蒲师傅只给丢了插销的机器缠黑胶带。收条上的 1627 正缺这根插销。运单 8542 的投递照片保存于 16:42:09，按分钟记作 16:42。之后拍的是空筐。照片里看不见拍照人的脸。',hints:["照片底下有一处临时修补的痕迹。两台机器的尾号相同，充电位置也相同。", "蒲记的《维修收条》写了哪里坏了。翻翻他那本礼金簿的故事，想想哪种毛病才用得上黑胶带。", "搜「礼金簿」读蒲师傅从线轴上解下蓝线的那段，和「维修收条」对照。按机号查断网记录，找最后一条「保存投递照片」，排除空筐清点。照抄时间即可，系统只核对小时和分钟。"]},
+ {name:'夜车',ask:'拍下最后一张投递照片的手持机装在几号回收袋里？哪条线的班车从哪一站把它带回了西站？',fields:['回收袋号','线路名称','装车地点'],accept:[['bg0208','0208','208'],['港线','港线班车','港线短驳','港线短驳车','tr0009','0009','09','9','9号班车','晚9'],['盐灯房','旧盐务所','原盐务所','盐务所','盐灯房站','盐灯房交接岗']],proof:["bag","route","road","weight"],fact:'手持机 1627 装在 208 号回收袋里，从盐灯房搭港线夜车回了西站。21:37 是补传时间。姑娘在站里见到的是那台机器，妈妈仍然没有消息。',hints:["先沿着手持机找到回收袋。称重单有一行印花了，磅房里的人给谁打过电话？", "封条从小到大贴。读叶岚记下的那通电话，和班车出发时的重量比一比。注意《南堤通行公告》改过一次。", "搜「港线」「称重记录」「叶岚」。盐灯房进场时已经比空车重，排除第一站。用下午生效的《南堤通行公告》排除最后一站。"]}
 ]
 sections.push({
  name:'回电',
- call:'带缝纫盒的那位大姐？她昨天下午来查过旧交接单。我只知道她的网名。她在海风论坛上给我发过一张剪报。',
+ call:'带缝纫盒的那位大姐？她昨天下午来查过旧交接单。我没问她姓什么。她在海风论坛上给我发过一张剪报，纸边上还露出半把伞。',
  ask:'姑娘的妈妈叫什么？她想找谁的签字？',
- searches:[
-  ['《守灯人收到的剪报》','看发剪报的人用什么网名。'],
-  ['「邻里换管」','用绿门蓝牌「四十七」查户主。'],
-  ['《夏装返修登记》','对照剪报里的补丁，找出工作服的主人。']
- ],
  fields:['妈妈的论坛网名','妈妈的真名','签字人的姓名'],
  accept:[['星期天','星期日'],['许春梅'],['陈平']],
  proof:['thread','rebate','sew','old','stair','census'],
  fact:'发剪报的「星期天」就是绿门那户的许春梅。右兜补过白布的工作服属于陈平。许春梅请守灯人留下旧交接单，想知道陈平最后签过什么字。',
  hints:[
-  '守灯人是收剪报的人。看看谁在回帖里说那把粉伞挂在自家绿门上。',
-  '第一题门上的蓝牌写着「四十七」。《邻里换管》的公示里，同一行写着户主姓名。',
-  '剪报上那件工作服，右兜补过一块白布。《夏装返修登记》里有两个姓陈的，找补右兜的那一行。'
+  '把来电人提到的家和论坛里那户人家对一对。门背后的东西还在吗？',
+  '她在论坛上还说过自己修水管的事。衣服的颜色褪了，补过的地方还认得出。',
+  '从《守灯人收到的剪报》认网名。用旧门蓝牌对照「邻里换管」公示，再用工作服的补丁对照《夏装返修登记》。'
  ]
 })
 function callbackFeedback(values){
@@ -3445,11 +3389,11 @@ const annualTasks=[
  fact:'2025 年 6 月 14 日当晚，已经有人答应分送陈平剩下的包裹。胡椒袋里的碎纸补上了日期，洇开的签名和具体时刻都无从确认。'}
 ]
 const annualLetters=[
- ['人事部转来一张合影','陈平的全勤奖，又没人来领。人事部说报社急着要照片，问能不能在今年的合影里圈出他。\n我把合影放进案件复原了。想了解当时的情况，可以查「年度员工」和「食堂合影」。你要是认不准，别勉强画。'],
- ['三位收件人，同一个称呼','我去翻了白堤片的来信，刚把原件并进检索。修门的投诉、送药的感谢信，还有粥铺的留言，三个人都叫他陈师傅。\n你还记得陈平也用左手吗？先别急着对号。查查这些人手里拿过什么。'],
- ['我请信息科查了这三单','你认出来的三个人，有两个就在照片上。剩下那一个，是我们从昨天起一直在找的人。\n我申请的「账号核对」刚到。《白堤回访录音》的最后一段断了。夏宁刚回我一封邮件，一不小心点了「回复所有人」。帮我看看，究竟是谁点了「确认送达」？'],
- ['发钱那天，谁在食堂等','老何刚才打来，问奖杯能不能再放一天。他说那台收音机旁边，以前有只饼干盒。\n「食堂对账」的账页已经能查了。梁禾后来还追着一张退费单跑了半个月。小满给她改了两个字。'],
- ['菜单背后','交班纸从墙上揭下来，最要紧的地方却粘在了墙上。面汤今天把白胡椒袋里的东西倒给我看了。我写在《食堂小事》最后一页，蹲在桌子底下记的。\n之前我以为这事怎么也得等上几天。你看看最早那行。'],
+ ['人事部转来一张合影','陈平的全勤奖，又没人来领。人事部说报社急着要照片，问能不能在今年的合影里圈出他。\n寄来的纸袋上印着“年度员工”。袋子比照片宽两指，食堂合影塞在里面，旁边还粘着几粒干饭。'],
+ ['三位收件人，同一个称呼','白堤那边有封投诉，说送米的人修门的手艺太好了。隔着两页，有人写了封感谢信，说那个人连跑两趟六楼。粥铺的人说他走两级台阶还得坐下来歇一歇。\n三个人开头都写“陈师傅”。我把信封摊在地上看了半天。'],
+ ['我请信息科查了这三单','你认出来的三个人，有两个就在照片上。剩下那一个，是我们从昨天起一直在找的人。\n信息科那张账号核对表刚传真过来。夏宁在电话里问我：“要是站报上的名字写错了，送货时按下确认键的又是谁？”'],
+ ['发钱那天，谁在食堂等','老何刚才打来，问奖杯能不能再放一天。他说那台收音机旁边，以前有只饼干盒。\n上回食堂对账，收发员端着一碗面进去，出来的时候面凉透了。梁禾为了这笔钱跑了半个月。她稿子送来，小满拿铅笔划掉了两个字。'],
+ ['菜单背后','老秦把那张交班纸摊在食堂的桌子上，问了三个人，谁也不敢替他把日期补全。\n掌勺的倒笑了。他说：“借把椅子，我去够一样东西。你们别把我这个月的菜单再揭了。”'],
  ['给人事部的回信','照片不用再找了。人事部同意撤下个人全勤的图注，原图留档。\n请把我们知道的写在背面。没有把握的名字，就空着吧。']
 ]
 function annualProgress(){return s?.ok.filter(Boolean).length||0}
@@ -3462,14 +3406,14 @@ function annualMail(){
 function annualCheck(i,values){
  const t=annualTasks[i]
  if(!values.length||values.some(x=>!x))return '还没有选完，已保留你的标记。'
- if(t.answer.length!==values.length||!t.answer.every((v,j)=>t.multi?values.includes(v):values[j]===v))return inferenceFeedback(t,values)||t.wrong
+ if(t.answer.length!==values.length||!t.answer.every((v,j)=>t.multi?values.includes(v):values[j]===v))return '这组标记还有出入，已保留你的选择。'
  return ''
 }
 function annualPage(i){
  if(i>annualProgress()||!annualTasks[i])return
  section=i;s.where=i;save();launch('case',true)
 }
-const leads=['合影与当天在场者','白堤三位收件人的来信','登录记录与现场回访','饭票本里的账页与收条','菜单碎片与食堂证言']
+
 function annualCase(error='',h=0){
  const i=section,t=annualTasks[i],done=s.ok[i],count=annualProgress(),values=s.values[i]
  const marked=(v,j)=>t.multi?values.includes(v):values[j]===v
@@ -3482,7 +3426,7 @@ function annualCase(error='',h=0){
  <div class="pairSlot">${casePair(t)}</div><div class="quoteSlot">${caseQuotes(t)}</div>
  ${done?`<div class="verified">已核实</div><p>${t.fact}</p>${reviewLinks(t)}
  ${i===4?btn('ending','退回合影 '+ico('go'),'mailgo'):btn('annualPage:'+(i+1),'继续 · '+annualTasks[i+1].name+' '+ico('go'),'mailgo')+btn('mail:annual'+(i+1),'读方远的来信','inline')}`:
- `<div class="leadLine">${ico('file')} ${leads[i]} <span class="caseDirection">${caseSearch()}</span>　${btn('mail:'+(i?'annual'+i:'brief'),'重读委托','inline')}</div>
+ `<div class="leadLine">${ico('file')} ${btn('mail:'+(i?'annual'+i:'brief'),'重读委托','inline')}</div>
  <div class="annualPick">${photo?`<div class="circlePhoto"><img src="${art.pod10}" alt="左侧男子拿红柄起子，中间青年穿白长袖，右侧男子戴眼镜。">${t.options[0].slice(0,3).map((v,k)=>choice(v,0,k,'circle')).join('')}</div><div class="pickLine">${choice(t.options[0][3],0,3)}${btn('zoom:portrait','放大原图','inline')}</div>`:
  t.fields.map((f,j)=>`<fieldset><legend>${f}</legend>${t.options[j].map((v,k)=>choice(v,j,k)).join('')}</fieldset>`).join('')}
  </div><div class="annualMsg" role="status">${error?`<div class="warn">${error}</div>`:''}</div>
@@ -3544,7 +3488,6 @@ const returnTasks=[
   fields:['最上','中间','最下','能认出的手签'],
   options:[[],[],[],['陈平签了交出','老刘签了接手','两人都签了']],
   answer:['卸货联','蓝联','收条','老刘签了接手'],proof:['drawer','unloadLeaf','blueLeaf','bagLeaf'],
-  lead:'盐灯房 · 家庭邮箱转来三页',
   hints:['附件顺序和车册封皮都靠不住。把纸翻过来。','背上的反字来自贴在底下那张纸的正面。哪两行之间还有道折痕？','搜「盐灯房」「纸背朝哪边」「借我两颗钉子」。让卸货联的反字对上蓝联的表头，再找有双井里的那页。预印姓名不能算手签。'],
   wrong:'把一张纸的背面和紧挨着的下一张正面对照。再看看陈平的名字旁边有没有手写痕迹。',
   fact:'灰车卸下六件的联子压着蓝联，蓝联下面是退件袋收条。接手人刘庆和就是老刘。陈平的名字预先印好，本人签字和交接时刻都空着。这三张曾经贴在一起，不能照此排出三件事的时间。'},
@@ -3552,7 +3495,6 @@ const returnTasks=[
   fields:['点名册和家长联系簿','洗净后缝了橘线的空袋'],
   options:Array.from({length:2},()=>['还给双井里住户','转交街道','送回西站','留在浴室']),
   answer:['转交街道','送回西站'],proof:['bagLeaf','receiptStub','washSlip'],
-  lead:'两行字 · 两个接收处',
   hints:['把「转」和「退」分开看。双井里也可能是一个单位名字的开头。','章印缺角，去找收进两本册子的存根。袋子洗过，袋口留下了什么颜色？','查「代收的两册纸」「洗袋房」「袋口朝着谁」。王巧妹记得谁家的库门漆成了橘色。'],
   wrong:'一份记录写谁收下册簿，另一份用线的颜色区分库房。两件东西去处不同。',
   fact:'册簿转街道，橘线标记的空退件袋回西站。「双井里」写在幼儿班的名字里。单凭这种袋子，认不出它是不是陈平从水房取的那两只之一。'},
@@ -3560,7 +3502,6 @@ const returnTasks=[
   fields:['浴室的哪一间','那天临时借来做什么'],
   options:[null,['供家长晾衣','安置转移来的幼儿班','做快递集中取件点']],
   answer:['男部更衣间','安置转移来的幼儿班'],proof:['classSlip','bathLease','laneway'],
-  lead:'改址条 · 找一位会画水果的老师',
   hints:['今天两边的用途和当年一样吗？去找双井里家长会的改址条。','留意长凳、芦席和铁皮柜。胡阿姨给报社补了一张图。','搜「橘子下面挂谁的毛巾」「一张澡票洗两回」。找出铺芦席的房间，写清男部或女部。'],
   wrong:'只写浴室还不能定位。试着从改址条确认哪一部，再读胡阿姨写孩子午睡的那一段。',
   fact:'教室进水后，双井里幼儿班借了旧港浴室男部更衣间。夜里有人从那里交出册簿。后巷半圆窗是辨认男部的记号。还要查许春梅昨晚有没有往那边走。'},
@@ -3569,7 +3510,6 @@ const returnTasks=[
   options:[...Array.from({length:4},()=>['有人当面认出她','只确认设备或物料']),['去南栈的车道','浴室男部的入口','去白堤的闸道']],
   answer:['只确认设备或物料','有人当面认出她','只确认设备或物料','只确认设备或物料','浴室男部的入口'],
   proof:['lampLog','askRoad','custody','empty','bag','weight'],
-  lead:'盐灯房调纸登记 · 谁替她等车',
   hints:['空筐照片拍到谁的脸了吗？谁跟她一块儿跪在抽屉旁边？','候车人守着多久？车里的盒盖能跟谁的记忆对上？','查「调纸登记」「替人等一班车」「墙上还有一只柜子」「问路」。只有看纸时有人当面叫出她。'],
   wrong:'看清每条记录的主语。拍照时机器在工作，车到时冯添在场。哪一条有人能说出许春梅当面问了什么？',
   fact:'她把机器和筐托给冯添，17:20 还在盐灯房调纸，问过浴室男部怎么走。港线后来运走了机器。盒盖夹在筐里，解释得了它为什么在车上。人要另找。'},
@@ -3577,7 +3517,6 @@ const returnTasks=[
   fields:['在征集照上标记发现位置','按当晚实际走的路留号'],
   options:[['卷帘门下','江边护栏','排水沟旁的石阶'],['南路','西边','北边']],
   answer:['排水沟旁的石阶','北边'],proof:['alley','rescue','floodNote','familyLine'],
-  lead:'浴室后巷 · 事发前的照片',
   hints:['照片只用来认路。看见光的人站在哪里？手又搁在哪里？','陶跃看见车头打弯，调度听见半句话。谁能说清楚哪一辆是修泵的？','搜「后巷征集照」「把灯留到卷门落下」「转送交接回执」「司机没说的下半句」。看清手机落下的地方和司机最后报出的方向。'],
   wrong:'画面左边是发现者站的地方。车头朝向也可能只是掉头。请核对陶跃和司机两个人的说法。',
   fact:'布仓伙计在排水沟旁的石阶发现伤者。车从北边绕行送医。姨妈留了号，等到许春梅自己说出家里电话，同意转接。母女通了话，随后见了面。她还活着。'},
@@ -3585,7 +3524,6 @@ const returnTasks=[
   fields:['「那件货头一天就收到了。我怕我这么一说，他就得出来。」','「他能把货交给别人，也能再回来拿。万一他听见了，还是去送了呢？」','17:24　「不用来了」'],
   options:[['许春梅','小满'],['许春梅','小满'],['陈平听到了','客服记下，是否传到未知','司机没听见']],
   answer:['小满','许春梅','客服记下，是否传到未知'],proof:['answered','fishStall','hems','daughter','cancel'],
-  lead:'床边的对话 · 旧投诉与撤回',
   hints:['同一个鱼摊，两个人盼着听到的回答恰好相反。','听听谁担心他又回来取货，谁盼他整晚都没离开送货的地方。','查「小卖部跑了三趟」「6218」「6281」。小满想让爸爸回电话。撤回一栏有没有对方确认？'],
   wrong:'两人说的是各自最害怕的可能。客服有记录和陈平听到了，之间还缺了一步。',
   fact:'小满想让爸爸回电，谎称没收到包裹，后来怕是自己把他叫了出去。许春梅担心他明知孩子在等仍去送货。17:18 提出投诉，17:21 客服受理，17:24 记下撤回。父亲听到了什么，还不知道。'},
@@ -3593,26 +3531,24 @@ const returnTasks=[
   fields:['最后那几单是我们送的。','我们以为，他已经去接孩子了。','下一次回访'],
   options:[['同事承认分送','老刘亲送全部六件','陈平亲口托付'],['陈平原话','已核实的目击','同事当时的推测'],['谁听陈平亲口说过要去哪儿？','他接到投诉后几点折返？','他为什么听见撤回还赶过去？']],
   answer:['同事承认分送','同事当时的推测','谁听陈平亲口说过要去哪儿？'],proof:['lining','liuReply','amendment','cup','micro'],
-  lead:'缝纫盒内衬 · 未署日期的两行字',
   hints:['「我经手」和「我亲自送到」是一件事吗？','试把第二句开头的四个字遮住。它现在听起来是谁说的话？','搜「缝纫盒内衬」「老刘回话」「把引号拿掉」。保留「我们以为」，提问时别预设陈平已经接到通知。'],
   wrong:'记下老刘愿意负责的那部分。不要替他说亲眼看见了谁，也别把撤回写成已收到。',
   fact:'老刘承认接下并分送余件。他没有指认每一单的送件人。「我们以为」留下的是同事当时的判断，尚缺一句陈平自己说过的话。'}
 ]
 const returnLetters=[
- ['中间那张交接单','老秦说，昨天许春梅也来问过那张交接单。我带小满到了盐灯房。她姨妈刚打开家庭邮箱，图书室发来了三页旧纸，顺序乱了。\n你搜「中间那张」看看。我把三页照着样子摹在案件复原里了。小满想知道，她妈妈为什么连一张纸的背面也舍不得丢。','中间那张'],
- ['她以为退到了家里','对着窗户，蓝纸上能读出「双井里」和「退回原处」。许师傅把这两处圈了三年。今天把下一页搁在旁边，才发现两处中间还隔着好些字。\n街道替人代收过两册纸，洗袋房也留了底。','代收的两册纸'],
- ['浴室怎么会有小孩的东西','小满的姨妈说，双井里一楼以前有个幼儿班。她刚找回来一张接孩子的改址条。许师傅昨天也问过看门人，澡堂还有没有人管。','改址条'],
- ['有一只盒盖跟车走了','守灯人拿来一盆水，想把拆柜子的墙洗干净。我们跟他一块儿等图书室把《调纸登记》送来。\n你帮我把昨晚的事排一下。司机坚持在车上捡到她的盒盖，她是怎么把它落上去的？','调纸登记'],
- ['请留一个能回拨的号码','我到浴室门口了。街道的人问我们：“你们找的是昨晚后巷里那个人吗？”没见着人，谁也不敢认。姨妈把号码写好了，让我替她问清该留在哪边。\n布仓姓陶的小伙子投过一张后巷征集照。他在门里头，你得从他的方向往外看。','后巷征集照'],
- ['她叫我找车','电话真的来了。小满站在圆窗前，没说话，慢慢蹲了下去。许师傅开口就惦记着那辆电动车。\n她们已经见面了。小满下楼买东西，跑了三趟。母女俩都点了头，我才把听到的话记给你。再看一眼当年的投诉和撤回，好吗？','家属回电'],
- ['两根别针','旧缝纫盒就搁在床头柜上。小满问能不能拆。许师傅看了看我们，说：“你们先别走。有些话，当着你们的面，小满才肯问。”\n我把缝纫盒内衬里的纸条抄下来了，老刘也回了话。','缝纫盒内衬'],
+ ['中间那张交接单','老秦说，昨天许春梅也来问过那张交接单。我带小满到了盐灯房。她姨妈刚打开家庭邮箱，图书室发来了三页旧纸，顺序乱了。\n小满念了两遍她妈的留言：“中间那张，背面也要。”我把三页照原样摹下来了。'],
+ ['她以为退到了家里','对着窗户，蓝纸上能读出「双井里」和「退回原处」。许师傅把这两处圈了三年。今天把下一页搁在旁边，才发现两处中间还隔着好些字。\n街道的清点簿里，代收的两册纸占了整整一页。替他们收东西的人说，那个晚上连一个干燥的抽屉都找不出来。'],
+ ['浴室怎么会有小孩的东西','小满的姨妈说，双井里一楼以前有个幼儿班。她刚找回来一张接孩子的改址条。许师傅昨天也问过看门人，澡堂还有没有人管。'],
+ ['有一只盒盖跟车走了','守灯人拿来一盆水，想把拆柜子的墙洗干净。我们跟他一块儿等图书室把《调纸登记》送来。\n你帮我把昨晚的事排一下。司机坚持在车上捡到她的盒盖，她是怎么把它落上去的？'],
+ ['请留一个能回拨的号码','我到浴室门口了。街道的人问我们：“你们找的是昨晚后巷里那个人吗？”没见着人，谁也不敢认。姨妈把号码写好了，让我替她问清该留在哪边。\n布仓姓陶的小伙子投过一张后巷征集照。他说昨晚正给老板娘关店门，手里还攥着根晾衣杆。'],
+ ['她叫我找车','电话真的来了。小满站在圆窗前，没说话，慢慢蹲了下去。许师傅开口就惦记着那辆电动车。\n她们已经见面了。小满下楼买东西，跑了三趟。母女俩都点了头，我把那段话记在家属回电后面。小满说这是她头一次听妈妈讲，为什么年年都去那个鱼摊。'],
+ ['两根别针','旧缝纫盒就搁在床头柜上。小满问能不能拆。许师傅看了看我们，说：“你们先别走。有些话，当着你们的面，小满才肯问。”\n我把缝纫盒内衬里的纸条抄下来了，老刘也回了话。'],
  ['把纸条还给她吧','我刚才在草稿上添了两个引号。许春梅拿指头点了一下，我把它们擦掉了。你要问的话，我带到了。']
 ]
 function returnMail(){
- return returnLetters.slice(0,annualProgress()+1).map(([subject,body,word],i)=>({
+ return returnLetters.slice(0,annualProgress()+1).map(([subject,body],i)=>({
   id:i?'home'+i:'brief',from:'方远',subject,preview:body.split('。')[0],time:s.mailAt[i-1]||'12:40',body,
-  extra:word?btn('topic:'+word,ico('search')+' 查「'+word+'」','inline mailSearch'):'',
-  cta:word?'returnPage:'+i:'ending',action:word?'打开案件复原':'把纸条还给小满'
+  cta:i<returnTasks.length?'returnPage:'+i:'ending',action:i<returnTasks.length?'打开案件复原':'把纸条还给小满'
  })).reverse()
 }
 function returnCheck(i,values){
@@ -3621,8 +3557,8 @@ function returnCheck(i,values){
  const hits=values.map((v,j)=>i===2&&j===0?
   /^(?:旧港)?(?:公共)?(?:浴室|澡堂|澡堂子)?(?:的)?(?:男部|男浴室|男浴|男宾部|男宾区|男宾|男子|男区|男性|男)(?:的|里|里的)?(?:更衣间|更衣室|换衣间|换衣室|换衣服的地方)(?:里|内)?$/.test(canon(v)):
   t.answer[j]===v)
- if(i===0&&hits.slice(0,3).every(Boolean)&&!hits[3])return '纸的位置合上了。再分辨一下预先印的名字和亲手签的名字。'
- return hits.every(Boolean)?'':inferenceFeedback(t,values)||t.wrong
+
+ return hits.every(Boolean)?'':'这组判断还有出入，已保留你的选择。'
 }
 function returnPage(i){
  if(chapter!==3||!groupAllowed(i,s.ok))return
@@ -3661,7 +3597,7 @@ function returnCase(error='',h=0){
  <div class="casepages">${groupList().map((a,j)=>btn('section:'+j,(s.ok[j]?'✓ ':'')+a.name,j===i?'chosen':'')).join('')}</div>
  <div class="sheetrow"><h2>${t.ask}</h2><div class="pairSlot">${casePair(t)}</div><div class="quoteSlot">${caseQuotes(t)}</div>
  ${done?`<div class="verified">已核实</div>${i===4?call:''}<p>${t.fact}</p>${reviewLinks(t)}<div class="row">${after}</div>`:
- `<div class="leadLine">${ico('file')} ${t.lead} <span class="caseDirection">${caseSearch()}</span> ${btn('mail:'+(i?'home'+i:'brief'),'读委托','inline')}</div>
+ `<div class="leadLine">${ico('file')} ${btn('mail:'+(i?'home'+i:'brief'),'读委托','inline')}</div>
  <form class="returnForm">${i===0?wetDesk():''}${values.map((v,j)=>returnControl(i,j,v)).join('')}
  <div class="annualMsg" role="status">${esc(error)}</div>${hintPanel(t,h)}
  <div class="row"><button class="mailgo" type="submit" data-do="returnCheck">${i===4?'转请家属核实':'核对判断'}</button>
@@ -3737,7 +3673,7 @@ function finishReturn(){
 }
 
 // 长文留在检索窗口，显示开头或命中词附近的原句。
-function isExcerpt(d){return !chapter&&!inquiry.review&&d.excerpt.length>0&&!s.fullArticles?.includes(d.id)}
+function isExcerpt(d){return greenDoorLesson()&&d.excerpt.length>0&&!s.fullArticles?.includes(d.id)}
 function readingPreview(d,q){
  const brief=isExcerpt(d)
  const paragraphs=d.text.split('\n').filter((p,i)=>p&&!p.startsWith('#')&&(!brief||d.excerpt.includes(i)))
@@ -3793,7 +3729,7 @@ function readingPage(d){
  <div class="edition"><strong>${esc(d.src)}</strong><span>${esc(d.genre)}</span></div>
  <h2>${esc(d.title)}</h2><div class="credit"><strong>${esc(d.voice)}</strong>${credit?`<span>${esc(credit)}</span>`:''}<time>${d.date}</time></div>
  ${brief?`<div class="excerptTools"><span>案卷节选</span>${btn('fullArticle','展开全文','inline')}</div>`:''}
- <div class="longCopy">${content}</div><div class="colophon">${d.genre==='连载小说'?btn('topic:借潮','查看《借潮》已刊篇目','inline'):esc(d.src)}　 /　 ${esc(d.genre)}</div>
+ <div class="longCopy">${content}</div><div class="colophon">${inquiry.review&&d.genre==='连载小说'?btn('topic:借潮','查看《借潮》已刊篇目','inline'):esc(d.src)}　 /　 ${esc(d.genre)}</div>
  </article>`
 }
 
@@ -3886,7 +3822,7 @@ function title(){hideSelect();stopTour();clearInterval(clock);
  <p>${chapter===3?'「那一张我看过了。<br>　能把前后两张也留给我吗？」':chapter===2?'「陈平的全勤奖，又没人来领。<br>　能帮我在合影里圈出他吗？」':chapter?'「他们说，爸爸那天坐上了末班车。<br>　我想知道，他在哪一站下的车。」':'「照片是我家。<br>　可那栋楼，前年就拆了。」'}</p>
  <div class="chaptertabs">${chapterTabs()}</div><div class="start">${btn('play',(s?s.done?'查看结案记录':'继续调查':(chapter===3?'进入第三章':chapter===2?'进入第二章':chapter?'进入第一章':'开始调查'))+ico('go'),'primary')}${s?btn('reset','重新开始','quiet'):btn('guide','操作说明','quiet')}</div>
  ${s?`<small>已查阅 ${s.seen.length} 份　·　${s.done?(chapter===3?'第三章结束':chapter===2?'第二章结束':chapter?'第一章结束':'序章结束'):'调查中　·　已核实 '+s.ok.filter(Boolean).length+' / '+sections.length}　${btn('guide','操作说明','logLink')} ${btn('stats','试玩记录','logLink')}</small>`:''}</div>
- <footer><span>${chapter===3?"许春梅的留言":chapter===2?"西站人事部":chapter?"陈小满的来电":"投诉来电 2839"}　 /　 2028.10.18</span>${walkthroughLink()}<span>${developerBuild?'开发版':'西站值班室'}　 v0.18.0</span></footer></main>`;makeRain()
+ <footer><span>${chapter===3?"许春梅的留言":chapter===2?"西站人事部":chapter?"陈小满的来电":"投诉来电 2839"}　 /　 2028.10.18</span>${walkthroughLink()}<span>${developerBuild?'开发版':'西站值班室'}　 v0.19.0</span></footer></main>`;makeRain()
 }
 function pop(html,cl=''){
  modal.className=cl;modal.innerHTML=`${btn('close',ico('close'),'x square','关闭')}${html}`;if(!modal.open)modal.showModal();modal.scrollTop=0
@@ -3934,7 +3870,7 @@ function pic(d){
  return `<div class="snapshot" data-do="zoom:${d.id}"><img alt="${d.id==='door'?'旧绿门前的快递和粉伞':d.alt||d.title}" draggable="false" src="${art['pod'+d.pic]}">${clue(d)}</div>`
 }
 function zoom(id){
- let d=si(id);pop(`${label(d.title)}<div class="lens">${pic(d)}</div><div class="row">${btn('scale','放大 / 还原','link')}${id==='door'?btn('topic:四十七',ico('search')+' 查「四十七」','plateLookup'):''}<small>点图缩放，放大后拖动查看</small></div><details><summary>无障碍画面描述</summary><p>${d.alt||['绿门左上钉着一块蓝底铝牌，两颗钉子之间用白漆写着「四十七」。门旁有粉色童伞。','海港蓝棚，一只戴着银镯的手。','卷帘门前的橙色手套。','送件人的黑腕表。'][d.pic]||fieldNotes[d.pic-4]||'左侧男子手持红柄起子，中间青年套白长袖，右侧男子戴眼镜。前方空椅上放着奖杯。'}</p></details>`,'big')
+ let d=si(id);pop(`${label(d.title)}<div class="lens">${pic(d)}</div><div class="row">${btn('scale','放大 / 还原','link')}${id==='door'&&greenDoorLesson()?btn('topic:四十七',ico('search')+' 查「四十七」','plateLookup'):''}<small>点图缩放，放大后拖动查看</small></div><details><summary>无障碍画面描述</summary><p>${d.alt||['绿门左上钉着一块蓝底铝牌，两颗钉子之间用白漆写着「四十七」。门旁有粉色童伞。','海港蓝棚，一只戴着银镯的手。','卷帘门前的橙色手套。','送件人的黑腕表。'][d.pic]||fieldNotes[d.pic-4]||'左侧男子手持红柄起子，中间青年套白长袖，右侧男子戴眼镜。前方空椅上放着奖杯。'}</p></details>`,'big')
  const lens=$('.lens'),img=$('.lens .snapshot');let origin,drag;
  lens.onpointerdown=e=>{origin=[e.clientX,e.clientY,lens.scrollLeft,lens.scrollTop];drag=false;lens.setPointerCapture(e.pointerId)};
  lens.onpointermove=e=>{if(!origin||!lens.classList.contains('magnified'))return;let x=origin[0]-e.clientX,y=origin[1]-e.clientY;if(Math.hypot(x,y)>5)drag=true;lens.scrollTo(origin[2]+x,origin[3]+y)};
@@ -3985,10 +3921,10 @@ function exportTest(all){
   const slot=loadSlot(key)
   if(!slot?.ok)continue
   const {hits,tries,elapsed,events,done}=slot
-  chapters.push({build:'0.18.0',chapter,done,completed:slot.ok.filter(Boolean).length,hits,tries,elapsed,events})
+  chapters.push({build:'0.19.0',chapter,done,completed:slot.ok.filter(Boolean).length,hits,tries,elapsed,events})
  }
  const link=document.createElement('a')
- const content=all?{build:'0.18.0',chapters}:chapters[0]
+ const content=all?{build:'0.19.0',chapters}:chapters[0]
  link.href=URL.createObjectURL(new Blob([JSON.stringify(content,null,2)],{type:'application/json'}))
  link.download=all?'Undelivered-playtest.json':['GreenDoor-test.json','RainRoute-test.json','Annual-test.json','Return-test.json'][Number(chapter)]
  link.click()
@@ -4114,7 +4050,7 @@ function guide(){
  <p><b>工单号</b>　客服给一次来电或投诉编的号码。<br><b>运单号</b>　包裹上的快递单号，也能用来查投递照片。</p>
  <p><b>手持机（PDA）</b>　公司发给快递员随身使用的设备，用来扫码、拍照和确认送达。<br><b>投递照片（POD）</b>　快递员把包裹送到后拍的照片，用来证明包裹送到了哪里。<br><b>补传</b>　断网时先存在机器里，重新联网后再上传。</p>
  <p><b>派送批次</b>　同一批送出的包裹。<br><b>封条号</b>　回收袋封口处的号码，和袋子本身的号码分开记录。<br><b>派送费</b>　西站按送出的包裹件数计算的报酬。</p></details><p>单击桌面或任务栏图标打开程序。点「西站」暂时收起所有窗口，再点一次恢复。</p>
- <ol><li>读方远的交接信，点信末的投诉单。「临港检索」会告诉你眼下要查什么。每核实一组，下一批材料就会出现。想找投递照片，输入具体运单号。查人、地点或物件，也可以直接用原文里的叫法。</li><li>第一章核实末班车后，打开「轨迹回放」，点运单号和地图地名。第二章在案件复原里标记合影，第三章可翻看纸背，按顺序点选纸页。</li><li>点击检索记录重搜；其下的浏览记录只留未收录的网页。划选原文可检索、摘录或记入「待查」。点顶部的「待查」可回到出处。用「回顾」找上次查过的资料或对照已核实结论。宽屏可以点「并排核对」，一边读资料一边答题。</li><li>照片与派送记录在证据室打开。普通网页可自行收录。一篇文章和能互相印证的材料都看过后，点「对读原文」可以把两句话放在一起看。核实后再打开，就能看到推理依据。划词摘录后，在对应题目下展开「我的相关摘录」就能对照，点标题能回到原文。选两份材料对照，或把证据和浏览器分别贴靠左右。</li><li>有了答案就能在案件复原中提交，无需先打开指定资料。随手记保留摘录和个人推测。</li></ol><p>回到标题页可查看本章试玩记录，未结案也能导出。<br>桌面快捷键　/ 检索　P 待查　R 回顾　C 案件复原　E 证据室　N 随手记<br>双击标题栏切换大小，拖动标题栏移动窗口。窄屏使用底部图标切换应用。</p>${btn('close','开始值班','primary')}`)
+ <ol><li>读方远的交接信，点信末的投诉单。绿门这一题会演示怎样找资料。之后由你从原文里选词检索，卡住时可在「案件复原」里点「需要提示」。每核实一组，下一批材料就会出现。想找投递照片，输入具体运单号。查人、地点或物件，也可以直接用原文里的叫法。</li><li>第一章核实末班车后，打开「轨迹回放」，点运单号和地图地名。第二章在案件复原里标记合影，第三章可翻看纸背，按顺序点选纸页。</li><li>点击检索记录重搜；其下的浏览记录只留未收录的网页。划选原文可检索、摘录或记入「待查」。点顶部的「待查」可回到出处。用「回顾」找上次查过的资料或对照已核实结论。宽屏可以点「并排核对」，一边读资料一边答题。</li><li>照片与派送记录在证据室打开。普通网页可自行收录。绿门题可试用「对读原文」。之后每题核实后，可对读自己查过的资料，回看推理依据。划词摘录后，在对应题目下展开「我的相关摘录」就能对照，点标题能回到原文。选两份材料对照，或把证据和浏览器分别贴靠左右。</li><li>有了答案就能在案件复原中提交，无需先打开指定资料。随手记保留摘录和个人推测。</li></ol><p>回到标题页可查看本章试玩记录，未结案也能导出。<br>桌面快捷键　/ 检索　P 待查　R 回顾　C 案件复原　E 证据室　N 随手记<br>双击标题栏切换大小，拖动标题栏移动窗口。窄屏使用底部图标切换应用。</p>${btn('close','开始值班','primary')}`)
 }
 
 // 数字和文字都沿用正文的选取、检索与摘录流程。
@@ -4213,7 +4149,7 @@ function matchesHTML(){
   return btn('open:'+d.id,`${d.pic!=null?preview(d,'miniature'):artOf[d.id]?`<img class="resultImg" alt="" src="${art[artOf[d.id]]}">`:icon(d)}<span><b>${formatRefs(d.title)}</b>${stampDoc(d)}</span><em>${inFile(d)?'已归档 ↗':isAuto(d)?'原件 ↗':used(d.id)?'已阅':'网页'}</em>`,'result')}
 
  return `<div class="matches"><div class="row"><strong>“${esc(s.q)}”　<small>${!beforeFilter&&termNote(s.q)?'术语说明':list.length+' 条'}</small></strong>${(types.length>1||filter!=='全部')?`<select id="source" aria-label="限定来源">${['全部',...types].map(n=>`<option ${filter===n?'selected':''}>${n}</option>`).join('')}</select>`:''}</div>
- ${!inquiry.review&&list.length?`<div class="queryGoal">${esc(inquiryPaths[inquiry.c][inquiry.at][0])}${btn('resume','核对','inline')}</div>`:''}
+ ${greenDoorLesson()&&list.length?`<div class="queryGoal">绿门现在装在哪一户？${btn('resume','核对','inline')}</div>`:''}
  ${tools}${termNote(s.q)}${!beforeFilter&&inquiry.review?retrySearch():''}
  ${main.map(line).join('')}
  ${extra.length?`<details><summary>相关提及　${extra.length}</summary>${extra.map(line).join('')}</details>`:''}
@@ -4261,7 +4197,7 @@ function visit(id){
  if(!inFile(si(id)))s.trail.unshift({id,at:Date.now()});
  if(win('case')&&(chapter===2&&id==='portrait'||area('case').querySelector('.hintSearch'))){caseView('',area('case').querySelector('.hintSearch')?3:0)}
  const direction=area('case')?.querySelector('.caseDirection')
- if(direction)direction.innerHTML=Number(chapter)>=2?caseSearch():inquiryPrompt('case')
+ if(direction)direction.innerHTML=inquiryPrompt('case')
  ping('open '+id)
 }
 function openDoc(id){
@@ -4345,12 +4281,12 @@ function letters(){
  {id:'intro',from:'信息科',subject:'第一次值早班，从这里开始',time:'07:45',preview:'怎么查快递、看照片、记线索',body:`值班员，你好。昨晚停电，西站电脑里留了一份资料备份，断网也能查。
 用工单号查客服记录，用运单号查包裹和投递照片。选取正文里的文字就能再次检索或摘录。左边列着搜索记录，下面是读过的网页。
 派送记录、客服记录和照片会自动存进证据室。普通网页可以自己收录。有的记录只剩半页。报纸上的回访、当事人写的书，常能补上另一半。遇到人名、地名或书名，划选就能接着查。证据室里的材料可以任意两份并排比对。
-临时想法记在随手记里。案件复原用来核实结论，试填内容会保留。每核实一组，检索会补进下一批资料。卡住时，看看检索页上方正要查的事。`,cta:'guide',action:'查看快捷键'}
+临时想法记在随手记里。案件复原用来核实结论，试填内容会保留。每核实一组，检索会补进下一批资料。只有绿门这一题会带你试着查几次。后面卡住时可以点「需要提示」。`,cta:'guide',action:'查看快捷键'}
  ];
  const updates=[
- ['我去找那户人家','地址我收到了。姑娘听到门上的号码，先问的却是那把伞还在不在。她说她爸以前常把伞倒着挂，说这样干得快。\n夜班客服把最后一段通话转来了，尾号「2036」。西站发的手持机（PDA）能拍投递照片（POD）。回头看绿门照片下方的设备备注，姑娘还记得蒲师傅是怎么修那条腕带的。'],
- ['最后一张照片','我把时间记下了。她还记得手持机左边那道胶带印。那天她在修理铺里帮忙，递过去的胶带多撕了半截，蒲师傅舍不得扔，贴在了桌沿上。夜车司机说，回站时车里一共三只「回收袋」。找出装着这台手持机的那只，看看封条上写的什么。'],
- ['盐灯房的缝纫盒','我给盐灯房打了电话。看门人刚说有人寄放了一只缝纫盒，姑娘就凑过来问：“盒盖扣不上，拿绳子扎着的，对不对？”\n那头说：“对。她昨天还来翻过旧交接单。”\n看门人在海风论坛上叫「守灯人」。再给他打个电话，问问那张剪报。'],
+ ['我去找那户人家','地址我收到了。姑娘听到门上的号码，先问的却是那把伞还在不在。她说她爸以前常把伞倒着挂，说这样干得快。\n姑娘把电话递给我，上面一排打给西站的号码。我问她：“夜班客服记下来的电话，尾号是 2036 吧？”她点点头，指着那张绿门照片问：“这台机器后来还拍过什么？”'],
+ ['最后一张照片','听到时间，她把手里的纸条翻了个面。我问她写什么。她说：“我得改一下。昨晚他们说我妈九点多还在送，我把那个点记下来了。”\n夜车司机刚来交钥匙。姑娘认出了他，说昨晚三只银灰色的回收袋全是他一个人从车上抱下来的。'],
+ ['盐灯房的缝纫盒','我给盐灯房打了电话。看门人刚说有人寄放了一只缝纫盒，姑娘就凑过来问：“盒盖扣不上，拿绳子扎着的，对不对？”\n那头说：“对。她昨天还来翻过旧交接单。”\n姑娘从口袋里摸出一张对折的纸。纸上只写了“守灯人”三个字。她妈妈每次上海风论坛都要看他有没有回话。'],
  ['可以回电了','名字都对上了。她就在门口，我把听筒递给她。你来告诉她吧。']
  ];
  return updates.map(([subject,body],i)=>({id:'reply'+i,subject,preview:body.slice(0,17)+'…',body,from:'方远',time:s.mailAt[i]||'08:00',cta:i===3?'ending':'resume',action:i===3?'回电':'打开案件复原',idx:i})).filter(x=>s.ok[x.idx]).sort((a,b)=>b.time.localeCompare(a.time)||b.idx-a.idx).concat(out)
@@ -4380,13 +4316,11 @@ function notesView(){
 }
 function caseQuestion(t,done){
  const heading=`<h2>${esc(t.ask)}</h2>`
- if(done||!t.searches)return heading
+ if(done||!t.call)return heading
  return `<div class="callQuestion">
- <div class="hintbox"><b>盐灯房 · 守灯人</b>“${esc(t.call)}”</div>
+ <div class="callTranscript"><b>盐灯房 · 守灯人</b>“${esc(t.call)}”</div>
  ${heading}
- <div class="callSearches">${t.searches.map(([name,reason])=>
-  btn('topic:'+name.slice(1,-1),ico('search')+'搜'+esc(name),'callSearch')+'<span>'+esc(reason)+'</span>'
- ).join('')}</div></div>`
+ </div>`
 }
 function caseView(error='',h=0){
  if(chapter===3)return returnCase(error,h)
@@ -4395,7 +4329,7 @@ function caseView(error='',h=0){
  area('case').innerHTML=`<div class="casebody"><div class="casehead"><strong>西站调查报告</strong><small>LG　/　2028.10.18</small></div>
  <div class="casepages">${groupList().map((item,j)=>btn('section:'+j,(s.ok[j]?'✓ ':pad(j+1)+' ')+item.name,j===i?'chosen':'')).join('')}</div>
  <div class="sheetrow">
- ${caseQuestion(t,done)}${!done&&!t.searches&&i===inquiry.at?'<div class="caseDirection">'+inquiryPrompt('case')+'</div>':''}${chapter&&i===2?btn('launch:route','轨迹回放　·　已标记 '+filled()+'/6 '+ico('go'),'openMap'):''}
+ ${caseQuestion(t,done)}${!done&&greenDoorLesson()&&i===0?'<div class="caseDirection">'+inquiryPrompt('case')+'</div>':''}${chapter&&i===2?btn('launch:route','轨迹回放　·　已标记 '+filled()+'/6 '+ico('go'),'openMap'):''}
  <div class="pairSlot">${casePair(t)}</div><div class="quoteSlot">${caseQuotes(t)}</div>
  ${done?`<div class="verified">已核实</div><p>${formatRefs(t.fact)}</p>${reviewLinks(t)}`:
  `<form id="formrow"><div class="ansrow">${t.fields.map((f,j)=>`<label>${f}<input aria-label="${f}" autocomplete="off" value="${esc(s.values[i][j])}" maxlength="30" data-field="${j}" ${photoTime&&j===1?'aria-describedby="timeHelp" inputmode="numeric" placeholder="例如 08:05 或 0805"':''}></label>`).join('')}</div>
@@ -4414,7 +4348,7 @@ function caseView(error='',h=0){
  $('#formrow').oninput=e=>{
   if(e.target.dataset.field===undefined)return
   s.values[i][Number(e.target.dataset.field)]=e.target.value
-  if(photoTime||t.searches){
+  if(photoTime||t.call){
    if(photoTime&&e.target.dataset.field==='1')previewMinute()
    $('#formrow .warn')?.remove()
   }
@@ -4430,15 +4364,18 @@ function caseView(error='',h=0){
  if(chapter)render('route');if(win('notes'))notesView();toast('已核实 · '+t.name+'　　收到方远的新邮件');return
  }
 
- effect('miss');let info={empty:'这组还有空白，暂时保留为草稿。',invalid:['室号看旧门安装记录，楼号看新旧楼号对照表。两项分开填。',photoTime?deliveryFeedback(s.values[i]):'','核对封条号码和当晚生效的通行公告。请填写线路名。',''][i]};
- if(!chapter&&i===3){
-  if(result==='invalid')info.invalid=callbackFeedback(s.values[i])
-  else info.empty='请填'+t.fields[s.values[i].findIndex(v=>!canon(v))]+'。'
- }
- if(photoTime)info.empty=canon(s.values[i][1])?'请填同一行的运单号。':'请填「保存投递照片」的时间，精确到分钟即可。'
- if(chapter){if(i===2)info.empty="请先在轨迹回放里标出六个包裹的交接地点。";info.invalid=["找出提出投诉的那通电话，再核对来电时间和派送批次。撤回投诉另有记录。","核对旧广告、车身编号和改造后的地点。","有些地点和照片对不上。先把背景相同的照片放在一起，再查各处那晚的用途。","找两张能看出拍摄时间范围的照片。跨度要覆盖两个完整区间，不是求交集。","车辆通行证只能证明车经过。再看看水房柜子里有哪些袋子。"][i]}
- if(result==='invalid')info.invalid=inferenceFeedback(t,s.values[i],s.places)||info.invalid
- caseView(info[result],h)
+ effect('miss')
+ let message=result==='empty'?'这组还有空白，暂时保留为草稿。':'这组判断还有出入，已保留你的填写。'
+ if(result==='empty'){
+  if(chapter&&i===2)message='还有包裹未标记，请先在轨迹回放中完成标记。'
+  else if(photoTime)message=canon(s.values[i][1])?'请填写运单号。':'请填照片的保存时间，精确到分钟。'
+  else if(t.call)message='请填'+t.fields[s.values[i].findIndex(v=>!canon(v))]+'。'
+ }else if(!chapter&&i===0){
+  message=inferenceFeedback(t,s.values[i])||'室号看旧门安装记录，楼号看新旧楼号对照表。两项分开填。'
+ }else if(photoTime&&!deliveryMinute(s.values[i][1])){
+  message=deliveryFeedback(s.values[i])
+ }else if(chapter&&i===2)message='有些交接地点还对不上。已保留你的标记。'
+ caseView(message,h)
  }
 }
 
@@ -5020,7 +4957,7 @@ function recap(tab='recent'){
  pop(`<div class="recapHeader"><small>${chapterNames[Number(chapter)]}　 /　已核实 ${solved} 组</small><h2>调查回顾</h2></div>
  <div class="recapLeft">
  <div class="recapCurrent"><small>${all?'收尾':'正在查　·　'+sections[i].name}</small><p>${esc(current)}</p>
- ${!all&&sections[i].searches?'<div class="recapSearches">按顺序搜'+sections[i].searches.map(([name])=>esc(name)).join('、')+'。</div>':''}
+
  ${btn(all?'ending':'resume',(all?'查看结案':'继续核对')+ico('go'),'recapGo')}</div>
  <div class="recapPins">${btn('pins',ico('pin')+' 待查　'+live.length+ico('go'),'pinHeading')}
  ${live.slice(0,3).map(p=>btn('pinFind:'+s.pins.indexOf(p),`<b>${esc(p.word)}</b>${p.note?'<small>'+esc(p.note)+'</small>':''}`,'recapPin')).join('')||'<small>按 P 记下想追查的人或地点。</small>'}</div></div>
@@ -5185,17 +5122,17 @@ function startChapter(flag=true){if(!selectChapter(flag))return;if(s?.done)endin
 function chapterMail(){
  const intro={id:'brief',from:'方远',time:'09:10',subject:'三年前的投诉｜那晚的最后一班车',preview:'三年前，也有一单。',body:`陈小满在电话里说，昨晚失联的许春梅是她妈妈。她爸叫陈平，在西站送件。2025 年 6 月 14 日，也是这样一场雨，他出门以后就没回家。
 小满只问了一句：「那天的最后一张照片，能证明我爸还在车上吗？」
-上次回电话，那部座机的号码以 2036 结尾。我把三年前的档案找来了。里头有张复写联，表头没有印下来。当班的苏敏后来接受过采访。搜这个尾号，看看小满的投诉后来转给了谁。
-西站把一起送出的包裹记作一批。想核对批次，可以查《晚班派送清单》。核实旧投诉和末班车以后，我们再去「轨迹回放」看那晚的路线。`,extra:ticketLink('来电尾号','2036')};
- const manual={id:'manual',from:'信息科',time:'09:06',subject:'轨迹回放 · 使用说明',preview:'如何把现场位置落到地图上',body:`核实旧投诉和末班车后，地图就能标记交接点。想看现场，按图下的运单号找照片。检索结果的原件会在证据室打开。别忘记留意照片角落的小字。
+小满家的座机一直没换，尾号还是 2036。她说那天打了好几次，话筒线缠在手腕上，挂了电话才发现勒出了一道印。
+当年的客服把来电记在复写纸上。隔了三年，她还记得那个孩子每说一句话都要先说声谢谢。`,cta:'launch:web',action:'打开临港检索'};
+ const manual={id:'manual',from:'信息科',time:'09:06',subject:'轨迹回放 · 使用说明',preview:'如何把现场位置落到地图上',body:`核实旧投诉和末班车后，地图就能标记交接点。想看现场，按图下的运单号找照片。检索结果的原件会在证据室打开。
 打开轨迹回放，先点要核对的那一件，再点地图上的地点。改主意就重新选点。颜色只区别两种位置，不表示对错。
 右侧按钮可以从已阅原件打开大图，也可以切换显示快递单地址、你的标记或两者叠加。地图按西站收到照片的先后顺序回放，不能用它推算车速。
 每查完一个方向就去案件复原里核实。笔记和证据会随本章保存。`,cta:'launch:route',action:'打开轨迹回放'};
  const replies=[
- ['还有一通撤回','小满说她打完电话后，隔壁阿姨来敲门了。她又打了一次，想告诉他不用来。她一直不知道第二次有没有人听见。'],
- ['我在院子里','我过来拍了拍那辆车，轮子下面全是砖。后排的椅背上有人用圆珠笔画了一条长长的路线，绕了一圈，终点写着「家」。'],
- ['那张图还贴在值班室','当年找人，我们拿着这张图沿每个地址敲门。那些人说东西收到了，我们就接着往下找。那时谁也没多问一句：“在哪儿收到的？”那晚我守着收音机，一直听见交通台给两岸报时。'],
- ['先别替任何人签字','你标出的两张照片，我请人分开保存了。老秦说当年那份《半杯茶》抄短了，送了我一本他自己校过的口述。图里看不到脸。我们现在能确定拍照的人不止一个，可谁也别急着替他们写名字。'],
+ ['还有一通撤回','小满说她打完电话后，隔壁阿姨来敲门了。她又打了一次，想告诉他不用来。她一直不知道第二次有没有人听见。\n那天的晚班派送清单上，最后一行多了几个铅笔字。老秦说他去拿这张纸的时候，值班室里的人正争一辆车到底有没有开走。'],
+ ['我在院子里','我过来拍了拍那辆车，轮子下面全是砖。后排的椅背上有人用圆珠笔画了一条长长的路线，绕了一圈，终点写着「家」。\n我把从站里带来的旧版路线图摊在膝盖上。车窗正对着院门，图上却连这个院子都找不到。'],
+ ['那张图还贴在值班室','当年找人，我们拿着这张图沿每个地址敲门。那些人说东西收到了，我们就接着往下找。那时谁也没多问一句：“在哪儿收到的？”那晚我守着收音机，一直听见交通台给两岸报时。取件点的叫号声也收进去了，差点盖住了导播的声音。'],
+ ['先别替任何人签字','你标出的两张照片，我请人分开保存了。我从抽屉里翻出一张寻人告示。那天我们印了一百份，贴到最后还剩一张，老秦拿来垫了杯子。\n下午我把它还给他。他指着底下那行字问我：“你那时候问我见过谁，怎么没问我在哪儿见的？”'],
  ['空袋子','我问老秦还记不记得电话里那个人的名字。他说记不得了。过了一会儿，又问我：「她是不是还在找中间那一张？」']
  ];
  const msgs=replies.map(([subject,body],i)=>({id:'rain'+i,from:'方远',time:s.mailAt[i]||'09:10',idx:i,subject,body,preview:body.slice(0,15)+'…',cta:s.ok.every(Boolean)?'ending':'launch:case',action:s.ok.every(Boolean)?'更正目击记录':'打开案件复原'})).filter(x=>s.ok[x.idx]).sort((a,b)=>b.time.localeCompare(a.time)||b.idx-a.idx);
@@ -5272,7 +5209,7 @@ function routeView(){
  <div class="routeMain">
  <div class="routeMap">${drawTown()}<div class="legend"><span>● 快递单地址</span><span>■ 交接点</span><em>直线仅表示记录顺序</em></div></div>
  <div class="routeInspect"><div class="row"><b>运单 ${j[0]}</b><small>${j[1]} 收到照片</small></div>
- ${read?`<button class="mapPhoto" data-do="zoom:${d.id}">${preview(d,'contact')}${ico('expand')}</button>`:`<button class="missing" data-do="recover:${routeIndex}">${ico('search')}检索运单 ${j[0]} 照片</button>`}
+ ${read?`<button class="mapPhoto" data-do="zoom:${d.id}">${preview(d,'contact')}${ico('expand')}</button>`:`<button class="missing" data-do="recover:${routeIndex}">${ico('search')}运单 ${j[0]} 的原图</button>`}
  <div class="summ"><small>快递单地址</small><strong>${j[2]}</strong><small>标记地点</small><strong class="resultStop">${s.places[routeIndex]===null?'未标记':stops[s.places[routeIndex]][0]}</strong></div>
  ${!s.ok[2]?`<p>点图上地名标记或改选。</p>`:'<p>✓ 已核实，标记已锁定。</p>'}
  <div class="row">${read?btn('proof:'+d.id,'看原件','link'):''}${!s.ok[2]&&nextUnmarked()>=0?btn('nextOpen','下一件未标 '+ico('go'),'link nextOpen'):''}${!s.ok[2]&&s.places[routeIndex]!==null?btn('clearPoint','清除本点','link'):''}</div></div></div>
